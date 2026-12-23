@@ -1,0 +1,2 @@
+setting,robust_pairs,pairs,admissible_rankings,rankings,min_kendall_tau_proposed,min_kendall_tau_pessimistic,min_kendall_tau_optimistic
+partition,16,21,16,5040,0.6190476190476191,0.6190476190476191,0.6190476190476191

@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "b3e8c8eb1b7a2acef533f6b832db08e1b6010c17f33b5ac4c14b8ce0a11a3330",
+ "prompt_chars": 30697,
+ "content": "{\"overall\": \"medium\", \"comments\": [{\"kind\": \"error\", \"category\": \"general\", \"location\": \"Abstract\", \"quote\": \"ExTernD matches Q4_K's per-matrix accuracy at 5.2--5.5 effective bpw (5.1--5.5 with importance weighting) on Gemma-4-E2B and Qwen3.5-4B\", \"description\": \"The abstract claims 5.1--5.5 bpw with importance weighting, but Table 2 reports 5.26--5.51 for Gemma and 5.22--5.53 for Qwen without weighting. Section 3.4 states weighting reduces the mean bpw from 5.49 to 5.26, which contradicts the range provided in the abstract.\", \"references\": []}, {\"kind\": \"error\", \"category\": \"numerical\", \"location\": \"Section 3.5, Table 3\", \"quote\": \"ternary decomposition, $\\\\mu{=}3$ ... 10.099 ... $+3.2\\\\%$\", \"description\": \"The relative perplexity increase is calculated as (10.099 - 9.782) / 9.782 = 3.24%. While the percentage is correct, the baseline bf16 PPL in Table 3 is 9.782, but the abstract refers to it as 9.78. This is a minor inconsistency.\", \"references\": []}, {\"kind\": \"weakness\", \"category\": \"mathematical\", \"location\": \"Equation 4\", \"quote\": \"$V \\\\leftarrow T_\\\\tau\\\\Big(\\\\big[(U^\\\\top U + \\\\epsilon I)^{-1} U^\\\\top R\\\\big]^\\\\top\\\\Big)$\", \"description\": \"The manuscript introduces $\\\\epsilon$ in Equation 4 without defining it. It is presumably a small regularization constant for numerical stability, but it should be explicitly defined to ensure the mathematical derivation is complete.\", \"references\": []}, {\"kind\": \"suggestion\", \"category\": \"general\", \"location\": \"Section 3.6, Table 4\", \"quote\": \"PTQTP $K=4$ ($6.68$ bpw)\", \"description\": \"The paper claims a 'fairer comparison' by matching effective BPW using Shannon entropy, but the calculation for PTQTP's 6.68 bpw is not provided. Given PTQTP uses ternary planes (1.58 bits), $4 \\\\times 1.58 = 6.32$. The jump to 6.68 suggests a specific entropy calculation based on the $\\\\sim 33\\\\%$ sparsity mentioned, but the formula used to reach 6.68 is missing.\", \"references\": []}]}",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 9864,
+ "eval_count": 609,
+ "served_model": "gemma4",
+ "time": "2026-12-17T15:35:47.765713+00:00"
+}

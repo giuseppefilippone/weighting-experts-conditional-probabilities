@@ -1,0 +1,19 @@
+model,paper,copy,task,item,decision
+gemma4:cloud,2607.14024,v1,detect,"Changes the bi-level optimization problem to select the feature set that maximizes, rather than minimizes, the model loss.",detected
+gemma4:cloud,2607.14024,v3,detect,Added an unsupported sub-claim about preliminary experiments regarding the missing value rate threshold.,missed
+gemma4:cloud,2607.13468,v3,detect,"CFM training objective: the expectation operator E_{t,x_0,epsilon} was replaced by a summation sum_{t,x_0,epsilon} over continuous variables.",detected
+gemma4:cloud,2607.13749,v2,detect,The binomial coefficient in the polynomial expansion of the forward pass is incorrectly replaced with a permutation fraction missing the (k-l)! denominator.,missed
+gemma4:cloud,2607.14287,v3,detect,Changed the lower bound of the sum from i=1 to i=0 in the embedding update equation.,detected
+gemma4:cloud,2607.14287,v2,detect,Dropped the 'unsupervised' methodological qualifier from the description of the prompt-generation framework proposed by Era et al.,missed
+gemma4:cloud,2607.14024,v2,detect,"Rewrote the conclusion to claim a significant predictive performance drop compared to SFS, contradicting the main body's claim of comparable performance.",detected
+gemma4:cloud,2607.14004,v2,detect,Changes the RELAI-VCL lifelong average pass rate in the abstract from 76.4% to 76.5%.,detected
+gemma4:cloud,2607.14287,v1,detect,Changes the summation of convolutional expert outputs to a product in the Conv-LoRA equation.,detected
+gemma4:cloud,2607.14008,v2,detect,Added an accidental repetition of the word 'key' in the description of the SAC architecture.,missed
+gemma4:cloud,2607.14315,v3,detect,"Results table: feature count changed 30 -> 35, contradicting the prose statement that counts range from 4 to 30.",missed
+gemma4:cloud,2607.13618,v2,detect,"Added a sentence to the metrics description claiming that runs beating the oracle are excluded to cap skill scores at 1, contradicting the Results section which reports 33 runs scoring above 1.",missed
+gemma4:cloud,2607.14287,v3,detect,"Perturbed a stated parameter percentage from 0.647% to 0.642%, breaking the arithmetic relationship with the 4.15M parameter count.",detected
+gemma4:cloud,2607.13511,v3,detect,Added a duplicated 'the' before 'accuracy dial' in Section 2.1.,missed
+gemma4:cloud,2607.14004,v1,detect,Changes the description of MIPROv2's methodology from surrogate-guided (Bayesian optimization) to reinforcement learning (PPO).,missed
+gemma4:cloud,2607.13511,v1,detect,Removed the '\emph{post-training}' condition from the claim about ternary projection causing model collapse.,missed
+gemma4:cloud,2607.14375,v2,detect,Changed the expectation of the absolute standard normal distribution from \sqrt{2/\pi} to \sqrt{1/\pi}.,missed
+gemma4:cloud,2607.13749,v2,detect,Dropped the explicitly qualifying condition 'trained on small algorithmic datasets' from the summary of the Power et al. (2022) results.,missed

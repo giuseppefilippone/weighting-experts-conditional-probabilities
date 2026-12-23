@@ -1,0 +1,184 @@
+{
+  "model": {
+    "description": "Rule base shared by the three scenarios: 14 monotone rules, vetoes with 'at most' and positive rules with 'at least' conditions around the default Medium, on six variables with the five terms of the output, VeryLow to VeryHigh.",
+    "default": "Medium",
+    "partition": true,
+    "universe": [
+      0.0,
+      1.0,
+      501
+    ],
+    "rules": [
+      "IF independence is verylow THEN weight is VeryLow",
+      "IF reliability is verylow THEN weight is VeryLow",
+      "IF (reliability is verylow or reliability is low) and (consistency is verylow or consistency is low) THEN weight is VeryLow",
+      "IF (independence is verylow or independence is low) THEN weight is Low",
+      "IF (reliability is verylow or reliability is low) THEN weight is Low",
+      "IF type is AI and (currency is verylow or currency is low) THEN weight is Low",
+      "IF (consistency is verylow or consistency is low) or (justification is verylow or justification is low) THEN weight is Low",
+      "IF (relevance is verylow or relevance is low) and (reliability is verylow or reliability is low or reliability is medium) THEN weight is Low",
+      "IF (reliability is high or reliability is veryhigh) and (currency is high or currency is veryhigh) THEN weight is High",
+      "IF (relevance is high or relevance is veryhigh) and (reliability is medium or reliability is high or reliability is veryhigh) THEN weight is High",
+      "IF type is H and (reliability is medium or reliability is high or reliability is veryhigh) and (justification is high or justification is veryhigh) THEN weight is High",
+      "IF (relevance is medium or relevance is high or relevance is veryhigh) and (reliability is high or reliability is veryhigh) and (consistency is high or consistency is veryhigh) THEN weight is High",
+      "IF relevance is veryhigh and (reliability is high or reliability is veryhigh) and (independence is high or independence is veryhigh) THEN weight is VeryHigh",
+      "IF reliability is veryhigh and (consistency is high or consistency is veryhigh) and (justification is high or justification is veryhigh) THEN weight is VeryHigh"
+    ]
+  },
+  "variables": {
+    "relevance": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    },
+    "reliability": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    },
+    "consistency": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    },
+    "independence": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    },
+    "justification": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    },
+    "currency": {
+      "verylow": [
+        0.0,
+        0.125
+      ],
+      "low": [
+        0.125,
+        0.375
+      ],
+      "medium": [
+        0.375,
+        0.625
+      ],
+      "high": [
+        0.625,
+        0.875
+      ],
+      "veryhigh": [
+        0.875,
+        1.0
+      ]
+    }
+  },
+  "labels": {
+    "VeryLow": [
+      0.0,
+      0.125
+    ],
+    "Low": [
+      0.125,
+      0.375
+    ],
+    "Medium": [
+      0.375,
+      0.625
+    ],
+    "High": [
+      0.625,
+      0.875
+    ],
+    "VeryHigh": [
+      0.875,
+      1.0
+    ]
+  }
+}

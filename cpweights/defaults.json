@@ -1,0 +1,212 @@
+{
+  "universe": {
+    "value": [
+      0.0,
+      1.0,
+      501
+    ],
+    "description": "Output universe of the Mamdani benchmark as [start, stop, points]; used when a model file has no model.universe. 501 points give a 0.002 step for the centroid integral."
+  },
+  "partition": {
+    "value": false,
+    "description": "Treat the terms of each variable as mutually exclusive and exhaustive claims when a model file has no model.partition. false treats every property as a separate event; true is an extra assumption."
+  },
+  "score_sigma": {
+    "value": 0.1,
+    "description": "Standard deviation of the measurement error of a score, used by the two-point membership functions (interval [a, b) of the true value) when an expert gives no sigma for the variable. For AI experts take it from the calibration: (upper - lower) / (2 * Phi^-1(0.95)) of the 5-95% bootstrap interval of the indicator, Phi^-1 being the standard normal quantile function; for human experts it is declared by the assessor."
+  },
+  "methods": {
+    "value": [
+      "max-normalized",
+      "noisy-OR",
+      "product",
+      "coherent-pessimistic",
+      "coherent-optimistic"
+    ],
+    "description": "Rule aggregation methods run by the CLI when --methods is not given. The two coherent methods share the interval [l_i, u_i] of the expected output G_i and differ in the point weights: the weights at the lower ends (pessimistic, guaranteed value) or at the upper ends (optimistic, best value)."
+  },
+  "seed": {
+    "value": 0,
+    "description": "Random seed of the sensitivity analysis (prior draws and membership noise)."
+  },
+  "prior_samples": {
+    "value": 1000,
+    "description": "Number of prior vectors p drawn from the symmetric Dirichlet distribution (prior sensitivity)."
+  },
+  "concentration": {
+    "value": 10.0,
+    "description": "Concentration of the symmetric Dirichlet distribution of the priors; higher values stay closer to uniform priors."
+  },
+  "prior_percentiles": {
+    "value": [
+      5,
+      50,
+      95
+    ],
+    "description": "Percentiles of the weights reported over the prior draws (low, median, high)."
+  },
+  "mc_samples": {
+    "value": 100,
+    "description": "Number of perturbed membership matrices (membership sensitivity)."
+  },
+  "epsilon": {
+    "value": 0.05,
+    "description": "Half-width of the uniform noise added to the membership degrees (membership sensitivity)."
+  },
+  "tie_tolerance": {
+    "value": 1e-09,
+    "description": "Two weight bounds closer than this count as tied (robust order and admissible rankings): floating-point rounding must not turn an exact tie into a robust order."
+  },
+  "max_ranking_experts": {
+    "value": 8,
+    "description": "Largest group whose admissible rankings are enumerated (8! = 40320); larger groups skip the enumeration."
+  },
+  "fig_format": {
+    "value": "png",
+    "description": "File format of the figures when --fig-format is not given: png, pdf or svg."
+  },
+  "dpi": {
+    "value": 200,
+    "description": "Resolution of raster figures (dots per inch)."
+  },
+  "font_size": {
+    "value": 9,
+    "description": "Base font size of the figures in points; titles use font_size + 1."
+  },
+  "colors": {
+    "value": {
+      "ink": "#191919",
+      "muted": "#666666",
+      "grid": "#e7e7e7",
+      "axis": "#c2c2c2"
+    },
+    "description": "Figure colours: text, labels and ticks, grid lines, axes."
+  },
+  "term_colors": {
+    "value": {
+      "verylow": "#16508f",
+      "low": "#257de0",
+      "medium": "#f47230",
+      "high": "#00b894",
+      "veryhigh": "#006b52"
+    },
+    "description": "Colours of the input terms in the membership figure, by term name, so a term has the same colour with three and with five terms: Low, Medium and High take categorical slots 1-3, VeryLow and VeryHigh darker steps of Low and High."
+  },
+  "output_term_colors": {
+    "value": [
+      "#a50f15",
+      "#e66a2c",
+      "#7a7a7a",
+      "#1f8fe0",
+      "#16508f"
+    ],
+    "description": "Colours of the output terms in the output membership figure, lowest term first: a diverging scale, red for VeryLow and Low, grey for Medium, blue for High and VeryHigh."
+  },
+  "simulation": {
+    "value": {
+      "experts": 200,
+      "draws": 20000,
+      "correlations": [
+        -0.1,
+        0.0,
+        0.3,
+        0.6,
+        0.9
+      ],
+      "spread": [
+        0.05,
+        0.2
+      ],
+      "seed": 0
+    },
+    "description": "Simulation with a known joint distribution (python -m cpweights.simulate): simulated experts per correlation, draws of the latent scores per expert (the joint distribution is their share in each profile), correlations of the errors of every two variables (an equicorrelation of six variables must exceed -1/5), range of the spread of the latent scores (the range of membership_sigmas) and random seed."
+  },
+  "output_sigmas": {
+    "value": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "description": "Standard deviations of the output terms compared in the sensitivity analysis; 0.1 is score_sigma, the value of the model, and the others halve and double it like membership_sigmas."
+  },
+  "human_sigmas": {
+    "value": [
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.2
+    ],
+    "description": "Standard deviations of the scores of the human experts compared in the sensitivity analysis; 0.1 is score_sigma, the value of the examples. The value s is the largest standard deviation of a share estimated from 1/(4 s^2) items, so the values go from 100 items to about 6."
+  },
+  "membership_sigmas": {
+    "value": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "description": "Standard deviations of the measurement error shown in the membership figure, one panel each."
+  },
+  "method_styles": {
+    "value": {
+      "coherent-pessimistic": [
+        "#257de0",
+        "o"
+      ],
+      "coherent-optimistic": [
+        "#7a5cd6",
+        "h"
+      ],
+      "mamdani": [
+        "#f47230",
+        "s"
+      ],
+      "max-normalized": [
+        "#00b894",
+        "D"
+      ],
+      "noisy-OR": [
+        "#f2a600",
+        "^"
+      ],
+      "product": [
+        "#ee7fac",
+        "v"
+      ]
+    },
+    "description": "Colour and matplotlib marker of each method, the same in every figure."
+  },
+  "partition_styles": {
+    "value": {
+      "free": [
+        "#257de0",
+        "Overlapping terms allowed"
+      ],
+      "partition": [
+        "#f47230",
+        "Exclusive terms (sum to 1)"
+      ]
+    },
+    "description": "Colour and legend label of the two settings compared in the partition figures."
+  },
+  "digits": {
+    "value": 3,
+    "description": "Decimals of the numbers printed by the CLI and of the interval strings in the tables."
+  },
+  "display_width": {
+    "value": 200,
+    "description": "Width in characters of the tables printed by the CLI."
+  },
+  "monotone": {
+    "value": {
+      "grid": 21,
+      "tolerance": 1e-07
+    },
+    "description": "Monotonicity check (python -m cpweights.monotone): number of scores on the grid over [0, 1] along which each score of each expert is raised, and largest decrease of a degree, of G_i or of a coherent bound accepted as rounding of the linear programs."
+  },
+  "max_atoms": {
+    "value": 1048576,
+    "description": "Largest number of atoms (joint values of the keys of a rule base) that the exact computations enumerate; 1048576 = 2^20. With exclusive terms there is one key per variable (5^6 x 2 = 31250 atoms in the case study); with overlapping terms every event is a key, and the 26 input events of the case study rules, with Type, would need 2^27 atoms."
+  }
+}

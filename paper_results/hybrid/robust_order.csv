@@ -1,0 +1,8 @@
+,B1,B2,B3,B4,mistral-large-4:cloud,gemma4:cloud,kimi-k3.1-pro:cloud
+B1,.,.,.,>,>,>,.
+B2,.,.,>,>,>,>,.
+B3,.,.,.,>,>,>,.
+B4,.,.,.,.,.,.,.
+mistral-large-4:cloud,.,.,.,>,.,>,.
+gemma4:cloud,.,.,.,.,.,.,.
+kimi-k3.1-pro:cloud,.,.,>,>,>,>,.

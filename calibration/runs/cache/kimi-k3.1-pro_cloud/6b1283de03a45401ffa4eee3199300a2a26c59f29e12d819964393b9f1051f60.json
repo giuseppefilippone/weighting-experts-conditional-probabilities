@@ -1,0 +1,17 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "2bb6c095bdb89aebb3dc2eea09bb5e534e03abfb636ac1509ed4854d28d3366f",
+ "prompt_chars": 66882,
+ "content": "{\"overall\":\"low\",\"comments\":[{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Lemma 1, Eq. (eq:expand)\",\"quote\":\"c_l(W,v) \\\\;=\\\\; \\\\frac{k!}{l!}\",\"description\":\"The binomial expansion gives a factor k!/(l!(k-l)!), namely the binomial coefficient, not k!/l!. The printed definition therefore contradicts the lemma's own proof, the later rescaling by the binomial coefficient in the surjectivity proof, and the coefficient used in the rank-barrier proof. Surjectivity may still hold because the erroneous factor is nonzero, but the displayed formula and subsequent rescalings must be corrected consistently.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Section 2, Tasks and encoding\",\"quote\":\"The network's output and the target both lie on the unit circle in $\\\\mathbb{C}$, so the loss measures the squared chord distance between them.\",\"description\":\"Only the target is automatically unit-modulus. For arbitrary complex weights, the polynomial network output can be zero or have modulus different from one, and it is unbounded as the weights vary. The loss is therefore squared Euclidean distance in the complex plane, not generally squared chord distance. Any intended output normalisation must be added explicitly; otherwise statements relying on a bounded chord-loss geometry should be revised.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Theorem 3 (thm:lowerbound) and its proof\",\"quote\":\"a uniform bound over $g \\\\in \\\\mathcal{F}_k$ costs only a dimension-dependent constant.\",\"description\":\"The proof does not establish the stated uniform, high-probability bound. Concentration for each fixed g does not automatically uniformise over the infinite subspace, and injectivity of the restriction map is only qualitative; it does not control the smallest empirical Gram eigenvalue or the empirical minimiser. The appendix said to detail the injectivity argument is absent. Moreover, a Hoeffding--Serfling deviation of order N^{-1/2} does not yield failure probability O(1/N) with fixed constants; obtaining that failure probability normally introduces a logarithmic factor. Supply a quantitative uniform proof with explicit p, k, N assumptions and constants, or weaken the probability/error statement and the claims of a guaranteed positive finite-sample floor.\",\"references\":[]},{\"kind",
+ "thinking_chars": 134349,
+ "done_reason": "length",
+ "prompt_eval_count": 17717,
+ "eval_count": 32768,
+ "served_model": "kimi-k3.1-pro",
+ "time": "2026-12-16T17:49:29.191316+00:00"
+}

@@ -1,0 +1,2731 @@
+paper,copy,error,clean,fold,weighting,f
+2607.13511,v0,0,True,0,max-normalized,0.5511248222866034
+2607.13511,v1,1,False,0,max-normalized,0.3902961514775819
+2607.13511,v1,2,False,0,max-normalized,0.0
+2607.13511,v1,3,False,0,max-normalized,0.0
+2607.13511,v1,4,False,0,max-normalized,0.0
+2607.13511,v2,1,False,0,max-normalized,0.3902961514775819
+2607.13511,v2,2,False,0,max-normalized,0.0
+2607.13511,v2,3,False,0,max-normalized,0.0
+2607.13511,v2,4,False,0,max-normalized,0.0
+2607.13511,v3,1,False,0,max-normalized,0.0
+2607.13511,v3,2,False,0,max-normalized,0.0
+2607.13511,v3,3,False,0,max-normalized,0.0
+2607.13511,v3,4,False,0,max-normalized,0.0
+2607.13613,v0,0,True,0,max-normalized,0.8391713291909784
+2607.13613,v1,1,False,0,max-normalized,0.0
+2607.13613,v1,2,False,0,max-normalized,1.0
+2607.13613,v1,3,False,0,max-normalized,1.0
+2607.13613,v1,4,False,0,max-normalized,0.4488751777133965
+2607.13613,v2,1,False,0,max-normalized,0.4488751777133965
+2607.13613,v2,2,False,0,max-normalized,0.609703848522418
+2607.13613,v2,3,False,0,max-normalized,0.609703848522418
+2607.13613,v2,4,False,0,max-normalized,0.609703848522418
+2607.13613,v3,1,False,0,max-normalized,0.8391713291909784
+2607.13613,v3,2,False,0,max-normalized,1.0
+2607.13613,v3,3,False,0,max-normalized,0.5511248222866034
+2607.13613,v3,4,False,0,max-normalized,1.0
+2607.14293,v0,0,True,0,max-normalized,1.0
+2607.14293,v1,1,False,0,max-normalized,0.0
+2607.14293,v1,2,False,0,max-normalized,0.8391713291909784
+2607.14293,v1,3,False,0,max-normalized,0.4488751777133965
+2607.14293,v1,4,False,0,max-normalized,0.0
+2607.14293,v2,1,False,0,max-normalized,0.0
+2607.14293,v2,2,False,0,max-normalized,0.5511248222866034
+2607.14293,v2,3,False,0,max-normalized,0.3902961514775819
+2607.14293,v2,4,False,0,max-normalized,0.3902961514775819
+2607.14293,v3,1,False,0,max-normalized,0.0
+2607.14293,v3,2,False,0,max-normalized,0.3902961514775819
+2607.14293,v3,3,False,0,max-normalized,0.3902961514775819
+2607.14293,v3,4,False,0,max-normalized,0.0
+2607.13511,v0,0,True,0,noisy-OR,0.5544570816132728
+2607.13511,v1,1,False,0,noisy-OR,0.4058382523311507
+2607.13511,v1,2,False,0,noisy-OR,0.0
+2607.13511,v1,3,False,0,noisy-OR,0.0
+2607.13511,v1,4,False,0,noisy-OR,0.0
+2607.13511,v2,1,False,0,noisy-OR,0.4058382523311507
+2607.13511,v2,2,False,0,noisy-OR,0.0
+2607.13511,v2,3,False,0,noisy-OR,0.0
+2607.13511,v2,4,False,0,noisy-OR,0.0
+2607.13511,v3,1,False,0,noisy-OR,0.0
+2607.13511,v3,2,False,0,noisy-OR,0.0
+2607.13511,v3,3,False,0,noisy-OR,0.0
+2607.13511,v3,4,False,0,noisy-OR,0.0
+2607.13613,v0,0,True,0,noisy-OR,0.8513811707178779
+2607.13613,v1,1,False,0,noisy-OR,0.0
+2607.13613,v1,2,False,0,noisy-OR,1.0
+2607.13613,v1,3,False,0,noisy-OR,1.0
+2607.13613,v1,4,False,0,noisy-OR,0.4455429183867272
+2607.13613,v2,1,False,0,noisy-OR,0.4455429183867272
+2607.13613,v2,2,False,0,noisy-OR,0.5941617476688493
+2607.13613,v2,3,False,0,noisy-OR,0.5941617476688493
+2607.13613,v2,4,False,0,noisy-OR,0.5941617476688493
+2607.13613,v3,1,False,0,noisy-OR,0.8513811707178779
+2607.13613,v3,2,False,0,noisy-OR,1.0
+2607.13613,v3,3,False,0,noisy-OR,0.5544570816132728
+2607.13613,v3,4,False,0,noisy-OR,1.0
+2607.14293,v0,0,True,0,noisy-OR,1.0
+2607.14293,v1,1,False,0,noisy-OR,0.0
+2607.14293,v1,2,False,0,noisy-OR,0.8513811707178779
+2607.14293,v1,3,False,0,noisy-OR,0.4455429183867272
+2607.14293,v1,4,False,0,noisy-OR,0.0
+2607.14293,v2,1,False,0,noisy-OR,0.0
+2607.14293,v2,2,False,0,noisy-OR,0.5544570816132728
+2607.14293,v2,3,False,0,noisy-OR,0.4058382523311507
+2607.14293,v2,4,False,0,noisy-OR,0.4058382523311507
+2607.14293,v3,1,False,0,noisy-OR,0.0
+2607.14293,v3,2,False,0,noisy-OR,0.4058382523311507
+2607.14293,v3,3,False,0,noisy-OR,0.4058382523311507
+2607.14293,v3,4,False,0,noisy-OR,0.0
+2607.13511,v0,0,True,0,product,0.5544790513927185
+2607.13511,v1,1,False,0,product,0.4058523791489706
+2607.13511,v1,2,False,0,product,0.0
+2607.13511,v1,3,False,0,product,0.0
+2607.13511,v1,4,False,0,product,0.0
+2607.13511,v2,1,False,0,product,0.4058523791489706
+2607.13511,v2,2,False,0,product,0.0
+2607.13511,v2,3,False,0,product,0.0
+2607.13511,v2,4,False,0,product,0.0
+2607.13511,v3,1,False,0,product,0.0
+2607.13511,v3,2,False,0,product,0.0
+2607.13511,v3,3,False,0,product,0.0
+2607.13511,v3,4,False,0,product,0.0
+2607.13613,v0,0,True,0,product,0.8513733277562523
+2607.13613,v1,1,False,0,product,0.0
+2607.13613,v1,2,False,0,product,1.0000000000000002
+2607.13613,v1,3,False,0,product,1.0000000000000002
+2607.13613,v1,4,False,0,product,0.4455209486072817
+2607.13613,v2,1,False,0,product,0.4455209486072817
+2607.13613,v2,2,False,0,product,0.5941476208510295
+2607.13613,v2,3,False,0,product,0.5941476208510295
+2607.13613,v2,4,False,0,product,0.5941476208510295
+2607.13613,v3,1,False,0,product,0.8513733277562523
+2607.13613,v3,2,False,0,product,1.0000000000000002
+2607.13613,v3,3,False,0,product,0.5544790513927185
+2607.13613,v3,4,False,0,product,1.0000000000000002
+2607.14293,v0,0,True,0,product,1.0000000000000002
+2607.14293,v1,1,False,0,product,0.0
+2607.14293,v1,2,False,0,product,0.8513733277562523
+2607.14293,v1,3,False,0,product,0.4455209486072817
+2607.14293,v1,4,False,0,product,0.0
+2607.14293,v2,1,False,0,product,0.0
+2607.14293,v2,2,False,0,product,0.5544790513927185
+2607.14293,v2,3,False,0,product,0.4058523791489706
+2607.14293,v2,4,False,0,product,0.4058523791489706
+2607.14293,v3,1,False,0,product,0.0
+2607.14293,v3,2,False,0,product,0.4058523791489706
+2607.14293,v3,3,False,0,product,0.4058523791489706
+2607.14293,v3,4,False,0,product,0.0
+2607.13511,v0,0,True,0,coherent-pessimistic,0.557570905062712
+2607.13511,v1,1,False,0,coherent-pessimistic,0.40821324901538714
+2607.13511,v1,2,False,0,coherent-pessimistic,0.0
+2607.13511,v1,3,False,0,coherent-pessimistic,0.0
+2607.13511,v1,4,False,0,coherent-pessimistic,0.0
+2607.13511,v2,1,False,0,coherent-pessimistic,0.40821324901538714
+2607.13511,v2,2,False,0,coherent-pessimistic,0.0
+2607.13511,v2,3,False,0,coherent-pessimistic,0.0
+2607.13511,v2,4,False,0,coherent-pessimistic,0.0
+2607.13511,v3,1,False,0,coherent-pessimistic,0.0
+2607.13511,v3,2,False,0,coherent-pessimistic,0.0
+2607.13511,v3,3,False,0,coherent-pessimistic,0.0
+2607.13511,v3,4,False,0,coherent-pessimistic,0.0
+2607.13613,v0,0,True,0,coherent-pessimistic,0.8506423439526751
+2607.13613,v1,1,False,0,coherent-pessimistic,0.0
+2607.13613,v1,2,False,0,coherent-pessimistic,1.0
+2607.13613,v1,3,False,0,coherent-pessimistic,1.0
+2607.13613,v1,4,False,0,coherent-pessimistic,0.44242909493728794
+2607.13613,v2,1,False,0,coherent-pessimistic,0.44242909493728794
+2607.13613,v2,2,False,0,coherent-pessimistic,0.5917867509846128
+2607.13613,v2,3,False,0,coherent-pessimistic,0.5917867509846128
+2607.13613,v2,4,False,0,coherent-pessimistic,0.5917867509846128
+2607.13613,v3,1,False,0,coherent-pessimistic,0.8506423439526751
+2607.13613,v3,2,False,0,coherent-pessimistic,1.0
+2607.13613,v3,3,False,0,coherent-pessimistic,0.557570905062712
+2607.13613,v3,4,False,0,coherent-pessimistic,1.0
+2607.14293,v0,0,True,0,coherent-pessimistic,1.0
+2607.14293,v1,1,False,0,coherent-pessimistic,0.0
+2607.14293,v1,2,False,0,coherent-pessimistic,0.8506423439526751
+2607.14293,v1,3,False,0,coherent-pessimistic,0.44242909493728794
+2607.14293,v1,4,False,0,coherent-pessimistic,0.0
+2607.14293,v2,1,False,0,coherent-pessimistic,0.0
+2607.14293,v2,2,False,0,coherent-pessimistic,0.557570905062712
+2607.14293,v2,3,False,0,coherent-pessimistic,0.40821324901538714
+2607.14293,v2,4,False,0,coherent-pessimistic,0.40821324901538714
+2607.14293,v3,1,False,0,coherent-pessimistic,0.0
+2607.14293,v3,2,False,0,coherent-pessimistic,0.40821324901538714
+2607.14293,v3,3,False,0,coherent-pessimistic,0.40821324901538714
+2607.14293,v3,4,False,0,coherent-pessimistic,0.0
+2607.13511,v0,0,True,0,coherent-optimistic,0.5535474888771353
+2607.13511,v1,1,False,0,coherent-optimistic,0.40518096435281337
+2607.13511,v1,2,False,0,coherent-optimistic,0.0
+2607.13511,v1,3,False,0,coherent-optimistic,0.0
+2607.13511,v1,4,False,0,coherent-optimistic,0.0
+2607.13511,v2,1,False,0,coherent-optimistic,0.40518096435281337
+2607.13511,v2,2,False,0,coherent-optimistic,0.0
+2607.13511,v2,3,False,0,coherent-optimistic,0.0
+2607.13511,v2,4,False,0,coherent-optimistic,0.0
+2607.13511,v3,1,False,0,coherent-optimistic,0.0
+2607.13511,v3,2,False,0,coherent-optimistic,0.0
+2607.13511,v3,3,False,0,coherent-optimistic,0.0
+2607.13511,v3,4,False,0,coherent-optimistic,0.0
+2607.13613,v0,0,True,0,coherent-optimistic,0.8516334754756781
+2607.13613,v1,1,False,0,coherent-optimistic,0.0
+2607.13613,v1,2,False,0,coherent-optimistic,1.0
+2607.13613,v1,3,False,0,coherent-optimistic,1.0
+2607.13613,v1,4,False,0,coherent-optimistic,0.44645251112286477
+2607.13613,v2,1,False,0,coherent-optimistic,0.44645251112286477
+2607.13613,v2,2,False,0,coherent-optimistic,0.5948190356471867
+2607.13613,v2,3,False,0,coherent-optimistic,0.5948190356471867
+2607.13613,v2,4,False,0,coherent-optimistic,0.5948190356471867
+2607.13613,v3,1,False,0,coherent-optimistic,0.8516334754756781
+2607.13613,v3,2,False,0,coherent-optimistic,1.0
+2607.13613,v3,3,False,0,coherent-optimistic,0.5535474888771353
+2607.13613,v3,4,False,0,coherent-optimistic,1.0
+2607.14293,v0,0,True,0,coherent-optimistic,1.0
+2607.14293,v1,1,False,0,coherent-optimistic,0.0
+2607.14293,v1,2,False,0,coherent-optimistic,0.8516334754756781
+2607.14293,v1,3,False,0,coherent-optimistic,0.44645251112286477
+2607.14293,v1,4,False,0,coherent-optimistic,0.0
+2607.14293,v2,1,False,0,coherent-optimistic,0.0
+2607.14293,v2,2,False,0,coherent-optimistic,0.5535474888771353
+2607.14293,v2,3,False,0,coherent-optimistic,0.40518096435281337
+2607.14293,v2,4,False,0,coherent-optimistic,0.40518096435281337
+2607.14293,v3,1,False,0,coherent-optimistic,0.0
+2607.14293,v3,2,False,0,coherent-optimistic,0.40518096435281337
+2607.14293,v3,3,False,0,coherent-optimistic,0.40518096435281337
+2607.14293,v3,4,False,0,coherent-optimistic,0.0
+2607.13511,v0,0,True,0,mamdani,0.5598006178969982
+2607.13511,v1,1,False,0,mamdani,0.39563581761403377
+2607.13511,v1,2,False,0,mamdani,0.0
+2607.13511,v1,3,False,0,mamdani,0.0
+2607.13511,v1,4,False,0,mamdani,0.0
+2607.13511,v2,1,False,0,mamdani,0.39563581761403377
+2607.13511,v2,2,False,0,mamdani,0.0
+2607.13511,v2,3,False,0,mamdani,0.0
+2607.13511,v2,4,False,0,mamdani,0.0
+2607.13511,v3,1,False,0,mamdani,0.0
+2607.13511,v3,2,False,0,mamdani,0.0
+2607.13511,v3,3,False,0,mamdani,0.0
+2607.13511,v3,4,False,0,mamdani,0.0
+2607.13613,v0,0,True,0,mamdani,0.8358351997170357
+2607.13613,v1,1,False,0,mamdani,0.0
+2607.13613,v1,2,False,0,mamdani,1.0
+2607.13613,v1,3,False,0,mamdani,1.0
+2607.13613,v1,4,False,0,mamdani,0.44019938210300186
+2607.13613,v2,1,False,0,mamdani,0.44019938210300186
+2607.13613,v2,2,False,0,mamdani,0.6043641823859663
+2607.13613,v2,3,False,0,mamdani,0.6043641823859663
+2607.13613,v2,4,False,0,mamdani,0.6043641823859663
+2607.13613,v3,1,False,0,mamdani,0.8358351997170357
+2607.13613,v3,2,False,0,mamdani,1.0
+2607.13613,v3,3,False,0,mamdani,0.5598006178969982
+2607.13613,v3,4,False,0,mamdani,1.0
+2607.14293,v0,0,True,0,mamdani,1.0
+2607.14293,v1,1,False,0,mamdani,0.0
+2607.14293,v1,2,False,0,mamdani,0.8358351997170357
+2607.14293,v1,3,False,0,mamdani,0.44019938210300186
+2607.14293,v1,4,False,0,mamdani,0.0
+2607.14293,v2,1,False,0,mamdani,0.0
+2607.14293,v2,2,False,0,mamdani,0.5598006178969982
+2607.14293,v2,3,False,0,mamdani,0.39563581761403377
+2607.14293,v2,4,False,0,mamdani,0.39563581761403377
+2607.14293,v3,1,False,0,mamdani,0.0
+2607.14293,v3,2,False,0,mamdani,0.39563581761403377
+2607.14293,v3,3,False,0,mamdani,0.39563581761403377
+2607.14293,v3,4,False,0,mamdani,0.0
+2607.13511,v0,0,True,0,proportional,0.5677966101694916
+2607.13511,v1,1,False,0,proportional,0.36779661016949156
+2607.13511,v1,2,False,0,proportional,0.0
+2607.13511,v1,3,False,0,proportional,0.0
+2607.13511,v1,4,False,0,proportional,0.0
+2607.13511,v2,1,False,0,proportional,0.36779661016949156
+2607.13511,v2,2,False,0,proportional,0.0
+2607.13511,v2,3,False,0,proportional,0.0
+2607.13511,v2,4,False,0,proportional,0.0
+2607.13511,v3,1,False,0,proportional,0.0
+2607.13511,v3,2,False,0,proportional,0.0
+2607.13511,v3,3,False,0,proportional,0.0
+2607.13511,v3,4,False,0,proportional,0.0
+2607.13613,v0,0,True,0,proportional,0.8
+2607.13613,v1,1,False,0,proportional,0.0
+2607.13613,v1,2,False,0,proportional,1.0
+2607.13613,v1,3,False,0,proportional,1.0
+2607.13613,v1,4,False,0,proportional,0.4322033898305085
+2607.13613,v2,1,False,0,proportional,0.4322033898305085
+2607.13613,v2,2,False,0,proportional,0.6322033898305085
+2607.13613,v2,3,False,0,proportional,0.6322033898305085
+2607.13613,v2,4,False,0,proportional,0.6322033898305085
+2607.13613,v3,1,False,0,proportional,0.8
+2607.13613,v3,2,False,0,proportional,1.0
+2607.13613,v3,3,False,0,proportional,0.5677966101694916
+2607.13613,v3,4,False,0,proportional,1.0
+2607.14293,v0,0,True,0,proportional,1.0
+2607.14293,v1,1,False,0,proportional,0.0
+2607.14293,v1,2,False,0,proportional,0.8
+2607.14293,v1,3,False,0,proportional,0.4322033898305085
+2607.14293,v1,4,False,0,proportional,0.0
+2607.14293,v2,1,False,0,proportional,0.0
+2607.14293,v2,2,False,0,proportional,0.5677966101694916
+2607.14293,v2,3,False,0,proportional,0.36779661016949156
+2607.14293,v2,4,False,0,proportional,0.36779661016949156
+2607.14293,v3,1,False,0,proportional,0.0
+2607.14293,v3,2,False,0,proportional,0.36779661016949156
+2607.14293,v3,3,False,0,proportional,0.36779661016949156
+2607.14293,v3,4,False,0,proportional,0.0
+2607.13511,v0,0,True,0,uniform,0.6666666666666666
+2607.13511,v1,1,False,0,uniform,0.3333333333333333
+2607.13511,v1,2,False,0,uniform,0.0
+2607.13511,v1,3,False,0,uniform,0.0
+2607.13511,v1,4,False,0,uniform,0.0
+2607.13511,v2,1,False,0,uniform,0.3333333333333333
+2607.13511,v2,2,False,0,uniform,0.0
+2607.13511,v2,3,False,0,uniform,0.0
+2607.13511,v2,4,False,0,uniform,0.0
+2607.13511,v3,1,False,0,uniform,0.0
+2607.13511,v3,2,False,0,uniform,0.0
+2607.13511,v3,3,False,0,uniform,0.0
+2607.13511,v3,4,False,0,uniform,0.0
+2607.13613,v0,0,True,0,uniform,0.6666666666666666
+2607.13613,v1,1,False,0,uniform,0.0
+2607.13613,v1,2,False,0,uniform,1.0
+2607.13613,v1,3,False,0,uniform,1.0
+2607.13613,v1,4,False,0,uniform,0.3333333333333333
+2607.13613,v2,1,False,0,uniform,0.3333333333333333
+2607.13613,v2,2,False,0,uniform,0.6666666666666666
+2607.13613,v2,3,False,0,uniform,0.6666666666666666
+2607.13613,v2,4,False,0,uniform,0.6666666666666666
+2607.13613,v3,1,False,0,uniform,0.6666666666666666
+2607.13613,v3,2,False,0,uniform,1.0
+2607.13613,v3,3,False,0,uniform,0.6666666666666666
+2607.13613,v3,4,False,0,uniform,1.0
+2607.14293,v0,0,True,0,uniform,1.0
+2607.14293,v1,1,False,0,uniform,0.0
+2607.14293,v1,2,False,0,uniform,0.6666666666666666
+2607.14293,v1,3,False,0,uniform,0.3333333333333333
+2607.14293,v1,4,False,0,uniform,0.0
+2607.14293,v2,1,False,0,uniform,0.0
+2607.14293,v2,2,False,0,uniform,0.6666666666666666
+2607.14293,v2,3,False,0,uniform,0.3333333333333333
+2607.14293,v2,4,False,0,uniform,0.3333333333333333
+2607.14293,v3,1,False,0,uniform,0.0
+2607.14293,v3,2,False,0,uniform,0.3333333333333333
+2607.14293,v3,3,False,0,uniform,0.3333333333333333
+2607.14293,v3,4,False,0,uniform,0.0
+2607.13511,v0,0,True,0,best single,0.0
+2607.13511,v1,1,False,0,best single,0.0
+2607.13511,v1,2,False,0,best single,0.0
+2607.13511,v1,3,False,0,best single,0.0
+2607.13511,v1,4,False,0,best single,0.0
+2607.13511,v2,1,False,0,best single,0.0
+2607.13511,v2,2,False,0,best single,0.0
+2607.13511,v2,3,False,0,best single,0.0
+2607.13511,v2,4,False,0,best single,0.0
+2607.13511,v3,1,False,0,best single,0.0
+2607.13511,v3,2,False,0,best single,0.0
+2607.13511,v3,3,False,0,best single,0.0
+2607.13511,v3,4,False,0,best single,0.0
+2607.13613,v0,0,True,0,best single,1.0
+2607.13613,v1,1,False,0,best single,0.0
+2607.13613,v1,2,False,0,best single,1.0
+2607.13613,v1,3,False,0,best single,1.0
+2607.13613,v1,4,False,0,best single,1.0
+2607.13613,v2,1,False,0,best single,1.0
+2607.13613,v2,2,False,0,best single,1.0
+2607.13613,v2,3,False,0,best single,1.0
+2607.13613,v2,4,False,0,best single,1.0
+2607.13613,v3,1,False,0,best single,1.0
+2607.13613,v3,2,False,0,best single,1.0
+2607.13613,v3,3,False,0,best single,0.0
+2607.13613,v3,4,False,0,best single,1.0
+2607.14293,v0,0,True,0,best single,1.0
+2607.14293,v1,1,False,0,best single,0.0
+2607.14293,v1,2,False,0,best single,1.0
+2607.14293,v1,3,False,0,best single,1.0
+2607.14293,v1,4,False,0,best single,0.0
+2607.14293,v2,1,False,0,best single,0.0
+2607.14293,v2,2,False,0,best single,0.0
+2607.14293,v2,3,False,0,best single,0.0
+2607.14293,v2,4,False,0,best single,0.0
+2607.14293,v3,1,False,0,best single,0.0
+2607.14293,v3,2,False,0,best single,0.0
+2607.14293,v3,3,False,0,best single,0.0
+2607.14293,v3,4,False,0,best single,0.0
+2607.13511,v0,0,True,0,only mistral-large-4:cloud,1.0
+2607.13511,v1,1,False,0,only mistral-large-4:cloud,1.0
+2607.13511,v1,2,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v1,3,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v1,4,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v2,1,False,0,only mistral-large-4:cloud,1.0
+2607.13511,v2,2,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v2,3,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v2,4,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v3,1,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v3,2,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v3,3,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v3,4,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v0,0,True,0,only mistral-large-4:cloud,1.0
+2607.13613,v1,1,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v1,2,False,0,only mistral-large-4:cloud,1.0
+2607.13613,v1,3,False,0,only mistral-large-4:cloud,1.0
+2607.13613,v1,4,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v2,1,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v2,2,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v2,3,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v2,4,False,0,only mistral-large-4:cloud,0.0
+2607.13613,v3,1,False,0,only mistral-large-4:cloud,1.0
+2607.13613,v3,2,False,0,only mistral-large-4:cloud,1.0
+2607.13613,v3,3,False,0,only mistral-large-4:cloud,1.0
+2607.13613,v3,4,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v0,0,True,0,only mistral-large-4:cloud,1.0
+2607.14293,v1,1,False,0,only mistral-large-4:cloud,0.0
+2607.14293,v1,2,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v1,3,False,0,only mistral-large-4:cloud,0.0
+2607.14293,v1,4,False,0,only mistral-large-4:cloud,0.0
+2607.14293,v2,1,False,0,only mistral-large-4:cloud,0.0
+2607.14293,v2,2,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v2,3,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v2,4,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v3,1,False,0,only mistral-large-4:cloud,0.0
+2607.14293,v3,2,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v3,3,False,0,only mistral-large-4:cloud,1.0
+2607.14293,v3,4,False,0,only mistral-large-4:cloud,0.0
+2607.13511,v0,0,True,0,only gemma4:cloud,1.0
+2607.13511,v1,1,False,0,only gemma4:cloud,0.0
+2607.13511,v1,2,False,0,only gemma4:cloud,0.0
+2607.13511,v1,3,False,0,only gemma4:cloud,0.0
+2607.13511,v1,4,False,0,only gemma4:cloud,0.0
+2607.13511,v2,1,False,0,only gemma4:cloud,0.0
+2607.13511,v2,2,False,0,only gemma4:cloud,0.0
+2607.13511,v2,3,False,0,only gemma4:cloud,0.0
+2607.13511,v2,4,False,0,only gemma4:cloud,0.0
+2607.13511,v3,1,False,0,only gemma4:cloud,0.0
+2607.13511,v3,2,False,0,only gemma4:cloud,0.0
+2607.13511,v3,3,False,0,only gemma4:cloud,0.0
+2607.13511,v3,4,False,0,only gemma4:cloud,0.0
+2607.13613,v0,0,True,0,only gemma4:cloud,0.0
+2607.13613,v1,1,False,0,only gemma4:cloud,0.0
+2607.13613,v1,2,False,0,only gemma4:cloud,1.0
+2607.13613,v1,3,False,0,only gemma4:cloud,1.0
+2607.13613,v1,4,False,0,only gemma4:cloud,0.0
+2607.13613,v2,1,False,0,only gemma4:cloud,0.0
+2607.13613,v2,2,False,0,only gemma4:cloud,1.0
+2607.13613,v2,3,False,0,only gemma4:cloud,1.0
+2607.13613,v2,4,False,0,only gemma4:cloud,1.0
+2607.13613,v3,1,False,0,only gemma4:cloud,0.0
+2607.13613,v3,2,False,0,only gemma4:cloud,1.0
+2607.13613,v3,3,False,0,only gemma4:cloud,1.0
+2607.13613,v3,4,False,0,only gemma4:cloud,1.0
+2607.14293,v0,0,True,0,only gemma4:cloud,1.0
+2607.14293,v1,1,False,0,only gemma4:cloud,0.0
+2607.14293,v1,2,False,0,only gemma4:cloud,0.0
+2607.14293,v1,3,False,0,only gemma4:cloud,0.0
+2607.14293,v1,4,False,0,only gemma4:cloud,0.0
+2607.14293,v2,1,False,0,only gemma4:cloud,0.0
+2607.14293,v2,2,False,0,only gemma4:cloud,1.0
+2607.14293,v2,3,False,0,only gemma4:cloud,0.0
+2607.14293,v2,4,False,0,only gemma4:cloud,0.0
+2607.14293,v3,1,False,0,only gemma4:cloud,0.0
+2607.14293,v3,2,False,0,only gemma4:cloud,0.0
+2607.14293,v3,3,False,0,only gemma4:cloud,0.0
+2607.14293,v3,4,False,0,only gemma4:cloud,0.0
+2607.13511,v0,0,True,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v1,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v1,2,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v1,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v1,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v2,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v2,2,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v2,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v2,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v3,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v3,2,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v3,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v3,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13613,v0,0,True,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v1,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13613,v1,2,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v1,3,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v1,4,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v2,1,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v2,2,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v2,3,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v2,4,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v3,1,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v3,2,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.13613,v3,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13613,v3,4,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.14293,v0,0,True,0,only kimi-k3.1-pro:cloud,1.0
+2607.14293,v1,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v1,2,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.14293,v1,3,False,0,only kimi-k3.1-pro:cloud,1.0
+2607.14293,v1,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v2,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v2,2,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v2,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v2,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v3,1,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v3,2,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v3,3,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.14293,v3,4,False,0,only kimi-k3.1-pro:cloud,0.0
+2607.13511,v0,0,True,0,naive Bayes,0.27294294448637807
+2607.13511,v1,1,False,0,naive Bayes,0.7786130972748819
+2607.13511,v1,2,False,0,naive Bayes,0.8476260934721928
+2607.13511,v1,3,False,0,naive Bayes,0.8476260934721928
+2607.13511,v1,4,False,0,naive Bayes,0.8476260934721928
+2607.13511,v2,1,False,0,naive Bayes,0.7786130972748819
+2607.13511,v2,2,False,0,naive Bayes,0.8476260934721928
+2607.13511,v2,3,False,0,naive Bayes,0.8476260934721928
+2607.13511,v2,4,False,0,naive Bayes,0.8476260934721928
+2607.13511,v3,1,False,0,naive Bayes,0.8476260934721928
+2607.13511,v3,2,False,0,naive Bayes,0.8476260934721928
+2607.13511,v3,3,False,0,naive Bayes,0.8476260934721928
+2607.13511,v3,4,False,0,naive Bayes,0.8476260934721928
+2607.13613,v0,0,True,0,naive Bayes,0.8000831494418503
+2607.13613,v1,1,False,0,naive Bayes,0.8476260934721928
+2607.13613,v1,2,False,0,naive Bayes,0.29932159643227985
+2607.13613,v1,3,False,0,naive Bayes,0.29932159643227985
+2607.13613,v1,4,False,0,naive Bayes,0.8635759654033479
+2607.13613,v2,1,False,0,naive Bayes,0.8635759654033479
+2607.13613,v2,2,False,0,naive Bayes,0.403228561143133
+2607.13613,v2,3,False,0,naive Bayes,0.403228561143133
+2607.13613,v2,4,False,0,naive Bayes,0.403228561143133
+2607.13613,v3,1,False,0,naive Bayes,0.8000831494418503
+2607.13613,v3,2,False,0,naive Bayes,0.29932159643227985
+2607.13613,v3,3,False,0,naive Bayes,0.27294294448637807
+2607.13613,v3,4,False,0,naive Bayes,0.29932159643227985
+2607.14293,v0,0,True,0,naive Bayes,0.29932159643227985
+2607.14293,v1,1,False,0,naive Bayes,0.8476260934721928
+2607.14293,v1,2,False,0,naive Bayes,0.8000831494418503
+2607.14293,v1,3,False,0,naive Bayes,0.8635759654033479
+2607.14293,v1,4,False,0,naive Bayes,0.8476260934721928
+2607.14293,v2,1,False,0,naive Bayes,0.8476260934721928
+2607.14293,v2,2,False,0,naive Bayes,0.27294294448637807
+2607.14293,v2,3,False,0,naive Bayes,0.7786130972748819
+2607.14293,v2,4,False,0,naive Bayes,0.7786130972748819
+2607.14293,v3,1,False,0,naive Bayes,0.8476260934721928
+2607.14293,v3,2,False,0,naive Bayes,0.7786130972748819
+2607.14293,v3,3,False,0,naive Bayes,0.7786130972748819
+2607.14293,v3,4,False,0,naive Bayes,0.8476260934721928
+2607.13511,v0,0,True,0,constant 1/2,0.5
+2607.13511,v1,1,False,0,constant 1/2,0.5
+2607.13511,v1,2,False,0,constant 1/2,0.5
+2607.13511,v1,3,False,0,constant 1/2,0.5
+2607.13511,v1,4,False,0,constant 1/2,0.5
+2607.13511,v2,1,False,0,constant 1/2,0.5
+2607.13511,v2,2,False,0,constant 1/2,0.5
+2607.13511,v2,3,False,0,constant 1/2,0.5
+2607.13511,v2,4,False,0,constant 1/2,0.5
+2607.13511,v3,1,False,0,constant 1/2,0.5
+2607.13511,v3,2,False,0,constant 1/2,0.5
+2607.13511,v3,3,False,0,constant 1/2,0.5
+2607.13511,v3,4,False,0,constant 1/2,0.5
+2607.13613,v0,0,True,0,constant 1/2,0.5
+2607.13613,v1,1,False,0,constant 1/2,0.5
+2607.13613,v1,2,False,0,constant 1/2,0.5
+2607.13613,v1,3,False,0,constant 1/2,0.5
+2607.13613,v1,4,False,0,constant 1/2,0.5
+2607.13613,v2,1,False,0,constant 1/2,0.5
+2607.13613,v2,2,False,0,constant 1/2,0.5
+2607.13613,v2,3,False,0,constant 1/2,0.5
+2607.13613,v2,4,False,0,constant 1/2,0.5
+2607.13613,v3,1,False,0,constant 1/2,0.5
+2607.13613,v3,2,False,0,constant 1/2,0.5
+2607.13613,v3,3,False,0,constant 1/2,0.5
+2607.13613,v3,4,False,0,constant 1/2,0.5
+2607.14293,v0,0,True,0,constant 1/2,0.5
+2607.14293,v1,1,False,0,constant 1/2,0.5
+2607.14293,v1,2,False,0,constant 1/2,0.5
+2607.14293,v1,3,False,0,constant 1/2,0.5
+2607.14293,v1,4,False,0,constant 1/2,0.5
+2607.14293,v2,1,False,0,constant 1/2,0.5
+2607.14293,v2,2,False,0,constant 1/2,0.5
+2607.14293,v2,3,False,0,constant 1/2,0.5
+2607.14293,v2,4,False,0,constant 1/2,0.5
+2607.14293,v3,1,False,0,constant 1/2,0.5
+2607.14293,v3,2,False,0,constant 1/2,0.5
+2607.14293,v3,3,False,0,constant 1/2,0.5
+2607.14293,v3,4,False,0,constant 1/2,0.5
+2607.13468,v0,0,True,1,max-normalized,1.0
+2607.13468,v1,1,False,1,max-normalized,0.8023834931840952
+2607.13468,v1,2,False,1,max-normalized,1.0
+2607.13468,v1,3,False,1,max-normalized,1.0
+2607.13468,v1,4,False,1,max-normalized,0.0
+2607.13468,v2,1,False,1,max-normalized,0.8023834931840952
+2607.13468,v2,2,False,1,max-normalized,0.8023834931840952
+2607.13468,v2,3,False,1,max-normalized,1.0
+2607.13468,v2,4,False,1,max-normalized,1.0
+2607.13468,v3,1,False,1,max-normalized,0.8023834931840952
+2607.13468,v3,2,False,1,max-normalized,1.0
+2607.13468,v3,3,False,1,max-normalized,0.6744947344208525
+2607.13468,v3,4,False,1,max-normalized,0.0
+2607.13618,v0,0,True,1,max-normalized,0.1976165068159048
+2607.13618,v1,1,False,1,max-normalized,0.0
+2607.13618,v1,2,False,1,max-normalized,0.32550526557914755
+2607.13618,v1,3,False,1,max-normalized,0.5231217723950523
+2607.13618,v1,4,False,1,max-normalized,0.32550526557914755
+2607.13618,v2,1,False,1,max-normalized,0.0
+2607.13618,v2,2,False,1,max-normalized,0.32550526557914755
+2607.13618,v2,3,False,1,max-normalized,0.1976165068159048
+2607.13618,v2,4,False,1,max-normalized,0.32550526557914755
+2607.13618,v3,1,False,1,max-normalized,0.32550526557914755
+2607.13618,v3,2,False,1,max-normalized,0.32550526557914755
+2607.13618,v3,3,False,1,max-normalized,0.0
+2607.13618,v3,4,False,1,max-normalized,0.5231217723950523
+2607.14287,v0,0,True,1,max-normalized,0.5231217723950523
+2607.14287,v1,1,False,1,max-normalized,1.0
+2607.14287,v1,2,False,1,max-normalized,0.8023834931840952
+2607.14287,v1,3,False,1,max-normalized,1.0
+2607.14287,v1,4,False,1,max-normalized,1.0
+2607.14287,v2,1,False,1,max-normalized,0.0
+2607.14287,v2,2,False,1,max-normalized,1.0
+2607.14287,v2,3,False,1,max-normalized,1.0
+2607.14287,v2,4,False,1,max-normalized,0.0
+2607.14287,v3,1,False,1,max-normalized,0.0
+2607.14287,v3,2,False,1,max-normalized,1.0
+2607.14287,v3,3,False,1,max-normalized,1.0
+2607.14287,v3,4,False,1,max-normalized,0.8023834931840952
+2607.13468,v0,0,True,1,noisy-OR,0.9999999999999999
+2607.13468,v1,1,False,1,noisy-OR,0.8081838299316281
+2607.13468,v1,2,False,1,noisy-OR,0.9999999999999999
+2607.13468,v1,3,False,1,noisy-OR,0.9999999999999999
+2607.13468,v1,4,False,1,noisy-OR,0.0
+2607.13468,v2,1,False,1,noisy-OR,0.8081838299316281
+2607.13468,v2,2,False,1,noisy-OR,0.8081838299316281
+2607.13468,v2,3,False,1,noisy-OR,0.9999999999999999
+2607.13468,v2,4,False,1,noisy-OR,0.9999999999999999
+2607.13468,v3,1,False,1,noisy-OR,0.8081838299316281
+2607.13468,v3,2,False,1,noisy-OR,0.9999999999999999
+2607.13468,v3,3,False,1,noisy-OR,0.6926966823081822
+2607.13468,v3,4,False,1,noisy-OR,0.0
+2607.13618,v0,0,True,1,noisy-OR,0.19181617006837184
+2607.13618,v1,1,False,1,noisy-OR,0.0
+2607.13618,v1,2,False,1,noisy-OR,0.30730331769181773
+2607.13618,v1,3,False,1,noisy-OR,0.49911948776018955
+2607.13618,v1,4,False,1,noisy-OR,0.30730331769181773
+2607.13618,v2,1,False,1,noisy-OR,0.0
+2607.13618,v2,2,False,1,noisy-OR,0.30730331769181773
+2607.13618,v2,3,False,1,noisy-OR,0.19181617006837184
+2607.13618,v2,4,False,1,noisy-OR,0.30730331769181773
+2607.13618,v3,1,False,1,noisy-OR,0.30730331769181773
+2607.13618,v3,2,False,1,noisy-OR,0.30730331769181773
+2607.13618,v3,3,False,1,noisy-OR,0.0
+2607.13618,v3,4,False,1,noisy-OR,0.49911948776018955
+2607.14287,v0,0,True,1,noisy-OR,0.49911948776018955
+2607.14287,v1,1,False,1,noisy-OR,0.9999999999999999
+2607.14287,v1,2,False,1,noisy-OR,0.8081838299316281
+2607.14287,v1,3,False,1,noisy-OR,0.9999999999999999
+2607.14287,v1,4,False,1,noisy-OR,0.9999999999999999
+2607.14287,v2,1,False,1,noisy-OR,0.0
+2607.14287,v2,2,False,1,noisy-OR,0.9999999999999999
+2607.14287,v2,3,False,1,noisy-OR,0.9999999999999999
+2607.14287,v2,4,False,1,noisy-OR,0.0
+2607.14287,v3,1,False,1,noisy-OR,0.0
+2607.14287,v3,2,False,1,noisy-OR,0.9999999999999999
+2607.14287,v3,3,False,1,noisy-OR,0.9999999999999999
+2607.14287,v3,4,False,1,noisy-OR,0.8081838299316281
+2607.13468,v0,0,True,1,product,0.9999999999999999
+2607.13468,v1,1,False,1,product,0.8081711150484258
+2607.13468,v1,2,False,1,product,0.9999999999999999
+2607.13468,v1,3,False,1,product,0.9999999999999999
+2607.13468,v1,4,False,1,product,0.0
+2607.13468,v2,1,False,1,product,0.8081711150484258
+2607.13468,v2,2,False,1,product,0.8081711150484258
+2607.13468,v2,3,False,1,product,0.9999999999999999
+2607.13468,v2,4,False,1,product,0.9999999999999999
+2607.13468,v3,1,False,1,product,0.8081711150484258
+2607.13468,v3,2,False,1,product,0.9999999999999999
+2607.13468,v3,3,False,1,product,0.6926763152767684
+2607.13468,v3,4,False,1,product,0.0
+2607.13618,v0,0,True,1,product,0.19182888495157416
+2607.13618,v1,1,False,1,product,0.0
+2607.13618,v1,2,False,1,product,0.30732368472323146
+2607.13618,v1,3,False,1,product,0.4991525696748056
+2607.13618,v1,4,False,1,product,0.30732368472323146
+2607.13618,v2,1,False,1,product,0.0
+2607.13618,v2,2,False,1,product,0.30732368472323146
+2607.13618,v2,3,False,1,product,0.19182888495157416
+2607.13618,v2,4,False,1,product,0.30732368472323146
+2607.13618,v3,1,False,1,product,0.30732368472323146
+2607.13618,v3,2,False,1,product,0.30732368472323146
+2607.13618,v3,3,False,1,product,0.0
+2607.13618,v3,4,False,1,product,0.4991525696748056
+2607.14287,v0,0,True,1,product,0.4991525696748056
+2607.14287,v1,1,False,1,product,0.9999999999999999
+2607.14287,v1,2,False,1,product,0.8081711150484258
+2607.14287,v1,3,False,1,product,0.9999999999999999
+2607.14287,v1,4,False,1,product,0.9999999999999999
+2607.14287,v2,1,False,1,product,0.0
+2607.14287,v2,2,False,1,product,0.9999999999999999
+2607.14287,v2,3,False,1,product,0.9999999999999999
+2607.14287,v2,4,False,1,product,0.0
+2607.14287,v3,1,False,1,product,0.0
+2607.14287,v3,2,False,1,product,0.9999999999999999
+2607.14287,v3,3,False,1,product,0.9999999999999999
+2607.14287,v3,4,False,1,product,0.8081711150484258
+2607.13468,v0,0,True,1,coherent-pessimistic,1.0
+2607.13468,v1,1,False,1,coherent-pessimistic,0.8080101764532079
+2607.13468,v1,2,False,1,coherent-pessimistic,1.0
+2607.13468,v1,3,False,1,coherent-pessimistic,1.0
+2607.13468,v1,4,False,1,coherent-pessimistic,0.0
+2607.13468,v2,1,False,1,coherent-pessimistic,0.8080101764532079
+2607.13468,v2,2,False,1,coherent-pessimistic,0.8080101764532079
+2607.13468,v2,3,False,1,coherent-pessimistic,1.0
+2607.13468,v2,4,False,1,coherent-pessimistic,1.0
+2607.13468,v3,1,False,1,coherent-pessimistic,0.8080101764532079
+2607.13468,v3,2,False,1,coherent-pessimistic,1.0
+2607.13468,v3,3,False,1,coherent-pessimistic,0.6924092963907282
+2607.13468,v3,4,False,1,coherent-pessimistic,0.0
+2607.13618,v0,0,True,1,coherent-pessimistic,0.19198982354679223
+2607.13618,v1,1,False,1,coherent-pessimistic,0.0
+2607.13618,v1,2,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v1,3,False,1,coherent-pessimistic,0.49958052715606416
+2607.13618,v1,4,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v2,1,False,1,coherent-pessimistic,0.0
+2607.13618,v2,2,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v2,3,False,1,coherent-pessimistic,0.19198982354679223
+2607.13618,v2,4,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v3,1,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v3,2,False,1,coherent-pessimistic,0.30759070360927193
+2607.13618,v3,3,False,1,coherent-pessimistic,0.0
+2607.13618,v3,4,False,1,coherent-pessimistic,0.49958052715606416
+2607.14287,v0,0,True,1,coherent-pessimistic,0.49958052715606416
+2607.14287,v1,1,False,1,coherent-pessimistic,1.0
+2607.14287,v1,2,False,1,coherent-pessimistic,0.8080101764532079
+2607.14287,v1,3,False,1,coherent-pessimistic,1.0
+2607.14287,v1,4,False,1,coherent-pessimistic,1.0
+2607.14287,v2,1,False,1,coherent-pessimistic,0.0
+2607.14287,v2,2,False,1,coherent-pessimistic,1.0
+2607.14287,v2,3,False,1,coherent-pessimistic,1.0
+2607.14287,v2,4,False,1,coherent-pessimistic,0.0
+2607.14287,v3,1,False,1,coherent-pessimistic,0.0
+2607.14287,v3,2,False,1,coherent-pessimistic,1.0
+2607.14287,v3,3,False,1,coherent-pessimistic,1.0
+2607.14287,v3,4,False,1,coherent-pessimistic,0.8080101764532079
+2607.13468,v0,0,True,1,coherent-optimistic,1.0
+2607.13468,v1,1,False,1,coherent-optimistic,0.8082224091866057
+2607.13468,v1,2,False,1,coherent-optimistic,1.0
+2607.13468,v1,3,False,1,coherent-optimistic,1.0
+2607.13468,v1,4,False,1,coherent-optimistic,0.0
+2607.13468,v2,1,False,1,coherent-optimistic,0.8082224091866057
+2607.13468,v2,2,False,1,coherent-optimistic,0.8082224091866057
+2607.13468,v2,3,False,1,coherent-optimistic,1.0
+2607.13468,v2,4,False,1,coherent-optimistic,1.0
+2607.13468,v3,1,False,1,coherent-optimistic,0.8082224091866057
+2607.13468,v3,2,False,1,coherent-optimistic,1.0
+2607.13468,v3,3,False,1,coherent-optimistic,0.6927556283059257
+2607.13468,v3,4,False,1,coherent-optimistic,0.0
+2607.13618,v0,0,True,1,coherent-optimistic,0.19177759081339427
+2607.13618,v1,1,False,1,coherent-optimistic,0.0
+2607.13618,v1,2,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v1,3,False,1,coherent-optimistic,0.49902196250746855
+2607.13618,v1,4,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v2,1,False,1,coherent-optimistic,0.0
+2607.13618,v2,2,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v2,3,False,1,coherent-optimistic,0.19177759081339427
+2607.13618,v2,4,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v3,1,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v3,2,False,1,coherent-optimistic,0.3072443716940743
+2607.13618,v3,3,False,1,coherent-optimistic,0.0
+2607.13618,v3,4,False,1,coherent-optimistic,0.49902196250746855
+2607.14287,v0,0,True,1,coherent-optimistic,0.49902196250746855
+2607.14287,v1,1,False,1,coherent-optimistic,1.0
+2607.14287,v1,2,False,1,coherent-optimistic,0.8082224091866057
+2607.14287,v1,3,False,1,coherent-optimistic,1.0
+2607.14287,v1,4,False,1,coherent-optimistic,1.0
+2607.14287,v2,1,False,1,coherent-optimistic,0.0
+2607.14287,v2,2,False,1,coherent-optimistic,1.0
+2607.14287,v2,3,False,1,coherent-optimistic,1.0
+2607.14287,v2,4,False,1,coherent-optimistic,0.0
+2607.14287,v3,1,False,1,coherent-optimistic,0.0
+2607.14287,v3,2,False,1,coherent-optimistic,1.0
+2607.14287,v3,3,False,1,coherent-optimistic,1.0
+2607.14287,v3,4,False,1,coherent-optimistic,0.8082224091866057
+2607.13468,v0,0,True,1,mamdani,1.0
+2607.13468,v1,1,False,1,mamdani,0.7991675256602877
+2607.13468,v1,2,False,1,mamdani,1.0
+2607.13468,v1,3,False,1,mamdani,1.0
+2607.13468,v1,4,False,1,mamdani,0.0
+2607.13468,v2,1,False,1,mamdani,0.7991675256602877
+2607.13468,v2,2,False,1,mamdani,0.7991675256602877
+2607.13468,v2,3,False,1,mamdani,1.0
+2607.13468,v2,4,False,1,mamdani,1.0
+2607.13468,v3,1,False,1,mamdani,0.7991675256602877
+2607.13468,v3,2,False,1,mamdani,1.0
+2607.13468,v3,3,False,1,mamdani,0.6682666374368008
+2607.13468,v3,4,False,1,mamdani,0.0
+2607.13618,v0,0,True,1,mamdani,0.20083247433971219
+2607.13618,v1,1,False,1,mamdani,0.0
+2607.13618,v1,2,False,1,mamdani,0.33173336256319913
+2607.13618,v1,3,False,1,mamdani,0.5325658369029114
+2607.13618,v1,4,False,1,mamdani,0.33173336256319913
+2607.13618,v2,1,False,1,mamdani,0.0
+2607.13618,v2,2,False,1,mamdani,0.33173336256319913
+2607.13618,v2,3,False,1,mamdani,0.20083247433971219
+2607.13618,v2,4,False,1,mamdani,0.33173336256319913
+2607.13618,v3,1,False,1,mamdani,0.33173336256319913
+2607.13618,v3,2,False,1,mamdani,0.33173336256319913
+2607.13618,v3,3,False,1,mamdani,0.0
+2607.13618,v3,4,False,1,mamdani,0.5325658369029114
+2607.14287,v0,0,True,1,mamdani,0.5325658369029114
+2607.14287,v1,1,False,1,mamdani,1.0
+2607.14287,v1,2,False,1,mamdani,0.7991675256602877
+2607.14287,v1,3,False,1,mamdani,1.0
+2607.14287,v1,4,False,1,mamdani,1.0
+2607.14287,v2,1,False,1,mamdani,0.0
+2607.14287,v2,2,False,1,mamdani,1.0
+2607.14287,v2,3,False,1,mamdani,1.0
+2607.14287,v2,4,False,1,mamdani,0.0
+2607.14287,v3,1,False,1,mamdani,0.0
+2607.14287,v3,2,False,1,mamdani,1.0
+2607.14287,v3,3,False,1,mamdani,1.0
+2607.14287,v3,4,False,1,mamdani,0.7991675256602877
+2607.13468,v0,0,True,1,proportional,0.9999999999999999
+2607.13468,v1,1,False,1,proportional,0.7585877862595419
+2607.13468,v1,2,False,1,proportional,0.9999999999999999
+2607.13468,v1,3,False,1,proportional,0.9999999999999999
+2607.13468,v1,4,False,1,proportional,0.0
+2607.13468,v2,1,False,1,proportional,0.7585877862595419
+2607.13468,v2,2,False,1,proportional,0.7585877862595419
+2607.13468,v2,3,False,1,proportional,0.9999999999999999
+2607.13468,v2,4,False,1,proportional,0.9999999999999999
+2607.13468,v3,1,False,1,proportional,0.7585877862595419
+2607.13468,v3,2,False,1,proportional,0.9999999999999999
+2607.13468,v3,3,False,1,proportional,0.6650763358778626
+2607.13468,v3,4,False,1,proportional,0.0
+2607.13618,v0,0,True,1,proportional,0.24141221374045801
+2607.13618,v1,1,False,1,proportional,0.0
+2607.13618,v1,2,False,1,proportional,0.33492366412213737
+2607.13618,v1,3,False,1,proportional,0.5763358778625953
+2607.13618,v1,4,False,1,proportional,0.33492366412213737
+2607.13618,v2,1,False,1,proportional,0.0
+2607.13618,v2,2,False,1,proportional,0.33492366412213737
+2607.13618,v2,3,False,1,proportional,0.24141221374045801
+2607.13618,v2,4,False,1,proportional,0.33492366412213737
+2607.13618,v3,1,False,1,proportional,0.33492366412213737
+2607.13618,v3,2,False,1,proportional,0.33492366412213737
+2607.13618,v3,3,False,1,proportional,0.0
+2607.13618,v3,4,False,1,proportional,0.5763358778625953
+2607.14287,v0,0,True,1,proportional,0.5763358778625953
+2607.14287,v1,1,False,1,proportional,0.9999999999999999
+2607.14287,v1,2,False,1,proportional,0.7585877862595419
+2607.14287,v1,3,False,1,proportional,0.9999999999999999
+2607.14287,v1,4,False,1,proportional,0.9999999999999999
+2607.14287,v2,1,False,1,proportional,0.0
+2607.14287,v2,2,False,1,proportional,0.9999999999999999
+2607.14287,v2,3,False,1,proportional,0.9999999999999999
+2607.14287,v2,4,False,1,proportional,0.0
+2607.14287,v3,1,False,1,proportional,0.0
+2607.14287,v3,2,False,1,proportional,0.9999999999999999
+2607.14287,v3,3,False,1,proportional,0.9999999999999999
+2607.14287,v3,4,False,1,proportional,0.7585877862595419
+2607.13468,v0,0,True,1,uniform,1.0
+2607.13468,v1,1,False,1,uniform,0.6666666666666666
+2607.13468,v1,2,False,1,uniform,1.0
+2607.13468,v1,3,False,1,uniform,1.0
+2607.13468,v1,4,False,1,uniform,0.0
+2607.13468,v2,1,False,1,uniform,0.6666666666666666
+2607.13468,v2,2,False,1,uniform,0.6666666666666666
+2607.13468,v2,3,False,1,uniform,1.0
+2607.13468,v2,4,False,1,uniform,1.0
+2607.13468,v3,1,False,1,uniform,0.6666666666666666
+2607.13468,v3,2,False,1,uniform,1.0
+2607.13468,v3,3,False,1,uniform,0.6666666666666666
+2607.13468,v3,4,False,1,uniform,0.0
+2607.13618,v0,0,True,1,uniform,0.3333333333333333
+2607.13618,v1,1,False,1,uniform,0.0
+2607.13618,v1,2,False,1,uniform,0.3333333333333333
+2607.13618,v1,3,False,1,uniform,0.6666666666666666
+2607.13618,v1,4,False,1,uniform,0.3333333333333333
+2607.13618,v2,1,False,1,uniform,0.0
+2607.13618,v2,2,False,1,uniform,0.3333333333333333
+2607.13618,v2,3,False,1,uniform,0.3333333333333333
+2607.13618,v2,4,False,1,uniform,0.3333333333333333
+2607.13618,v3,1,False,1,uniform,0.3333333333333333
+2607.13618,v3,2,False,1,uniform,0.3333333333333333
+2607.13618,v3,3,False,1,uniform,0.0
+2607.13618,v3,4,False,1,uniform,0.6666666666666666
+2607.14287,v0,0,True,1,uniform,0.6666666666666666
+2607.14287,v1,1,False,1,uniform,1.0
+2607.14287,v1,2,False,1,uniform,0.6666666666666666
+2607.14287,v1,3,False,1,uniform,1.0
+2607.14287,v1,4,False,1,uniform,1.0
+2607.14287,v2,1,False,1,uniform,0.0
+2607.14287,v2,2,False,1,uniform,1.0
+2607.14287,v2,3,False,1,uniform,1.0
+2607.14287,v2,4,False,1,uniform,0.0
+2607.14287,v3,1,False,1,uniform,0.0
+2607.14287,v3,2,False,1,uniform,1.0
+2607.14287,v3,3,False,1,uniform,1.0
+2607.14287,v3,4,False,1,uniform,0.6666666666666666
+2607.13468,v0,0,True,1,best single,1.0
+2607.13468,v1,1,False,1,best single,1.0
+2607.13468,v1,2,False,1,best single,1.0
+2607.13468,v1,3,False,1,best single,1.0
+2607.13468,v1,4,False,1,best single,0.0
+2607.13468,v2,1,False,1,best single,1.0
+2607.13468,v2,2,False,1,best single,1.0
+2607.13468,v2,3,False,1,best single,1.0
+2607.13468,v2,4,False,1,best single,1.0
+2607.13468,v3,1,False,1,best single,1.0
+2607.13468,v3,2,False,1,best single,1.0
+2607.13468,v3,3,False,1,best single,1.0
+2607.13468,v3,4,False,1,best single,0.0
+2607.13618,v0,0,True,1,best single,0.0
+2607.13618,v1,1,False,1,best single,0.0
+2607.13618,v1,2,False,1,best single,0.0
+2607.13618,v1,3,False,1,best single,0.0
+2607.13618,v1,4,False,1,best single,0.0
+2607.13618,v2,1,False,1,best single,0.0
+2607.13618,v2,2,False,1,best single,0.0
+2607.13618,v2,3,False,1,best single,0.0
+2607.13618,v2,4,False,1,best single,0.0
+2607.13618,v3,1,False,1,best single,0.0
+2607.13618,v3,2,False,1,best single,0.0
+2607.13618,v3,3,False,1,best single,0.0
+2607.13618,v3,4,False,1,best single,0.0
+2607.14287,v0,0,True,1,best single,0.0
+2607.14287,v1,1,False,1,best single,1.0
+2607.14287,v1,2,False,1,best single,1.0
+2607.14287,v1,3,False,1,best single,1.0
+2607.14287,v1,4,False,1,best single,1.0
+2607.14287,v2,1,False,1,best single,0.0
+2607.14287,v2,2,False,1,best single,1.0
+2607.14287,v2,3,False,1,best single,1.0
+2607.14287,v2,4,False,1,best single,0.0
+2607.14287,v3,1,False,1,best single,0.0
+2607.14287,v3,2,False,1,best single,1.0
+2607.14287,v3,3,False,1,best single,1.0
+2607.14287,v3,4,False,1,best single,1.0
+2607.13468,v0,0,True,1,only mistral-large-4:cloud,1.0
+2607.13468,v1,1,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v1,2,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v1,3,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v1,4,False,1,only mistral-large-4:cloud,0.0
+2607.13468,v2,1,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v2,2,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v2,3,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v2,4,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v3,1,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v3,2,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v3,3,False,1,only mistral-large-4:cloud,0.0
+2607.13468,v3,4,False,1,only mistral-large-4:cloud,0.0
+2607.13618,v0,0,True,1,only mistral-large-4:cloud,0.0
+2607.13618,v1,1,False,1,only mistral-large-4:cloud,0.0
+2607.13618,v1,2,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v1,3,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v1,4,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v2,1,False,1,only mistral-large-4:cloud,0.0
+2607.13618,v2,2,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v2,3,False,1,only mistral-large-4:cloud,0.0
+2607.13618,v2,4,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v3,1,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v3,2,False,1,only mistral-large-4:cloud,1.0
+2607.13618,v3,3,False,1,only mistral-large-4:cloud,0.0
+2607.13618,v3,4,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v0,0,True,1,only mistral-large-4:cloud,1.0
+2607.14287,v1,1,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v1,2,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v1,3,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v1,4,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v2,1,False,1,only mistral-large-4:cloud,0.0
+2607.14287,v2,2,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v2,3,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v2,4,False,1,only mistral-large-4:cloud,0.0
+2607.14287,v3,1,False,1,only mistral-large-4:cloud,0.0
+2607.14287,v3,2,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v3,3,False,1,only mistral-large-4:cloud,1.0
+2607.14287,v3,4,False,1,only mistral-large-4:cloud,1.0
+2607.13468,v0,0,True,1,only gemma4:cloud,1.0
+2607.13468,v1,1,False,1,only gemma4:cloud,0.0
+2607.13468,v1,2,False,1,only gemma4:cloud,1.0
+2607.13468,v1,3,False,1,only gemma4:cloud,1.0
+2607.13468,v1,4,False,1,only gemma4:cloud,0.0
+2607.13468,v2,1,False,1,only gemma4:cloud,0.0
+2607.13468,v2,2,False,1,only gemma4:cloud,0.0
+2607.13468,v2,3,False,1,only gemma4:cloud,1.0
+2607.13468,v2,4,False,1,only gemma4:cloud,1.0
+2607.13468,v3,1,False,1,only gemma4:cloud,0.0
+2607.13468,v3,2,False,1,only gemma4:cloud,1.0
+2607.13468,v3,3,False,1,only gemma4:cloud,1.0
+2607.13468,v3,4,False,1,only gemma4:cloud,0.0
+2607.13618,v0,0,True,1,only gemma4:cloud,1.0
+2607.13618,v1,1,False,1,only gemma4:cloud,0.0
+2607.13618,v1,2,False,1,only gemma4:cloud,0.0
+2607.13618,v1,3,False,1,only gemma4:cloud,1.0
+2607.13618,v1,4,False,1,only gemma4:cloud,0.0
+2607.13618,v2,1,False,1,only gemma4:cloud,0.0
+2607.13618,v2,2,False,1,only gemma4:cloud,0.0
+2607.13618,v2,3,False,1,only gemma4:cloud,1.0
+2607.13618,v2,4,False,1,only gemma4:cloud,0.0
+2607.13618,v3,1,False,1,only gemma4:cloud,0.0
+2607.13618,v3,2,False,1,only gemma4:cloud,0.0
+2607.13618,v3,3,False,1,only gemma4:cloud,0.0
+2607.13618,v3,4,False,1,only gemma4:cloud,1.0
+2607.14287,v0,0,True,1,only gemma4:cloud,1.0
+2607.14287,v1,1,False,1,only gemma4:cloud,1.0
+2607.14287,v1,2,False,1,only gemma4:cloud,0.0
+2607.14287,v1,3,False,1,only gemma4:cloud,1.0
+2607.14287,v1,4,False,1,only gemma4:cloud,1.0
+2607.14287,v2,1,False,1,only gemma4:cloud,0.0
+2607.14287,v2,2,False,1,only gemma4:cloud,1.0
+2607.14287,v2,3,False,1,only gemma4:cloud,1.0
+2607.14287,v2,4,False,1,only gemma4:cloud,0.0
+2607.14287,v3,1,False,1,only gemma4:cloud,0.0
+2607.14287,v3,2,False,1,only gemma4:cloud,1.0
+2607.14287,v3,3,False,1,only gemma4:cloud,1.0
+2607.14287,v3,4,False,1,only gemma4:cloud,0.0
+2607.13468,v0,0,True,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v1,1,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v1,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v1,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v1,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13468,v2,1,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v2,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v2,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v2,4,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v3,1,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v3,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v3,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v3,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v0,0,True,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v1,1,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v1,2,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v1,3,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v1,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v2,1,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v2,2,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v2,3,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v2,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v3,1,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v3,2,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v3,3,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.13618,v3,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.14287,v0,0,True,1,only kimi-k3.1-pro:cloud,0.0
+2607.14287,v1,1,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v1,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v1,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v1,4,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v2,1,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.14287,v2,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v2,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v2,4,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.14287,v3,1,False,1,only kimi-k3.1-pro:cloud,0.0
+2607.14287,v3,2,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v3,3,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.14287,v3,4,False,1,only kimi-k3.1-pro:cloud,1.0
+2607.13468,v0,0,True,1,naive Bayes,0.21292349266445112
+2607.13468,v1,1,False,1,naive Bayes,0.6557057855716052
+2607.13468,v1,2,False,1,naive Bayes,0.21292349266445112
+2607.13468,v1,3,False,1,naive Bayes,0.21292349266445112
+2607.13468,v1,4,False,1,naive Bayes,0.9112700577358066
+2607.13468,v2,1,False,1,naive Bayes,0.6557057855716052
+2607.13468,v2,2,False,1,naive Bayes,0.6557057855716052
+2607.13468,v2,3,False,1,naive Bayes,0.21292349266445112
+2607.13468,v2,4,False,1,naive Bayes,0.21292349266445112
+2607.13468,v3,1,False,1,naive Bayes,0.6557057855716052
+2607.13468,v3,2,False,1,naive Bayes,0.21292349266445112
+2607.13468,v3,3,False,1,naive Bayes,0.5024772156962914
+2607.13468,v3,4,False,1,naive Bayes,0.9112700577358066
+2607.13618,v0,0,True,1,naive Bayes,0.5933022593975719
+2607.13618,v1,1,False,1,naive Bayes,0.9112700577358066
+2607.13618,v1,2,False,1,naive Bayes,0.7333997177861219
+2607.13618,v1,3,False,1,naive Bayes,0.28096745725984457
+2607.13618,v1,4,False,1,naive Bayes,0.7333997177861219
+2607.13618,v2,1,False,1,naive Bayes,0.9112700577358066
+2607.13618,v2,2,False,1,naive Bayes,0.7333997177861219
+2607.13618,v2,3,False,1,naive Bayes,0.5933022593975719
+2607.13618,v2,4,False,1,naive Bayes,0.7333997177861219
+2607.13618,v3,1,False,1,naive Bayes,0.7333997177861219
+2607.13618,v3,2,False,1,naive Bayes,0.7333997177861219
+2607.13618,v3,3,False,1,naive Bayes,0.9112700577358066
+2607.13618,v3,4,False,1,naive Bayes,0.28096745725984457
+2607.14287,v0,0,True,1,naive Bayes,0.28096745725984457
+2607.14287,v1,1,False,1,naive Bayes,0.21292349266445112
+2607.14287,v1,2,False,1,naive Bayes,0.6557057855716052
+2607.14287,v1,3,False,1,naive Bayes,0.21292349266445112
+2607.14287,v1,4,False,1,naive Bayes,0.21292349266445112
+2607.14287,v2,1,False,1,naive Bayes,0.9112700577358066
+2607.14287,v2,2,False,1,naive Bayes,0.21292349266445112
+2607.14287,v2,3,False,1,naive Bayes,0.21292349266445112
+2607.14287,v2,4,False,1,naive Bayes,0.9112700577358066
+2607.14287,v3,1,False,1,naive Bayes,0.9112700577358066
+2607.14287,v3,2,False,1,naive Bayes,0.21292349266445112
+2607.14287,v3,3,False,1,naive Bayes,0.21292349266445112
+2607.14287,v3,4,False,1,naive Bayes,0.6557057855716052
+2607.13468,v0,0,True,1,constant 1/2,0.5
+2607.13468,v1,1,False,1,constant 1/2,0.5
+2607.13468,v1,2,False,1,constant 1/2,0.5
+2607.13468,v1,3,False,1,constant 1/2,0.5
+2607.13468,v1,4,False,1,constant 1/2,0.5
+2607.13468,v2,1,False,1,constant 1/2,0.5
+2607.13468,v2,2,False,1,constant 1/2,0.5
+2607.13468,v2,3,False,1,constant 1/2,0.5
+2607.13468,v2,4,False,1,constant 1/2,0.5
+2607.13468,v3,1,False,1,constant 1/2,0.5
+2607.13468,v3,2,False,1,constant 1/2,0.5
+2607.13468,v3,3,False,1,constant 1/2,0.5
+2607.13468,v3,4,False,1,constant 1/2,0.5
+2607.13618,v0,0,True,1,constant 1/2,0.5
+2607.13618,v1,1,False,1,constant 1/2,0.5
+2607.13618,v1,2,False,1,constant 1/2,0.5
+2607.13618,v1,3,False,1,constant 1/2,0.5
+2607.13618,v1,4,False,1,constant 1/2,0.5
+2607.13618,v2,1,False,1,constant 1/2,0.5
+2607.13618,v2,2,False,1,constant 1/2,0.5
+2607.13618,v2,3,False,1,constant 1/2,0.5
+2607.13618,v2,4,False,1,constant 1/2,0.5
+2607.13618,v3,1,False,1,constant 1/2,0.5
+2607.13618,v3,2,False,1,constant 1/2,0.5
+2607.13618,v3,3,False,1,constant 1/2,0.5
+2607.13618,v3,4,False,1,constant 1/2,0.5
+2607.14287,v0,0,True,1,constant 1/2,0.5
+2607.14287,v1,1,False,1,constant 1/2,0.5
+2607.14287,v1,2,False,1,constant 1/2,0.5
+2607.14287,v1,3,False,1,constant 1/2,0.5
+2607.14287,v1,4,False,1,constant 1/2,0.5
+2607.14287,v2,1,False,1,constant 1/2,0.5
+2607.14287,v2,2,False,1,constant 1/2,0.5
+2607.14287,v2,3,False,1,constant 1/2,0.5
+2607.14287,v2,4,False,1,constant 1/2,0.5
+2607.14287,v3,1,False,1,constant 1/2,0.5
+2607.14287,v3,2,False,1,constant 1/2,0.5
+2607.14287,v3,3,False,1,constant 1/2,0.5
+2607.14287,v3,4,False,1,constant 1/2,0.5
+2607.13749,v0,0,True,2,max-normalized,0.5467522751337139
+2607.13749,v1,1,False,2,max-normalized,0.3603022082641218
+2607.13749,v1,2,False,2,max-normalized,0.3603022082641218
+2607.13749,v1,3,False,2,max-normalized,0.3603022082641218
+2607.13749,v1,4,False,2,max-normalized,0.0
+2607.13749,v2,1,False,2,max-normalized,0.0
+2607.13749,v2,2,False,2,max-normalized,0.5467522751337139
+2607.13749,v2,3,False,2,max-normalized,0.3603022082641218
+2607.13749,v2,4,False,2,max-normalized,0.0
+2607.13749,v3,1,False,2,max-normalized,0.3603022082641218
+2607.13749,v3,2,False,2,max-normalized,0.3603022082641218
+2607.13749,v3,3,False,2,max-normalized,0.3603022082641218
+2607.13749,v3,4,False,2,max-normalized,0.0
+2607.14008,v0,0,True,2,max-normalized,0.5467522751337139
+2607.14008,v1,1,False,2,max-normalized,0.3603022082641218
+2607.14008,v1,2,False,2,max-normalized,0.3603022082641218
+2607.14008,v1,3,False,2,max-normalized,0.5467522751337139
+2607.14008,v1,4,False,2,max-normalized,0.3603022082641218
+2607.14008,v2,1,False,2,max-normalized,0.5467522751337139
+2607.14008,v2,2,False,2,max-normalized,0.5467522751337139
+2607.14008,v2,3,False,2,max-normalized,0.5467522751337139
+2607.14008,v2,4,False,2,max-normalized,0.0
+2607.14008,v3,1,False,2,max-normalized,0.8135499331304079
+2607.14008,v3,2,False,2,max-normalized,1.0
+2607.14008,v3,3,False,2,max-normalized,0.8135499331304079
+2607.14008,v3,4,False,2,max-normalized,1.0
+2607.20554,v0,0,True,2,max-normalized,1.0
+2607.20554,v1,1,False,2,max-normalized,0.0
+2607.20554,v1,2,False,2,max-normalized,1.0
+2607.20554,v1,3,False,2,max-normalized,1.0
+2607.20554,v1,4,False,2,max-normalized,0.8135499331304079
+2607.20554,v2,1,False,2,max-normalized,0.8135499331304079
+2607.20554,v2,2,False,2,max-normalized,1.0
+2607.20554,v2,3,False,2,max-normalized,1.0
+2607.20554,v2,4,False,2,max-normalized,0.8135499331304079
+2607.20554,v3,1,False,2,max-normalized,0.8135499331304079
+2607.20554,v3,2,False,2,max-normalized,0.8135499331304079
+2607.20554,v3,3,False,2,max-normalized,1.0
+2607.20554,v3,4,False,2,max-normalized,0.0
+2607.13749,v0,0,True,2,noisy-OR,0.5303439936049615
+2607.13749,v1,1,False,2,noisy-OR,0.35453362708539715
+2607.13749,v1,2,False,2,noisy-OR,0.35453362708539715
+2607.13749,v1,3,False,2,noisy-OR,0.35453362708539715
+2607.13749,v1,4,False,2,noisy-OR,0.0
+2607.13749,v2,1,False,2,noisy-OR,0.0
+2607.13749,v2,2,False,2,noisy-OR,0.5303439936049615
+2607.13749,v2,3,False,2,noisy-OR,0.35453362708539715
+2607.13749,v2,4,False,2,noisy-OR,0.0
+2607.13749,v3,1,False,2,noisy-OR,0.35453362708539715
+2607.13749,v3,2,False,2,noisy-OR,0.35453362708539715
+2607.13749,v3,3,False,2,noisy-OR,0.35453362708539715
+2607.13749,v3,4,False,2,noisy-OR,0.0
+2607.14008,v0,0,True,2,noisy-OR,0.5303439936049615
+2607.14008,v1,1,False,2,noisy-OR,0.35453362708539715
+2607.14008,v1,2,False,2,noisy-OR,0.35453362708539715
+2607.14008,v1,3,False,2,noisy-OR,0.5303439936049615
+2607.14008,v1,4,False,2,noisy-OR,0.35453362708539715
+2607.14008,v2,1,False,2,noisy-OR,0.5303439936049615
+2607.14008,v2,2,False,2,noisy-OR,0.5303439936049615
+2607.14008,v2,3,False,2,noisy-OR,0.5303439936049615
+2607.14008,v2,4,False,2,noisy-OR,0.0
+2607.14008,v3,1,False,2,noisy-OR,0.8241896334804357
+2607.14008,v3,2,False,2,noisy-OR,1.0
+2607.14008,v3,3,False,2,noisy-OR,0.8241896334804357
+2607.14008,v3,4,False,2,noisy-OR,1.0
+2607.20554,v0,0,True,2,noisy-OR,1.0
+2607.20554,v1,1,False,2,noisy-OR,0.0
+2607.20554,v1,2,False,2,noisy-OR,1.0
+2607.20554,v1,3,False,2,noisy-OR,1.0
+2607.20554,v1,4,False,2,noisy-OR,0.8241896334804357
+2607.20554,v2,1,False,2,noisy-OR,0.8241896334804357
+2607.20554,v2,2,False,2,noisy-OR,1.0
+2607.20554,v2,3,False,2,noisy-OR,1.0
+2607.20554,v2,4,False,2,noisy-OR,0.8241896334804357
+2607.20554,v3,1,False,2,noisy-OR,0.8241896334804357
+2607.20554,v3,2,False,2,noisy-OR,0.8241896334804357
+2607.20554,v3,3,False,2,noisy-OR,1.0
+2607.20554,v3,4,False,2,noisy-OR,0.0
+2607.13749,v0,0,True,2,product,0.5303641268116697
+2607.13749,v1,1,False,2,product,0.35454470703457047
+2607.13749,v1,2,False,2,product,0.35454470703457047
+2607.13749,v1,3,False,2,product,0.35454470703457047
+2607.13749,v1,4,False,2,product,0.0
+2607.13749,v2,1,False,2,product,0.0
+2607.13749,v2,2,False,2,product,0.5303641268116697
+2607.13749,v2,3,False,2,product,0.35454470703457047
+2607.13749,v2,4,False,2,product,0.0
+2607.13749,v3,1,False,2,product,0.35454470703457047
+2607.13749,v3,2,False,2,product,0.35454470703457047
+2607.13749,v3,3,False,2,product,0.35454470703457047
+2607.13749,v3,4,False,2,product,0.0
+2607.14008,v0,0,True,2,product,0.5303641268116697
+2607.14008,v1,1,False,2,product,0.35454470703457047
+2607.14008,v1,2,False,2,product,0.35454470703457047
+2607.14008,v1,3,False,2,product,0.5303641268116697
+2607.14008,v1,4,False,2,product,0.35454470703457047
+2607.14008,v2,1,False,2,product,0.5303641268116697
+2607.14008,v2,2,False,2,product,0.5303641268116697
+2607.14008,v2,3,False,2,product,0.5303641268116697
+2607.14008,v2,4,False,2,product,0.0
+2607.14008,v3,1,False,2,product,0.8241805802229009
+2607.14008,v3,2,False,2,product,1.0
+2607.14008,v3,3,False,2,product,0.8241805802229009
+2607.14008,v3,4,False,2,product,1.0
+2607.20554,v0,0,True,2,product,1.0
+2607.20554,v1,1,False,2,product,0.0
+2607.20554,v1,2,False,2,product,1.0
+2607.20554,v1,3,False,2,product,1.0
+2607.20554,v1,4,False,2,product,0.8241805802229009
+2607.20554,v2,1,False,2,product,0.8241805802229009
+2607.20554,v2,2,False,2,product,1.0
+2607.20554,v2,3,False,2,product,1.0
+2607.20554,v2,4,False,2,product,0.8241805802229009
+2607.20554,v3,1,False,2,product,0.8241805802229009
+2607.20554,v3,2,False,2,product,0.8241805802229009
+2607.20554,v3,3,False,2,product,1.0
+2607.20554,v3,4,False,2,product,0.0
+2607.13749,v0,0,True,2,coherent-pessimistic,0.5298716869298429
+2607.13749,v1,1,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v1,2,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v1,3,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v1,4,False,2,coherent-pessimistic,0.0
+2607.13749,v2,1,False,2,coherent-pessimistic,0.0
+2607.13749,v2,2,False,2,coherent-pessimistic,0.5298716869298429
+2607.13749,v2,3,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v2,4,False,2,coherent-pessimistic,0.0
+2607.13749,v3,1,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v3,2,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v3,3,False,2,coherent-pessimistic,0.35584110944380576
+2607.13749,v3,4,False,2,coherent-pessimistic,0.0
+2607.14008,v0,0,True,2,coherent-pessimistic,0.5298716869298429
+2607.14008,v1,1,False,2,coherent-pessimistic,0.35584110944380576
+2607.14008,v1,2,False,2,coherent-pessimistic,0.35584110944380576
+2607.14008,v1,3,False,2,coherent-pessimistic,0.5298716869298429
+2607.14008,v1,4,False,2,coherent-pessimistic,0.35584110944380576
+2607.14008,v2,1,False,2,coherent-pessimistic,0.5298716869298429
+2607.14008,v2,2,False,2,coherent-pessimistic,0.5298716869298429
+2607.14008,v2,3,False,2,coherent-pessimistic,0.5298716869298429
+2607.14008,v2,4,False,2,coherent-pessimistic,0.0
+2607.14008,v3,1,False,2,coherent-pessimistic,0.8259694225139629
+2607.14008,v3,2,False,2,coherent-pessimistic,1.0
+2607.14008,v3,3,False,2,coherent-pessimistic,0.8259694225139629
+2607.14008,v3,4,False,2,coherent-pessimistic,1.0
+2607.20554,v0,0,True,2,coherent-pessimistic,1.0
+2607.20554,v1,1,False,2,coherent-pessimistic,0.0
+2607.20554,v1,2,False,2,coherent-pessimistic,1.0
+2607.20554,v1,3,False,2,coherent-pessimistic,1.0
+2607.20554,v1,4,False,2,coherent-pessimistic,0.8259694225139629
+2607.20554,v2,1,False,2,coherent-pessimistic,0.8259694225139629
+2607.20554,v2,2,False,2,coherent-pessimistic,1.0
+2607.20554,v2,3,False,2,coherent-pessimistic,1.0
+2607.20554,v2,4,False,2,coherent-pessimistic,0.8259694225139629
+2607.20554,v3,1,False,2,coherent-pessimistic,0.8259694225139629
+2607.20554,v3,2,False,2,coherent-pessimistic,0.8259694225139629
+2607.20554,v3,3,False,2,coherent-pessimistic,1.0
+2607.20554,v3,4,False,2,coherent-pessimistic,0.0
+2607.13749,v0,0,True,2,coherent-optimistic,0.5302032264589658
+2607.13749,v1,1,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v1,2,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v1,3,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v1,4,False,2,coherent-optimistic,0.0
+2607.13749,v2,1,False,2,coherent-optimistic,0.0
+2607.13749,v2,2,False,2,coherent-optimistic,0.5302032264589658
+2607.13749,v2,3,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v2,4,False,2,coherent-optimistic,0.0
+2607.13749,v3,1,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v3,2,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v3,3,False,2,coherent-optimistic,0.3543941146786533
+2607.13749,v3,4,False,2,coherent-optimistic,0.0
+2607.14008,v0,0,True,2,coherent-optimistic,0.5302032264589658
+2607.14008,v1,1,False,2,coherent-optimistic,0.3543941146786533
+2607.14008,v1,2,False,2,coherent-optimistic,0.3543941146786533
+2607.14008,v1,3,False,2,coherent-optimistic,0.5302032264589658
+2607.14008,v1,4,False,2,coherent-optimistic,0.3543941146786533
+2607.14008,v2,1,False,2,coherent-optimistic,0.5302032264589658
+2607.14008,v2,2,False,2,coherent-optimistic,0.5302032264589658
+2607.14008,v2,3,False,2,coherent-optimistic,0.5302032264589658
+2607.14008,v2,4,False,2,coherent-optimistic,0.0
+2607.14008,v3,1,False,2,coherent-optimistic,0.8241908882196874
+2607.14008,v3,2,False,2,coherent-optimistic,1.0
+2607.14008,v3,3,False,2,coherent-optimistic,0.8241908882196874
+2607.14008,v3,4,False,2,coherent-optimistic,1.0
+2607.20554,v0,0,True,2,coherent-optimistic,1.0
+2607.20554,v1,1,False,2,coherent-optimistic,0.0
+2607.20554,v1,2,False,2,coherent-optimistic,1.0
+2607.20554,v1,3,False,2,coherent-optimistic,1.0
+2607.20554,v1,4,False,2,coherent-optimistic,0.8241908882196874
+2607.20554,v2,1,False,2,coherent-optimistic,0.8241908882196874
+2607.20554,v2,2,False,2,coherent-optimistic,1.0
+2607.20554,v2,3,False,2,coherent-optimistic,1.0
+2607.20554,v2,4,False,2,coherent-optimistic,0.8241908882196874
+2607.20554,v3,1,False,2,coherent-optimistic,0.8241908882196874
+2607.20554,v3,2,False,2,coherent-optimistic,0.8241908882196874
+2607.20554,v3,3,False,2,coherent-optimistic,1.0
+2607.20554,v3,4,False,2,coherent-optimistic,0.0
+2607.13749,v0,0,True,2,mamdani,0.5508838193441392
+2607.13749,v1,1,False,2,mamdani,0.36089266676692644
+2607.13749,v1,2,False,2,mamdani,0.36089266676692644
+2607.13749,v1,3,False,2,mamdani,0.36089266676692644
+2607.13749,v1,4,False,2,mamdani,0.0
+2607.13749,v2,1,False,2,mamdani,0.0
+2607.13749,v2,2,False,2,mamdani,0.5508838193441392
+2607.13749,v2,3,False,2,mamdani,0.36089266676692644
+2607.13749,v2,4,False,2,mamdani,0.0
+2607.13749,v3,1,False,2,mamdani,0.36089266676692644
+2607.13749,v3,2,False,2,mamdani,0.36089266676692644
+2607.13749,v3,3,False,2,mamdani,0.36089266676692644
+2607.13749,v3,4,False,2,mamdani,0.0
+2607.14008,v0,0,True,2,mamdani,0.5508838193441392
+2607.14008,v1,1,False,2,mamdani,0.36089266676692644
+2607.14008,v1,2,False,2,mamdani,0.36089266676692644
+2607.14008,v1,3,False,2,mamdani,0.5508838193441392
+2607.14008,v1,4,False,2,mamdani,0.36089266676692644
+2607.14008,v2,1,False,2,mamdani,0.5508838193441392
+2607.14008,v2,2,False,2,mamdani,0.5508838193441392
+2607.14008,v2,3,False,2,mamdani,0.5508838193441392
+2607.14008,v2,4,False,2,mamdani,0.0
+2607.14008,v3,1,False,2,mamdani,0.8100088474227873
+2607.14008,v3,2,False,2,mamdani,1.0
+2607.14008,v3,3,False,2,mamdani,0.8100088474227873
+2607.14008,v3,4,False,2,mamdani,1.0
+2607.20554,v0,0,True,2,mamdani,1.0
+2607.20554,v1,1,False,2,mamdani,0.0
+2607.20554,v1,2,False,2,mamdani,1.0
+2607.20554,v1,3,False,2,mamdani,1.0
+2607.20554,v1,4,False,2,mamdani,0.8100088474227873
+2607.20554,v2,1,False,2,mamdani,0.8100088474227873
+2607.20554,v2,2,False,2,mamdani,1.0
+2607.20554,v2,3,False,2,mamdani,1.0
+2607.20554,v2,4,False,2,mamdani,0.8100088474227873
+2607.20554,v3,1,False,2,mamdani,0.8100088474227873
+2607.20554,v3,2,False,2,mamdani,0.8100088474227873
+2607.20554,v3,3,False,2,mamdani,1.0
+2607.20554,v3,4,False,2,mamdani,0.0
+2607.13749,v0,0,True,2,proportional,0.5841584158415842
+2607.13749,v1,1,False,2,proportional,0.3438343834383438
+2607.13749,v1,2,False,2,proportional,0.3438343834383438
+2607.13749,v1,3,False,2,proportional,0.3438343834383438
+2607.13749,v1,4,False,2,proportional,0.0
+2607.13749,v2,1,False,2,proportional,0.0
+2607.13749,v2,2,False,2,proportional,0.5841584158415842
+2607.13749,v2,3,False,2,proportional,0.3438343834383438
+2607.13749,v2,4,False,2,proportional,0.0
+2607.13749,v3,1,False,2,proportional,0.3438343834383438
+2607.13749,v3,2,False,2,proportional,0.3438343834383438
+2607.13749,v3,3,False,2,proportional,0.3438343834383438
+2607.13749,v3,4,False,2,proportional,0.0
+2607.14008,v0,0,True,2,proportional,0.5841584158415842
+2607.14008,v1,1,False,2,proportional,0.3438343834383438
+2607.14008,v1,2,False,2,proportional,0.3438343834383438
+2607.14008,v1,3,False,2,proportional,0.5841584158415842
+2607.14008,v1,4,False,2,proportional,0.3438343834383438
+2607.14008,v2,1,False,2,proportional,0.5841584158415842
+2607.14008,v2,2,False,2,proportional,0.5841584158415842
+2607.14008,v2,3,False,2,proportional,0.5841584158415842
+2607.14008,v2,4,False,2,proportional,0.0
+2607.14008,v3,1,False,2,proportional,0.7596759675967597
+2607.14008,v3,2,False,2,proportional,1.0
+2607.14008,v3,3,False,2,proportional,0.7596759675967597
+2607.14008,v3,4,False,2,proportional,1.0
+2607.20554,v0,0,True,2,proportional,1.0
+2607.20554,v1,1,False,2,proportional,0.0
+2607.20554,v1,2,False,2,proportional,1.0
+2607.20554,v1,3,False,2,proportional,1.0
+2607.20554,v1,4,False,2,proportional,0.7596759675967597
+2607.20554,v2,1,False,2,proportional,0.7596759675967597
+2607.20554,v2,2,False,2,proportional,1.0
+2607.20554,v2,3,False,2,proportional,1.0
+2607.20554,v2,4,False,2,proportional,0.7596759675967597
+2607.20554,v3,1,False,2,proportional,0.7596759675967597
+2607.20554,v3,2,False,2,proportional,0.7596759675967597
+2607.20554,v3,3,False,2,proportional,1.0
+2607.20554,v3,4,False,2,proportional,0.0
+2607.13749,v0,0,True,2,uniform,0.6666666666666666
+2607.13749,v1,1,False,2,uniform,0.3333333333333333
+2607.13749,v1,2,False,2,uniform,0.3333333333333333
+2607.13749,v1,3,False,2,uniform,0.3333333333333333
+2607.13749,v1,4,False,2,uniform,0.0
+2607.13749,v2,1,False,2,uniform,0.0
+2607.13749,v2,2,False,2,uniform,0.6666666666666666
+2607.13749,v2,3,False,2,uniform,0.3333333333333333
+2607.13749,v2,4,False,2,uniform,0.0
+2607.13749,v3,1,False,2,uniform,0.3333333333333333
+2607.13749,v3,2,False,2,uniform,0.3333333333333333
+2607.13749,v3,3,False,2,uniform,0.3333333333333333
+2607.13749,v3,4,False,2,uniform,0.0
+2607.14008,v0,0,True,2,uniform,0.6666666666666666
+2607.14008,v1,1,False,2,uniform,0.3333333333333333
+2607.14008,v1,2,False,2,uniform,0.3333333333333333
+2607.14008,v1,3,False,2,uniform,0.6666666666666666
+2607.14008,v1,4,False,2,uniform,0.3333333333333333
+2607.14008,v2,1,False,2,uniform,0.6666666666666666
+2607.14008,v2,2,False,2,uniform,0.6666666666666666
+2607.14008,v2,3,False,2,uniform,0.6666666666666666
+2607.14008,v2,4,False,2,uniform,0.0
+2607.14008,v3,1,False,2,uniform,0.6666666666666666
+2607.14008,v3,2,False,2,uniform,1.0
+2607.14008,v3,3,False,2,uniform,0.6666666666666666
+2607.14008,v3,4,False,2,uniform,1.0
+2607.20554,v0,0,True,2,uniform,1.0
+2607.20554,v1,1,False,2,uniform,0.0
+2607.20554,v1,2,False,2,uniform,1.0
+2607.20554,v1,3,False,2,uniform,1.0
+2607.20554,v1,4,False,2,uniform,0.6666666666666666
+2607.20554,v2,1,False,2,uniform,0.6666666666666666
+2607.20554,v2,2,False,2,uniform,1.0
+2607.20554,v2,3,False,2,uniform,1.0
+2607.20554,v2,4,False,2,uniform,0.6666666666666666
+2607.20554,v3,1,False,2,uniform,0.6666666666666666
+2607.20554,v3,2,False,2,uniform,0.6666666666666666
+2607.20554,v3,3,False,2,uniform,1.0
+2607.20554,v3,4,False,2,uniform,0.0
+2607.13749,v0,0,True,2,best single,0.0
+2607.13749,v1,1,False,2,best single,0.0
+2607.13749,v1,2,False,2,best single,0.0
+2607.13749,v1,3,False,2,best single,0.0
+2607.13749,v1,4,False,2,best single,0.0
+2607.13749,v2,1,False,2,best single,0.0
+2607.13749,v2,2,False,2,best single,0.0
+2607.13749,v2,3,False,2,best single,0.0
+2607.13749,v2,4,False,2,best single,0.0
+2607.13749,v3,1,False,2,best single,0.0
+2607.13749,v3,2,False,2,best single,0.0
+2607.13749,v3,3,False,2,best single,0.0
+2607.13749,v3,4,False,2,best single,0.0
+2607.14008,v0,0,True,2,best single,0.0
+2607.14008,v1,1,False,2,best single,0.0
+2607.14008,v1,2,False,2,best single,0.0
+2607.14008,v1,3,False,2,best single,0.0
+2607.14008,v1,4,False,2,best single,0.0
+2607.14008,v2,1,False,2,best single,0.0
+2607.14008,v2,2,False,2,best single,0.0
+2607.14008,v2,3,False,2,best single,0.0
+2607.14008,v2,4,False,2,best single,0.0
+2607.14008,v3,1,False,2,best single,1.0
+2607.14008,v3,2,False,2,best single,1.0
+2607.14008,v3,3,False,2,best single,1.0
+2607.14008,v3,4,False,2,best single,1.0
+2607.20554,v0,0,True,2,best single,1.0
+2607.20554,v1,1,False,2,best single,0.0
+2607.20554,v1,2,False,2,best single,1.0
+2607.20554,v1,3,False,2,best single,1.0
+2607.20554,v1,4,False,2,best single,1.0
+2607.20554,v2,1,False,2,best single,1.0
+2607.20554,v2,2,False,2,best single,1.0
+2607.20554,v2,3,False,2,best single,1.0
+2607.20554,v2,4,False,2,best single,1.0
+2607.20554,v3,1,False,2,best single,1.0
+2607.20554,v3,2,False,2,best single,1.0
+2607.20554,v3,3,False,2,best single,1.0
+2607.20554,v3,4,False,2,best single,0.0
+2607.13749,v0,0,True,2,only mistral-large-4:cloud,1.0
+2607.13749,v1,1,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v1,2,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v1,3,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v1,4,False,2,only mistral-large-4:cloud,0.0
+2607.13749,v2,1,False,2,only mistral-large-4:cloud,0.0
+2607.13749,v2,2,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v2,3,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v2,4,False,2,only mistral-large-4:cloud,0.0
+2607.13749,v3,1,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v3,2,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v3,3,False,2,only mistral-large-4:cloud,1.0
+2607.13749,v3,4,False,2,only mistral-large-4:cloud,0.0
+2607.14008,v0,0,True,2,only mistral-large-4:cloud,1.0
+2607.14008,v1,1,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v1,2,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v1,3,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v1,4,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v2,1,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v2,2,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v2,3,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v2,4,False,2,only mistral-large-4:cloud,0.0
+2607.14008,v3,1,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v3,2,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v3,3,False,2,only mistral-large-4:cloud,1.0
+2607.14008,v3,4,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v0,0,True,2,only mistral-large-4:cloud,1.0
+2607.20554,v1,1,False,2,only mistral-large-4:cloud,0.0
+2607.20554,v1,2,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v1,3,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v1,4,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v2,1,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v2,2,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v2,3,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v2,4,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v3,1,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v3,2,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v3,3,False,2,only mistral-large-4:cloud,1.0
+2607.20554,v3,4,False,2,only mistral-large-4:cloud,0.0
+2607.13749,v0,0,True,2,only gemma4:cloud,1.0
+2607.13749,v1,1,False,2,only gemma4:cloud,0.0
+2607.13749,v1,2,False,2,only gemma4:cloud,0.0
+2607.13749,v1,3,False,2,only gemma4:cloud,0.0
+2607.13749,v1,4,False,2,only gemma4:cloud,0.0
+2607.13749,v2,1,False,2,only gemma4:cloud,0.0
+2607.13749,v2,2,False,2,only gemma4:cloud,1.0
+2607.13749,v2,3,False,2,only gemma4:cloud,0.0
+2607.13749,v2,4,False,2,only gemma4:cloud,0.0
+2607.13749,v3,1,False,2,only gemma4:cloud,0.0
+2607.13749,v3,2,False,2,only gemma4:cloud,0.0
+2607.13749,v3,3,False,2,only gemma4:cloud,0.0
+2607.13749,v3,4,False,2,only gemma4:cloud,0.0
+2607.14008,v0,0,True,2,only gemma4:cloud,1.0
+2607.14008,v1,1,False,2,only gemma4:cloud,0.0
+2607.14008,v1,2,False,2,only gemma4:cloud,0.0
+2607.14008,v1,3,False,2,only gemma4:cloud,1.0
+2607.14008,v1,4,False,2,only gemma4:cloud,0.0
+2607.14008,v2,1,False,2,only gemma4:cloud,1.0
+2607.14008,v2,2,False,2,only gemma4:cloud,1.0
+2607.14008,v2,3,False,2,only gemma4:cloud,1.0
+2607.14008,v2,4,False,2,only gemma4:cloud,0.0
+2607.14008,v3,1,False,2,only gemma4:cloud,0.0
+2607.14008,v3,2,False,2,only gemma4:cloud,1.0
+2607.14008,v3,3,False,2,only gemma4:cloud,0.0
+2607.14008,v3,4,False,2,only gemma4:cloud,1.0
+2607.20554,v0,0,True,2,only gemma4:cloud,1.0
+2607.20554,v1,1,False,2,only gemma4:cloud,0.0
+2607.20554,v1,2,False,2,only gemma4:cloud,1.0
+2607.20554,v1,3,False,2,only gemma4:cloud,1.0
+2607.20554,v1,4,False,2,only gemma4:cloud,0.0
+2607.20554,v2,1,False,2,only gemma4:cloud,0.0
+2607.20554,v2,2,False,2,only gemma4:cloud,1.0
+2607.20554,v2,3,False,2,only gemma4:cloud,1.0
+2607.20554,v2,4,False,2,only gemma4:cloud,0.0
+2607.20554,v3,1,False,2,only gemma4:cloud,0.0
+2607.20554,v3,2,False,2,only gemma4:cloud,0.0
+2607.20554,v3,3,False,2,only gemma4:cloud,1.0
+2607.20554,v3,4,False,2,only gemma4:cloud,0.0
+2607.13749,v0,0,True,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v1,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v1,2,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v1,3,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v1,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v2,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v2,2,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v2,3,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v2,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v3,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v3,2,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v3,3,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v3,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v0,0,True,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v1,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v1,2,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v1,3,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v1,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v2,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v2,2,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v2,3,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v2,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.14008,v3,1,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.14008,v3,2,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.14008,v3,3,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.14008,v3,4,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v0,0,True,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v1,1,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.20554,v1,2,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v1,3,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v1,4,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v2,1,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v2,2,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v2,3,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v2,4,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v3,1,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v3,2,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v3,3,False,2,only kimi-k3.1-pro:cloud,1.0
+2607.20554,v3,4,False,2,only kimi-k3.1-pro:cloud,0.0
+2607.13749,v0,0,True,2,naive Bayes,0.2911842055233536
+2607.13749,v1,1,False,2,naive Bayes,0.7195938580698429
+2607.13749,v1,2,False,2,naive Bayes,0.7195938580698429
+2607.13749,v1,3,False,2,naive Bayes,0.7195938580698429
+2607.13749,v1,4,False,2,naive Bayes,0.8645211484621964
+2607.13749,v2,1,False,2,naive Bayes,0.8645211484621964
+2607.13749,v2,2,False,2,naive Bayes,0.2911842055233536
+2607.13749,v2,3,False,2,naive Bayes,0.7195938580698429
+2607.13749,v2,4,False,2,naive Bayes,0.8645211484621964
+2607.13749,v3,1,False,2,naive Bayes,0.7195938580698429
+2607.13749,v3,2,False,2,naive Bayes,0.7195938580698429
+2607.13749,v3,3,False,2,naive Bayes,0.7195938580698429
+2607.13749,v3,4,False,2,naive Bayes,0.8645211484621964
+2607.14008,v0,0,True,2,naive Bayes,0.2911842055233536
+2607.14008,v1,1,False,2,naive Bayes,0.7195938580698429
+2607.14008,v1,2,False,2,naive Bayes,0.7195938580698429
+2607.14008,v1,3,False,2,naive Bayes,0.2911842055233536
+2607.14008,v1,4,False,2,naive Bayes,0.7195938580698429
+2607.14008,v2,1,False,2,naive Bayes,0.2911842055233536
+2607.14008,v2,2,False,2,naive Bayes,0.2911842055233536
+2607.14008,v2,3,False,2,naive Bayes,0.2911842055233536
+2607.14008,v2,4,False,2,naive Bayes,0.8645211484621964
+2607.14008,v3,1,False,2,naive Bayes,0.6714309079494163
+2607.14008,v3,2,False,2,naive Bayes,0.24648950352393115
+2607.14008,v3,3,False,2,naive Bayes,0.6714309079494163
+2607.14008,v3,4,False,2,naive Bayes,0.24648950352393115
+2607.20554,v0,0,True,2,naive Bayes,0.24648950352393115
+2607.20554,v1,1,False,2,naive Bayes,0.8645211484621964
+2607.20554,v1,2,False,2,naive Bayes,0.24648950352393115
+2607.20554,v1,3,False,2,naive Bayes,0.24648950352393115
+2607.20554,v1,4,False,2,naive Bayes,0.6714309079494163
+2607.20554,v2,1,False,2,naive Bayes,0.6714309079494163
+2607.20554,v2,2,False,2,naive Bayes,0.24648950352393115
+2607.20554,v2,3,False,2,naive Bayes,0.24648950352393115
+2607.20554,v2,4,False,2,naive Bayes,0.6714309079494163
+2607.20554,v3,1,False,2,naive Bayes,0.6714309079494163
+2607.20554,v3,2,False,2,naive Bayes,0.6714309079494163
+2607.20554,v3,3,False,2,naive Bayes,0.24648950352393115
+2607.20554,v3,4,False,2,naive Bayes,0.8645211484621964
+2607.13749,v0,0,True,2,constant 1/2,0.5
+2607.13749,v1,1,False,2,constant 1/2,0.5
+2607.13749,v1,2,False,2,constant 1/2,0.5
+2607.13749,v1,3,False,2,constant 1/2,0.5
+2607.13749,v1,4,False,2,constant 1/2,0.5
+2607.13749,v2,1,False,2,constant 1/2,0.5
+2607.13749,v2,2,False,2,constant 1/2,0.5
+2607.13749,v2,3,False,2,constant 1/2,0.5
+2607.13749,v2,4,False,2,constant 1/2,0.5
+2607.13749,v3,1,False,2,constant 1/2,0.5
+2607.13749,v3,2,False,2,constant 1/2,0.5
+2607.13749,v3,3,False,2,constant 1/2,0.5
+2607.13749,v3,4,False,2,constant 1/2,0.5
+2607.14008,v0,0,True,2,constant 1/2,0.5
+2607.14008,v1,1,False,2,constant 1/2,0.5
+2607.14008,v1,2,False,2,constant 1/2,0.5
+2607.14008,v1,3,False,2,constant 1/2,0.5
+2607.14008,v1,4,False,2,constant 1/2,0.5
+2607.14008,v2,1,False,2,constant 1/2,0.5
+2607.14008,v2,2,False,2,constant 1/2,0.5
+2607.14008,v2,3,False,2,constant 1/2,0.5
+2607.14008,v2,4,False,2,constant 1/2,0.5
+2607.14008,v3,1,False,2,constant 1/2,0.5
+2607.14008,v3,2,False,2,constant 1/2,0.5
+2607.14008,v3,3,False,2,constant 1/2,0.5
+2607.14008,v3,4,False,2,constant 1/2,0.5
+2607.20554,v0,0,True,2,constant 1/2,0.5
+2607.20554,v1,1,False,2,constant 1/2,0.5
+2607.20554,v1,2,False,2,constant 1/2,0.5
+2607.20554,v1,3,False,2,constant 1/2,0.5
+2607.20554,v1,4,False,2,constant 1/2,0.5
+2607.20554,v2,1,False,2,constant 1/2,0.5
+2607.20554,v2,2,False,2,constant 1/2,0.5
+2607.20554,v2,3,False,2,constant 1/2,0.5
+2607.20554,v2,4,False,2,constant 1/2,0.5
+2607.20554,v3,1,False,2,constant 1/2,0.5
+2607.20554,v3,2,False,2,constant 1/2,0.5
+2607.20554,v3,3,False,2,constant 1/2,0.5
+2607.20554,v3,4,False,2,constant 1/2,0.5
+2607.14004,v0,0,True,3,max-normalized,1.0
+2607.14004,v1,1,False,3,max-normalized,0.8284645541559277
+2607.14004,v1,2,False,3,max-normalized,1.0
+2607.14004,v1,3,False,3,max-normalized,1.0
+2607.14004,v1,4,False,3,max-normalized,0.8284645541559277
+2607.14004,v2,1,False,3,max-normalized,0.4610942141364339
+2607.14004,v2,2,False,3,max-normalized,1.0
+2607.14004,v2,3,False,3,max-normalized,1.0
+2607.14004,v2,4,False,3,max-normalized,0.8284645541559277
+2607.14004,v3,1,False,3,max-normalized,0.0
+2607.14004,v3,2,False,3,max-normalized,1.0
+2607.14004,v3,3,False,3,max-normalized,1.0
+2607.14004,v3,4,False,3,max-normalized,0.8284645541559277
+2607.14176,v0,0,True,3,max-normalized,1.0
+2607.14176,v1,1,False,3,max-normalized,0.0
+2607.14176,v1,2,False,3,max-normalized,1.0
+2607.14176,v1,3,False,3,max-normalized,1.0
+2607.14176,v1,4,False,3,max-normalized,1.0
+2607.14176,v2,1,False,3,max-normalized,0.6326296599805064
+2607.14176,v2,2,False,3,max-normalized,0.8284645541559277
+2607.14176,v2,3,False,3,max-normalized,0.8284645541559277
+2607.14176,v2,4,False,3,max-normalized,0.8284645541559277
+2607.14176,v3,1,False,3,max-normalized,0.8284645541559277
+2607.14176,v3,2,False,3,max-normalized,1.0
+2607.14176,v3,3,False,3,max-normalized,1.0
+2607.14176,v3,4,False,3,max-normalized,0.0
+2607.14315,v0,0,True,3,max-normalized,0.8284645541559277
+2607.14315,v1,1,False,3,max-normalized,0.4610942141364339
+2607.14315,v1,2,False,3,max-normalized,1.0
+2607.14315,v1,3,False,3,max-normalized,1.0
+2607.14315,v1,4,False,3,max-normalized,0.8284645541559277
+2607.14315,v2,1,False,3,max-normalized,0.4610942141364339
+2607.14315,v2,2,False,3,max-normalized,0.8284645541559277
+2607.14315,v2,3,False,3,max-normalized,1.0
+2607.14315,v2,4,False,3,max-normalized,0.5389057858635661
+2607.14315,v3,1,False,3,max-normalized,0.4610942141364339
+2607.14315,v3,2,False,3,max-normalized,0.8284645541559277
+2607.14315,v3,3,False,3,max-normalized,1.0
+2607.14315,v3,4,False,3,max-normalized,0.0
+2607.14004,v0,0,True,3,noisy-OR,1.0
+2607.14004,v1,1,False,3,noisy-OR,0.8391030309001892
+2607.14004,v1,2,False,3,noisy-OR,1.0
+2607.14004,v1,3,False,3,noisy-OR,1.0
+2607.14004,v1,4,False,3,noisy-OR,0.8391030309001892
+2607.14004,v2,1,False,3,noisy-OR,0.47592924342284
+2607.14004,v2,2,False,3,noisy-OR,1.0
+2607.14004,v2,3,False,3,noisy-OR,1.0
+2607.14004,v2,4,False,3,noisy-OR,0.8391030309001892
+2607.14004,v3,1,False,3,noisy-OR,0.0
+2607.14004,v3,2,False,3,noisy-OR,1.0
+2607.14004,v3,3,False,3,noisy-OR,1.0
+2607.14004,v3,4,False,3,noisy-OR,0.8391030309001892
+2607.14176,v0,0,True,3,noisy-OR,1.0
+2607.14176,v1,1,False,3,noisy-OR,0.0
+2607.14176,v1,2,False,3,noisy-OR,1.0
+2607.14176,v1,3,False,3,noisy-OR,1.0
+2607.14176,v1,4,False,3,noisy-OR,1.0
+2607.14176,v2,1,False,3,noisy-OR,0.6368262125226507
+2607.14176,v2,2,False,3,noisy-OR,0.8391030309001892
+2607.14176,v2,3,False,3,noisy-OR,0.8391030309001892
+2607.14176,v2,4,False,3,noisy-OR,0.8391030309001892
+2607.14176,v3,1,False,3,noisy-OR,0.8391030309001892
+2607.14176,v3,2,False,3,noisy-OR,1.0
+2607.14176,v3,3,False,3,noisy-OR,1.0
+2607.14176,v3,4,False,3,noisy-OR,0.0
+2607.14315,v0,0,True,3,noisy-OR,0.8391030309001892
+2607.14315,v1,1,False,3,noisy-OR,0.47592924342284
+2607.14315,v1,2,False,3,noisy-OR,1.0
+2607.14315,v1,3,False,3,noisy-OR,1.0
+2607.14315,v1,4,False,3,noisy-OR,0.8391030309001892
+2607.14315,v2,1,False,3,noisy-OR,0.47592924342284
+2607.14315,v2,2,False,3,noisy-OR,0.8391030309001892
+2607.14315,v2,3,False,3,noisy-OR,1.0
+2607.14315,v2,4,False,3,noisy-OR,0.5240707565771601
+2607.14315,v3,1,False,3,noisy-OR,0.47592924342284
+2607.14315,v3,2,False,3,noisy-OR,0.8391030309001892
+2607.14315,v3,3,False,3,noisy-OR,1.0
+2607.14315,v3,4,False,3,noisy-OR,0.0
+2607.14004,v0,0,True,3,product,1.0
+2607.14004,v1,1,False,3,product,0.839093898583971
+2607.14004,v1,2,False,3,product,1.0
+2607.14004,v1,3,False,3,product,1.0
+2607.14004,v1,4,False,3,product,0.839093898583971
+2607.14004,v2,1,False,3,product,0.4759023922215336
+2607.14004,v2,2,False,3,product,1.0
+2607.14004,v2,3,False,3,product,1.0
+2607.14004,v2,4,False,3,product,0.839093898583971
+2607.14004,v3,1,False,3,product,0.0
+2607.14004,v3,2,False,3,product,1.0
+2607.14004,v3,3,False,3,product,1.0
+2607.14004,v3,4,False,3,product,0.839093898583971
+2607.14176,v0,0,True,3,product,1.0
+2607.14176,v1,1,False,3,product,0.0
+2607.14176,v1,2,False,3,product,1.0
+2607.14176,v1,3,False,3,product,1.0
+2607.14176,v1,4,False,3,product,1.0
+2607.14176,v2,1,False,3,product,0.6368084936375626
+2607.14176,v2,2,False,3,product,0.839093898583971
+2607.14176,v2,3,False,3,product,0.839093898583971
+2607.14176,v2,4,False,3,product,0.839093898583971
+2607.14176,v3,1,False,3,product,0.839093898583971
+2607.14176,v3,2,False,3,product,1.0
+2607.14176,v3,3,False,3,product,1.0
+2607.14176,v3,4,False,3,product,0.0
+2607.14315,v0,0,True,3,product,0.839093898583971
+2607.14315,v1,1,False,3,product,0.4759023922215336
+2607.14315,v1,2,False,3,product,1.0
+2607.14315,v1,3,False,3,product,1.0
+2607.14315,v1,4,False,3,product,0.839093898583971
+2607.14315,v2,1,False,3,product,0.4759023922215336
+2607.14315,v2,2,False,3,product,0.839093898583971
+2607.14315,v2,3,False,3,product,1.0
+2607.14315,v2,4,False,3,product,0.5240976077784665
+2607.14315,v3,1,False,3,product,0.4759023922215336
+2607.14315,v3,2,False,3,product,0.839093898583971
+2607.14315,v3,3,False,3,product,1.0
+2607.14315,v3,4,False,3,product,0.0
+2607.14004,v0,0,True,3,coherent-pessimistic,1.0
+2607.14004,v1,1,False,3,coherent-pessimistic,0.8386040160677386
+2607.14004,v1,2,False,3,coherent-pessimistic,1.0
+2607.14004,v1,3,False,3,coherent-pessimistic,1.0
+2607.14004,v1,4,False,3,coherent-pessimistic,0.8386040160677386
+2607.14004,v2,1,False,3,coherent-pessimistic,0.47428361373801925
+2607.14004,v2,2,False,3,coherent-pessimistic,1.0
+2607.14004,v2,3,False,3,coherent-pessimistic,1.0
+2607.14004,v2,4,False,3,coherent-pessimistic,0.8386040160677386
+2607.14004,v3,1,False,3,coherent-pessimistic,0.0
+2607.14004,v3,2,False,3,coherent-pessimistic,1.0
+2607.14004,v3,3,False,3,coherent-pessimistic,1.0
+2607.14004,v3,4,False,3,coherent-pessimistic,0.8386040160677386
+2607.14176,v0,0,True,3,coherent-pessimistic,1.0
+2607.14176,v1,1,False,3,coherent-pessimistic,0.0
+2607.14176,v1,2,False,3,coherent-pessimistic,1.0
+2607.14176,v1,3,False,3,coherent-pessimistic,1.0
+2607.14176,v1,4,False,3,coherent-pessimistic,1.0
+2607.14176,v2,1,False,3,coherent-pessimistic,0.6356795976702806
+2607.14176,v2,2,False,3,coherent-pessimistic,0.8386040160677386
+2607.14176,v2,3,False,3,coherent-pessimistic,0.8386040160677386
+2607.14176,v2,4,False,3,coherent-pessimistic,0.8386040160677386
+2607.14176,v3,1,False,3,coherent-pessimistic,0.8386040160677386
+2607.14176,v3,2,False,3,coherent-pessimistic,1.0
+2607.14176,v3,3,False,3,coherent-pessimistic,1.0
+2607.14176,v3,4,False,3,coherent-pessimistic,0.0
+2607.14315,v0,0,True,3,coherent-pessimistic,0.8386040160677386
+2607.14315,v1,1,False,3,coherent-pessimistic,0.47428361373801925
+2607.14315,v1,2,False,3,coherent-pessimistic,1.0
+2607.14315,v1,3,False,3,coherent-pessimistic,1.0
+2607.14315,v1,4,False,3,coherent-pessimistic,0.8386040160677386
+2607.14315,v2,1,False,3,coherent-pessimistic,0.47428361373801925
+2607.14315,v2,2,False,3,coherent-pessimistic,0.8386040160677386
+2607.14315,v2,3,False,3,coherent-pessimistic,1.0
+2607.14315,v2,4,False,3,coherent-pessimistic,0.5257163862619807
+2607.14315,v3,1,False,3,coherent-pessimistic,0.47428361373801925
+2607.14315,v3,2,False,3,coherent-pessimistic,0.8386040160677386
+2607.14315,v3,3,False,3,coherent-pessimistic,1.0
+2607.14315,v3,4,False,3,coherent-pessimistic,0.0
+2607.14004,v0,0,True,3,coherent-optimistic,1.0
+2607.14004,v1,1,False,3,coherent-optimistic,0.8392460870616292
+2607.14004,v1,2,False,3,coherent-optimistic,1.0
+2607.14004,v1,3,False,3,coherent-optimistic,1.0
+2607.14004,v1,4,False,3,coherent-optimistic,0.8392460870616292
+2607.14004,v2,1,False,3,coherent-optimistic,0.47639038031112785
+2607.14004,v2,2,False,3,coherent-optimistic,1.0
+2607.14004,v2,3,False,3,coherent-optimistic,1.0
+2607.14004,v2,4,False,3,coherent-optimistic,0.8392460870616292
+2607.14004,v3,1,False,3,coherent-optimistic,0.0
+2607.14004,v3,2,False,3,coherent-optimistic,1.0
+2607.14004,v3,3,False,3,coherent-optimistic,1.0
+2607.14004,v3,4,False,3,coherent-optimistic,0.8392460870616292
+2607.14176,v0,0,True,3,coherent-optimistic,1.0
+2607.14176,v1,1,False,3,coherent-optimistic,0.0
+2607.14176,v1,2,False,3,coherent-optimistic,1.0
+2607.14176,v1,3,False,3,coherent-optimistic,1.0
+2607.14176,v1,4,False,3,coherent-optimistic,1.0
+2607.14176,v2,1,False,3,coherent-optimistic,0.6371442932494985
+2607.14176,v2,2,False,3,coherent-optimistic,0.8392460870616292
+2607.14176,v2,3,False,3,coherent-optimistic,0.8392460870616292
+2607.14176,v2,4,False,3,coherent-optimistic,0.8392460870616292
+2607.14176,v3,1,False,3,coherent-optimistic,0.8392460870616292
+2607.14176,v3,2,False,3,coherent-optimistic,1.0
+2607.14176,v3,3,False,3,coherent-optimistic,1.0
+2607.14176,v3,4,False,3,coherent-optimistic,0.0
+2607.14315,v0,0,True,3,coherent-optimistic,0.8392460870616292
+2607.14315,v1,1,False,3,coherent-optimistic,0.47639038031112785
+2607.14315,v1,2,False,3,coherent-optimistic,1.0
+2607.14315,v1,3,False,3,coherent-optimistic,1.0
+2607.14315,v1,4,False,3,coherent-optimistic,0.8392460870616292
+2607.14315,v2,1,False,3,coherent-optimistic,0.47639038031112785
+2607.14315,v2,2,False,3,coherent-optimistic,0.8392460870616292
+2607.14315,v2,3,False,3,coherent-optimistic,1.0
+2607.14315,v2,4,False,3,coherent-optimistic,0.5236096196888721
+2607.14315,v3,1,False,3,coherent-optimistic,0.47639038031112785
+2607.14315,v3,2,False,3,coherent-optimistic,0.8392460870616292
+2607.14315,v3,3,False,3,coherent-optimistic,1.0
+2607.14315,v3,4,False,3,coherent-optimistic,0.0
+2607.14004,v0,0,True,3,mamdani,1.0
+2607.14004,v1,1,False,3,mamdani,0.8207477048017855
+2607.14004,v1,2,False,3,mamdani,1.0
+2607.14004,v1,3,False,3,mamdani,1.0
+2607.14004,v1,4,False,3,mamdani,0.8207477048017855
+2607.14004,v2,1,False,3,mamdani,0.45422684629986004
+2607.14004,v2,2,False,3,mamdani,1.0
+2607.14004,v2,3,False,3,mamdani,1.0
+2607.14004,v2,4,False,3,mamdani,0.8207477048017855
+2607.14004,v3,1,False,3,mamdani,0.0
+2607.14004,v3,2,False,3,mamdani,1.0
+2607.14004,v3,3,False,3,mamdani,1.0
+2607.14004,v3,4,False,3,mamdani,0.8207477048017855
+2607.14176,v0,0,True,3,mamdani,1.0
+2607.14176,v1,1,False,3,mamdani,0.0
+2607.14176,v1,2,False,3,mamdani,1.0
+2607.14176,v1,3,False,3,mamdani,1.0
+2607.14176,v1,4,False,3,mamdani,1.0
+2607.14176,v2,1,False,3,mamdani,0.6334791414980746
+2607.14176,v2,2,False,3,mamdani,0.8207477048017855
+2607.14176,v2,3,False,3,mamdani,0.8207477048017855
+2607.14176,v2,4,False,3,mamdani,0.8207477048017855
+2607.14176,v3,1,False,3,mamdani,0.8207477048017855
+2607.14176,v3,2,False,3,mamdani,1.0
+2607.14176,v3,3,False,3,mamdani,1.0
+2607.14176,v3,4,False,3,mamdani,0.0
+2607.14315,v0,0,True,3,mamdani,0.8207477048017855
+2607.14315,v1,1,False,3,mamdani,0.45422684629986004
+2607.14315,v1,2,False,3,mamdani,1.0
+2607.14315,v1,3,False,3,mamdani,1.0
+2607.14315,v1,4,False,3,mamdani,0.8207477048017855
+2607.14315,v2,1,False,3,mamdani,0.45422684629986004
+2607.14315,v2,2,False,3,mamdani,0.8207477048017855
+2607.14315,v2,3,False,3,mamdani,1.0
+2607.14315,v2,4,False,3,mamdani,0.54577315370014
+2607.14315,v3,1,False,3,mamdani,0.45422684629986004
+2607.14315,v3,2,False,3,mamdani,0.8207477048017855
+2607.14315,v3,3,False,3,mamdani,1.0
+2607.14315,v3,4,False,3,mamdani,0.0
+2607.14004,v0,0,True,3,proportional,1.0
+2607.14004,v1,1,False,3,proportional,0.8079409048938135
+2607.14004,v1,2,False,3,proportional,1.0
+2607.14004,v1,3,False,3,proportional,1.0
+2607.14004,v1,4,False,3,proportional,0.8079409048938135
+2607.14004,v2,1,False,3,proportional,0.4487534626038781
+2607.14004,v2,2,False,3,proportional,1.0
+2607.14004,v2,3,False,3,proportional,1.0
+2607.14004,v2,4,False,3,proportional,0.8079409048938135
+2607.14004,v3,1,False,3,proportional,0.0
+2607.14004,v3,2,False,3,proportional,1.0
+2607.14004,v3,3,False,3,proportional,1.0
+2607.14004,v3,4,False,3,proportional,0.8079409048938135
+2607.14176,v0,0,True,3,proportional,1.0
+2607.14176,v1,1,False,3,proportional,0.0
+2607.14176,v1,2,False,3,proportional,1.0
+2607.14176,v1,3,False,3,proportional,1.0
+2607.14176,v1,4,False,3,proportional,1.0
+2607.14176,v2,1,False,3,proportional,0.6408125577100646
+2607.14176,v2,2,False,3,proportional,0.8079409048938135
+2607.14176,v2,3,False,3,proportional,0.8079409048938135
+2607.14176,v2,4,False,3,proportional,0.8079409048938135
+2607.14176,v3,1,False,3,proportional,0.8079409048938135
+2607.14176,v3,2,False,3,proportional,1.0
+2607.14176,v3,3,False,3,proportional,1.0
+2607.14176,v3,4,False,3,proportional,0.0
+2607.14315,v0,0,True,3,proportional,0.8079409048938135
+2607.14315,v1,1,False,3,proportional,0.4487534626038781
+2607.14315,v1,2,False,3,proportional,1.0
+2607.14315,v1,3,False,3,proportional,1.0
+2607.14315,v1,4,False,3,proportional,0.8079409048938135
+2607.14315,v2,1,False,3,proportional,0.4487534626038781
+2607.14315,v2,2,False,3,proportional,0.8079409048938135
+2607.14315,v2,3,False,3,proportional,1.0
+2607.14315,v2,4,False,3,proportional,0.551246537396122
+2607.14315,v3,1,False,3,proportional,0.4487534626038781
+2607.14315,v3,2,False,3,proportional,0.8079409048938135
+2607.14315,v3,3,False,3,proportional,1.0
+2607.14315,v3,4,False,3,proportional,0.0
+2607.14004,v0,0,True,3,uniform,1.0
+2607.14004,v1,1,False,3,uniform,0.6666666666666666
+2607.14004,v1,2,False,3,uniform,1.0
+2607.14004,v1,3,False,3,uniform,1.0
+2607.14004,v1,4,False,3,uniform,0.6666666666666666
+2607.14004,v2,1,False,3,uniform,0.3333333333333333
+2607.14004,v2,2,False,3,uniform,1.0
+2607.14004,v2,3,False,3,uniform,1.0
+2607.14004,v2,4,False,3,uniform,0.6666666666666666
+2607.14004,v3,1,False,3,uniform,0.0
+2607.14004,v3,2,False,3,uniform,1.0
+2607.14004,v3,3,False,3,uniform,1.0
+2607.14004,v3,4,False,3,uniform,0.6666666666666666
+2607.14176,v0,0,True,3,uniform,1.0
+2607.14176,v1,1,False,3,uniform,0.0
+2607.14176,v1,2,False,3,uniform,1.0
+2607.14176,v1,3,False,3,uniform,1.0
+2607.14176,v1,4,False,3,uniform,1.0
+2607.14176,v2,1,False,3,uniform,0.6666666666666666
+2607.14176,v2,2,False,3,uniform,0.6666666666666666
+2607.14176,v2,3,False,3,uniform,0.6666666666666666
+2607.14176,v2,4,False,3,uniform,0.6666666666666666
+2607.14176,v3,1,False,3,uniform,0.6666666666666666
+2607.14176,v3,2,False,3,uniform,1.0
+2607.14176,v3,3,False,3,uniform,1.0
+2607.14176,v3,4,False,3,uniform,0.0
+2607.14315,v0,0,True,3,uniform,0.6666666666666666
+2607.14315,v1,1,False,3,uniform,0.3333333333333333
+2607.14315,v1,2,False,3,uniform,1.0
+2607.14315,v1,3,False,3,uniform,1.0
+2607.14315,v1,4,False,3,uniform,0.6666666666666666
+2607.14315,v2,1,False,3,uniform,0.3333333333333333
+2607.14315,v2,2,False,3,uniform,0.6666666666666666
+2607.14315,v2,3,False,3,uniform,1.0
+2607.14315,v2,4,False,3,uniform,0.6666666666666666
+2607.14315,v3,1,False,3,uniform,0.3333333333333333
+2607.14315,v3,2,False,3,uniform,0.6666666666666666
+2607.14315,v3,3,False,3,uniform,1.0
+2607.14315,v3,4,False,3,uniform,0.0
+2607.14004,v0,0,True,3,best single,1.0
+2607.14004,v1,1,False,3,best single,1.0
+2607.14004,v1,2,False,3,best single,1.0
+2607.14004,v1,3,False,3,best single,1.0
+2607.14004,v1,4,False,3,best single,1.0
+2607.14004,v2,1,False,3,best single,1.0
+2607.14004,v2,2,False,3,best single,1.0
+2607.14004,v2,3,False,3,best single,1.0
+2607.14004,v2,4,False,3,best single,1.0
+2607.14004,v3,1,False,3,best single,0.0
+2607.14004,v3,2,False,3,best single,1.0
+2607.14004,v3,3,False,3,best single,1.0
+2607.14004,v3,4,False,3,best single,1.0
+2607.14176,v0,0,True,3,best single,1.0
+2607.14176,v1,1,False,3,best single,0.0
+2607.14176,v1,2,False,3,best single,1.0
+2607.14176,v1,3,False,3,best single,1.0
+2607.14176,v1,4,False,3,best single,1.0
+2607.14176,v2,1,False,3,best single,1.0
+2607.14176,v2,2,False,3,best single,1.0
+2607.14176,v2,3,False,3,best single,1.0
+2607.14176,v2,4,False,3,best single,1.0
+2607.14176,v3,1,False,3,best single,1.0
+2607.14176,v3,2,False,3,best single,1.0
+2607.14176,v3,3,False,3,best single,1.0
+2607.14176,v3,4,False,3,best single,0.0
+2607.14315,v0,0,True,3,best single,1.0
+2607.14315,v1,1,False,3,best single,1.0
+2607.14315,v1,2,False,3,best single,1.0
+2607.14315,v1,3,False,3,best single,1.0
+2607.14315,v1,4,False,3,best single,1.0
+2607.14315,v2,1,False,3,best single,1.0
+2607.14315,v2,2,False,3,best single,1.0
+2607.14315,v2,3,False,3,best single,1.0
+2607.14315,v2,4,False,3,best single,0.0
+2607.14315,v3,1,False,3,best single,1.0
+2607.14315,v3,2,False,3,best single,1.0
+2607.14315,v3,3,False,3,best single,1.0
+2607.14315,v3,4,False,3,best single,0.0
+2607.14004,v0,0,True,3,only mistral-large-4:cloud,1.0
+2607.14004,v1,1,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v1,2,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v1,3,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v1,4,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v2,1,False,3,only mistral-large-4:cloud,0.0
+2607.14004,v2,2,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v2,3,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v2,4,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v3,1,False,3,only mistral-large-4:cloud,0.0
+2607.14004,v3,2,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v3,3,False,3,only mistral-large-4:cloud,1.0
+2607.14004,v3,4,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v0,0,True,3,only mistral-large-4:cloud,1.0
+2607.14176,v1,1,False,3,only mistral-large-4:cloud,0.0
+2607.14176,v1,2,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v1,3,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v1,4,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v2,1,False,3,only mistral-large-4:cloud,0.0
+2607.14176,v2,2,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v2,3,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v2,4,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v3,1,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v3,2,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v3,3,False,3,only mistral-large-4:cloud,1.0
+2607.14176,v3,4,False,3,only mistral-large-4:cloud,0.0
+2607.14315,v0,0,True,3,only mistral-large-4:cloud,1.0
+2607.14315,v1,1,False,3,only mistral-large-4:cloud,0.0
+2607.14315,v1,2,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v1,3,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v1,4,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v2,1,False,3,only mistral-large-4:cloud,0.0
+2607.14315,v2,2,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v2,3,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v2,4,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v3,1,False,3,only mistral-large-4:cloud,0.0
+2607.14315,v3,2,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v3,3,False,3,only mistral-large-4:cloud,1.0
+2607.14315,v3,4,False,3,only mistral-large-4:cloud,0.0
+2607.14004,v0,0,True,3,only gemma4:cloud,1.0
+2607.14004,v1,1,False,3,only gemma4:cloud,0.0
+2607.14004,v1,2,False,3,only gemma4:cloud,1.0
+2607.14004,v1,3,False,3,only gemma4:cloud,1.0
+2607.14004,v1,4,False,3,only gemma4:cloud,0.0
+2607.14004,v2,1,False,3,only gemma4:cloud,0.0
+2607.14004,v2,2,False,3,only gemma4:cloud,1.0
+2607.14004,v2,3,False,3,only gemma4:cloud,1.0
+2607.14004,v2,4,False,3,only gemma4:cloud,0.0
+2607.14004,v3,1,False,3,only gemma4:cloud,0.0
+2607.14004,v3,2,False,3,only gemma4:cloud,1.0
+2607.14004,v3,3,False,3,only gemma4:cloud,1.0
+2607.14004,v3,4,False,3,only gemma4:cloud,0.0
+2607.14176,v0,0,True,3,only gemma4:cloud,1.0
+2607.14176,v1,1,False,3,only gemma4:cloud,0.0
+2607.14176,v1,2,False,3,only gemma4:cloud,1.0
+2607.14176,v1,3,False,3,only gemma4:cloud,1.0
+2607.14176,v1,4,False,3,only gemma4:cloud,1.0
+2607.14176,v2,1,False,3,only gemma4:cloud,1.0
+2607.14176,v2,2,False,3,only gemma4:cloud,0.0
+2607.14176,v2,3,False,3,only gemma4:cloud,0.0
+2607.14176,v2,4,False,3,only gemma4:cloud,0.0
+2607.14176,v3,1,False,3,only gemma4:cloud,0.0
+2607.14176,v3,2,False,3,only gemma4:cloud,1.0
+2607.14176,v3,3,False,3,only gemma4:cloud,1.0
+2607.14176,v3,4,False,3,only gemma4:cloud,0.0
+2607.14315,v0,0,True,3,only gemma4:cloud,0.0
+2607.14315,v1,1,False,3,only gemma4:cloud,0.0
+2607.14315,v1,2,False,3,only gemma4:cloud,1.0
+2607.14315,v1,3,False,3,only gemma4:cloud,1.0
+2607.14315,v1,4,False,3,only gemma4:cloud,0.0
+2607.14315,v2,1,False,3,only gemma4:cloud,0.0
+2607.14315,v2,2,False,3,only gemma4:cloud,0.0
+2607.14315,v2,3,False,3,only gemma4:cloud,1.0
+2607.14315,v2,4,False,3,only gemma4:cloud,1.0
+2607.14315,v3,1,False,3,only gemma4:cloud,0.0
+2607.14315,v3,2,False,3,only gemma4:cloud,0.0
+2607.14315,v3,3,False,3,only gemma4:cloud,1.0
+2607.14315,v3,4,False,3,only gemma4:cloud,0.0
+2607.14004,v0,0,True,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v1,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v1,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v1,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v1,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v2,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v2,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v2,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v2,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v3,1,False,3,only kimi-k3.1-pro:cloud,0.0
+2607.14004,v3,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v3,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14004,v3,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v0,0,True,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v1,1,False,3,only kimi-k3.1-pro:cloud,0.0
+2607.14176,v1,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v1,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v1,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v2,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v2,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v2,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v2,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v3,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v3,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v3,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14176,v3,4,False,3,only kimi-k3.1-pro:cloud,0.0
+2607.14315,v0,0,True,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v1,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v1,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v1,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v1,4,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v2,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v2,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v2,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v2,4,False,3,only kimi-k3.1-pro:cloud,0.0
+2607.14315,v3,1,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v3,2,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v3,3,False,3,only kimi-k3.1-pro:cloud,1.0
+2607.14315,v3,4,False,3,only kimi-k3.1-pro:cloud,0.0
+2607.14004,v0,0,True,3,naive Bayes,0.22308176053526768
+2607.14004,v1,1,False,3,naive Bayes,0.773267366681249
+2607.14004,v1,2,False,3,naive Bayes,0.22308176053526768
+2607.14004,v1,3,False,3,naive Bayes,0.22308176053526768
+2607.14004,v1,4,False,3,naive Bayes,0.773267366681249
+2607.14004,v2,1,False,3,naive Bayes,0.8889984430500582
+2607.14004,v2,2,False,3,naive Bayes,0.22308176053526768
+2607.14004,v2,3,False,3,naive Bayes,0.22308176053526768
+2607.14004,v2,4,False,3,naive Bayes,0.773267366681249
+2607.14004,v3,1,False,3,naive Bayes,0.8993705502030414
+2607.14004,v3,2,False,3,naive Bayes,0.22308176053526768
+2607.14004,v3,3,False,3,naive Bayes,0.22308176053526768
+2607.14004,v3,4,False,3,naive Bayes,0.773267366681249
+2607.14176,v0,0,True,3,naive Bayes,0.22308176053526768
+2607.14176,v1,1,False,3,naive Bayes,0.8993705502030414
+2607.14176,v1,2,False,3,naive Bayes,0.22308176053526768
+2607.14176,v1,3,False,3,naive Bayes,0.22308176053526768
+2607.14176,v1,4,False,3,naive Bayes,0.22308176053526768
+2607.14176,v2,1,False,3,naive Bayes,0.4027309662400372
+2607.14176,v2,2,False,3,naive Bayes,0.773267366681249
+2607.14176,v2,3,False,3,naive Bayes,0.773267366681249
+2607.14176,v2,4,False,3,naive Bayes,0.773267366681249
+2607.14176,v3,1,False,3,naive Bayes,0.773267366681249
+2607.14176,v3,2,False,3,naive Bayes,0.22308176053526768
+2607.14176,v3,3,False,3,naive Bayes,0.22308176053526768
+2607.14176,v3,4,False,3,naive Bayes,0.8993705502030414
+2607.14315,v0,0,True,3,naive Bayes,0.773267366681249
+2607.14315,v1,1,False,3,naive Bayes,0.8889984430500582
+2607.14315,v1,2,False,3,naive Bayes,0.22308176053526768
+2607.14315,v1,3,False,3,naive Bayes,0.22308176053526768
+2607.14315,v1,4,False,3,naive Bayes,0.773267366681249
+2607.14315,v2,1,False,3,naive Bayes,0.8889984430500582
+2607.14315,v2,2,False,3,naive Bayes,0.773267366681249
+2607.14315,v2,3,False,3,naive Bayes,0.22308176053526768
+2607.14315,v2,4,False,3,naive Bayes,0.2426697676697393
+2607.14315,v3,1,False,3,naive Bayes,0.8889984430500582
+2607.14315,v3,2,False,3,naive Bayes,0.773267366681249
+2607.14315,v3,3,False,3,naive Bayes,0.22308176053526768
+2607.14315,v3,4,False,3,naive Bayes,0.8993705502030414
+2607.14004,v0,0,True,3,constant 1/2,0.5
+2607.14004,v1,1,False,3,constant 1/2,0.5
+2607.14004,v1,2,False,3,constant 1/2,0.5
+2607.14004,v1,3,False,3,constant 1/2,0.5
+2607.14004,v1,4,False,3,constant 1/2,0.5
+2607.14004,v2,1,False,3,constant 1/2,0.5
+2607.14004,v2,2,False,3,constant 1/2,0.5
+2607.14004,v2,3,False,3,constant 1/2,0.5
+2607.14004,v2,4,False,3,constant 1/2,0.5
+2607.14004,v3,1,False,3,constant 1/2,0.5
+2607.14004,v3,2,False,3,constant 1/2,0.5
+2607.14004,v3,3,False,3,constant 1/2,0.5
+2607.14004,v3,4,False,3,constant 1/2,0.5
+2607.14176,v0,0,True,3,constant 1/2,0.5
+2607.14176,v1,1,False,3,constant 1/2,0.5
+2607.14176,v1,2,False,3,constant 1/2,0.5
+2607.14176,v1,3,False,3,constant 1/2,0.5
+2607.14176,v1,4,False,3,constant 1/2,0.5
+2607.14176,v2,1,False,3,constant 1/2,0.5
+2607.14176,v2,2,False,3,constant 1/2,0.5
+2607.14176,v2,3,False,3,constant 1/2,0.5
+2607.14176,v2,4,False,3,constant 1/2,0.5
+2607.14176,v3,1,False,3,constant 1/2,0.5
+2607.14176,v3,2,False,3,constant 1/2,0.5
+2607.14176,v3,3,False,3,constant 1/2,0.5
+2607.14176,v3,4,False,3,constant 1/2,0.5
+2607.14315,v0,0,True,3,constant 1/2,0.5
+2607.14315,v1,1,False,3,constant 1/2,0.5
+2607.14315,v1,2,False,3,constant 1/2,0.5
+2607.14315,v1,3,False,3,constant 1/2,0.5
+2607.14315,v1,4,False,3,constant 1/2,0.5
+2607.14315,v2,1,False,3,constant 1/2,0.5
+2607.14315,v2,2,False,3,constant 1/2,0.5
+2607.14315,v2,3,False,3,constant 1/2,0.5
+2607.14315,v2,4,False,3,constant 1/2,0.5
+2607.14315,v3,1,False,3,constant 1/2,0.5
+2607.14315,v3,2,False,3,constant 1/2,0.5
+2607.14315,v3,3,False,3,constant 1/2,0.5
+2607.14315,v3,4,False,3,constant 1/2,0.5
+2607.13475,v0,0,True,4,max-normalized,1.0
+2607.13475,v1,1,False,4,max-normalized,0.0
+2607.13475,v1,2,False,4,max-normalized,1.0
+2607.13475,v1,3,False,4,max-normalized,1.0
+2607.13475,v1,4,False,4,max-normalized,0.4598510373252994
+2607.13475,v2,1,False,4,max-normalized,0.3499930464166757
+2607.13475,v2,2,False,4,max-normalized,1.0
+2607.13475,v2,3,False,4,max-normalized,0.8098440837419751
+2607.13475,v2,4,False,4,max-normalized,0.4598510373252994
+2607.13475,v3,1,False,4,max-normalized,0.8098440837419751
+2607.13475,v3,2,False,4,max-normalized,1.0
+2607.13475,v3,3,False,4,max-normalized,1.0
+2607.13475,v3,4,False,4,max-normalized,1.0
+2607.14024,v0,0,True,4,max-normalized,1.0
+2607.14024,v1,1,False,4,max-normalized,0.8098440837419751
+2607.14024,v1,2,False,4,max-normalized,0.8098440837419751
+2607.14024,v1,3,False,4,max-normalized,1.0
+2607.14024,v1,4,False,4,max-normalized,0.3499930464166757
+2607.14024,v2,1,False,4,max-normalized,0.3499930464166757
+2607.14024,v2,2,False,4,max-normalized,0.3499930464166757
+2607.14024,v2,3,False,4,max-normalized,0.0
+2607.14024,v2,4,False,4,max-normalized,0.5401489626747007
+2607.14024,v3,1,False,4,max-normalized,0.8098440837419751
+2607.14024,v3,2,False,4,max-normalized,1.0
+2607.14024,v3,3,False,4,max-normalized,0.8098440837419751
+2607.14024,v3,4,False,4,max-normalized,0.0
+2607.14375,v0,0,True,4,max-normalized,0.190155916258025
+2607.14375,v1,1,False,4,max-normalized,0.4598510373252994
+2607.14375,v1,2,False,4,max-normalized,0.4598510373252994
+2607.14375,v1,3,False,4,max-normalized,0.6500069535833244
+2607.14375,v1,4,False,4,max-normalized,0.0
+2607.14375,v2,1,False,4,max-normalized,0.4598510373252994
+2607.14375,v2,2,False,4,max-normalized,0.4598510373252994
+2607.14375,v2,3,False,4,max-normalized,0.4598510373252994
+2607.14375,v2,4,False,4,max-normalized,0.4598510373252994
+2607.14375,v3,1,False,4,max-normalized,0.0
+2607.14375,v3,2,False,4,max-normalized,0.0
+2607.14375,v3,3,False,4,max-normalized,0.190155916258025
+2607.14375,v3,4,False,4,max-normalized,0.0
+2607.13475,v0,0,True,4,noisy-OR,1.0
+2607.13475,v1,1,False,4,noisy-OR,0.0
+2607.13475,v1,2,False,4,noisy-OR,1.0
+2607.13475,v1,3,False,4,noisy-OR,1.0
+2607.13475,v1,4,False,4,noisy-OR,0.4794949677883621
+2607.13475,v2,1,False,4,noisy-OR,0.34128297350806397
+2607.13475,v2,2,False,4,noisy-OR,1.0
+2607.13475,v2,3,False,4,noisy-OR,0.820777941296426
+2607.13475,v2,4,False,4,noisy-OR,0.4794949677883621
+2607.13475,v3,1,False,4,noisy-OR,0.820777941296426
+2607.13475,v3,2,False,4,noisy-OR,1.0
+2607.13475,v3,3,False,4,noisy-OR,1.0
+2607.13475,v3,4,False,4,noisy-OR,1.0
+2607.14024,v0,0,True,4,noisy-OR,1.0
+2607.14024,v1,1,False,4,noisy-OR,0.820777941296426
+2607.14024,v1,2,False,4,noisy-OR,0.820777941296426
+2607.14024,v1,3,False,4,noisy-OR,1.0
+2607.14024,v1,4,False,4,noisy-OR,0.34128297350806397
+2607.14024,v2,1,False,4,noisy-OR,0.34128297350806397
+2607.14024,v2,2,False,4,noisy-OR,0.34128297350806397
+2607.14024,v2,3,False,4,noisy-OR,0.0
+2607.14024,v2,4,False,4,noisy-OR,0.5205050322116379
+2607.14024,v3,1,False,4,noisy-OR,0.820777941296426
+2607.14024,v3,2,False,4,noisy-OR,1.0
+2607.14024,v3,3,False,4,noisy-OR,0.820777941296426
+2607.14024,v3,4,False,4,noisy-OR,0.0
+2607.14375,v0,0,True,4,noisy-OR,0.1792220587035739
+2607.14375,v1,1,False,4,noisy-OR,0.4794949677883621
+2607.14375,v1,2,False,4,noisy-OR,0.4794949677883621
+2607.14375,v1,3,False,4,noisy-OR,0.658717026491936
+2607.14375,v1,4,False,4,noisy-OR,0.0
+2607.14375,v2,1,False,4,noisy-OR,0.4794949677883621
+2607.14375,v2,2,False,4,noisy-OR,0.4794949677883621
+2607.14375,v2,3,False,4,noisy-OR,0.4794949677883621
+2607.14375,v2,4,False,4,noisy-OR,0.4794949677883621
+2607.14375,v3,1,False,4,noisy-OR,0.0
+2607.14375,v3,2,False,4,noisy-OR,0.0
+2607.14375,v3,3,False,4,noisy-OR,0.1792220587035739
+2607.14375,v3,4,False,4,noisy-OR,0.0
+2607.13475,v0,0,True,4,product,1.0
+2607.13475,v1,1,False,4,product,0.0
+2607.13475,v1,2,False,4,product,1.0
+2607.13475,v1,3,False,4,product,1.0
+2607.13475,v1,4,False,4,product,0.479468213166872
+2607.13475,v2,1,False,4,product,0.3413002525158471
+2607.13475,v2,2,False,4,product,1.0
+2607.13475,v2,3,False,4,product,0.8207684656827191
+2607.13475,v2,4,False,4,product,0.479468213166872
+2607.13475,v3,1,False,4,product,0.8207684656827191
+2607.13475,v3,2,False,4,product,1.0
+2607.13475,v3,3,False,4,product,1.0
+2607.13475,v3,4,False,4,product,1.0
+2607.14024,v0,0,True,4,product,1.0
+2607.14024,v1,1,False,4,product,0.8207684656827191
+2607.14024,v1,2,False,4,product,0.8207684656827191
+2607.14024,v1,3,False,4,product,1.0
+2607.14024,v1,4,False,4,product,0.3413002525158471
+2607.14024,v2,1,False,4,product,0.3413002525158471
+2607.14024,v2,2,False,4,product,0.3413002525158471
+2607.14024,v2,3,False,4,product,0.0
+2607.14024,v2,4,False,4,product,0.5205317868331281
+2607.14024,v3,1,False,4,product,0.8207684656827191
+2607.14024,v3,2,False,4,product,1.0
+2607.14024,v3,3,False,4,product,0.8207684656827191
+2607.14024,v3,4,False,4,product,0.0
+2607.14375,v0,0,True,4,product,0.1792315343172809
+2607.14375,v1,1,False,4,product,0.479468213166872
+2607.14375,v1,2,False,4,product,0.479468213166872
+2607.14375,v1,3,False,4,product,0.6586997474841529
+2607.14375,v1,4,False,4,product,0.0
+2607.14375,v2,1,False,4,product,0.479468213166872
+2607.14375,v2,2,False,4,product,0.479468213166872
+2607.14375,v2,3,False,4,product,0.479468213166872
+2607.14375,v2,4,False,4,product,0.479468213166872
+2607.14375,v3,1,False,4,product,0.0
+2607.14375,v3,2,False,4,product,0.0
+2607.14375,v3,3,False,4,product,0.1792315343172809
+2607.14375,v3,4,False,4,product,0.0
+2607.13475,v0,0,True,4,coherent-pessimistic,1.0
+2607.13475,v1,1,False,4,coherent-pessimistic,0.0
+2607.13475,v1,2,False,4,coherent-pessimistic,1.0
+2607.13475,v1,3,False,4,coherent-pessimistic,1.0
+2607.13475,v1,4,False,4,coherent-pessimistic,0.47962240785922955
+2607.13475,v2,1,False,4,coherent-pessimistic,0.3427820743239118
+2607.13475,v2,2,False,4,coherent-pessimistic,1.0
+2607.13475,v2,3,False,4,coherent-pessimistic,0.8224044821831413
+2607.13475,v2,4,False,4,coherent-pessimistic,0.47962240785922955
+2607.13475,v3,1,False,4,coherent-pessimistic,0.8224044821831413
+2607.13475,v3,2,False,4,coherent-pessimistic,1.0
+2607.13475,v3,3,False,4,coherent-pessimistic,1.0
+2607.13475,v3,4,False,4,coherent-pessimistic,1.0
+2607.14024,v0,0,True,4,coherent-pessimistic,1.0
+2607.14024,v1,1,False,4,coherent-pessimistic,0.8224044821831413
+2607.14024,v1,2,False,4,coherent-pessimistic,0.8224044821831413
+2607.14024,v1,3,False,4,coherent-pessimistic,1.0
+2607.14024,v1,4,False,4,coherent-pessimistic,0.3427820743239118
+2607.14024,v2,1,False,4,coherent-pessimistic,0.3427820743239118
+2607.14024,v2,2,False,4,coherent-pessimistic,0.3427820743239118
+2607.14024,v2,3,False,4,coherent-pessimistic,0.0
+2607.14024,v2,4,False,4,coherent-pessimistic,0.5203775921407704
+2607.14024,v3,1,False,4,coherent-pessimistic,0.8224044821831413
+2607.14024,v3,2,False,4,coherent-pessimistic,1.0
+2607.14024,v3,3,False,4,coherent-pessimistic,0.8224044821831413
+2607.14024,v3,4,False,4,coherent-pessimistic,0.0
+2607.14375,v0,0,True,4,coherent-pessimistic,0.17759551781685864
+2607.14375,v1,1,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v1,2,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v1,3,False,4,coherent-pessimistic,0.6572179256760882
+2607.14375,v1,4,False,4,coherent-pessimistic,0.0
+2607.14375,v2,1,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v2,2,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v2,3,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v2,4,False,4,coherent-pessimistic,0.47962240785922955
+2607.14375,v3,1,False,4,coherent-pessimistic,0.0
+2607.14375,v3,2,False,4,coherent-pessimistic,0.0
+2607.14375,v3,3,False,4,coherent-pessimistic,0.17759551781685864
+2607.14375,v3,4,False,4,coherent-pessimistic,0.0
+2607.13475,v0,0,True,4,coherent-optimistic,1.0
+2607.13475,v1,1,False,4,coherent-optimistic,0.0
+2607.13475,v1,2,False,4,coherent-optimistic,1.0
+2607.13475,v1,3,False,4,coherent-optimistic,1.0
+2607.13475,v1,4,False,4,coherent-optimistic,0.47972833151951005
+2607.13475,v2,1,False,4,coherent-optimistic,0.3410743752836627
+2607.13475,v2,2,False,4,coherent-optimistic,1.0
+2607.13475,v2,3,False,4,coherent-optimistic,0.8208027068031727
+2607.13475,v2,4,False,4,coherent-optimistic,0.47972833151951005
+2607.13475,v3,1,False,4,coherent-optimistic,0.8208027068031727
+2607.13475,v3,2,False,4,coherent-optimistic,1.0
+2607.13475,v3,3,False,4,coherent-optimistic,1.0
+2607.13475,v3,4,False,4,coherent-optimistic,1.0
+2607.14024,v0,0,True,4,coherent-optimistic,1.0
+2607.14024,v1,1,False,4,coherent-optimistic,0.8208027068031727
+2607.14024,v1,2,False,4,coherent-optimistic,0.8208027068031727
+2607.14024,v1,3,False,4,coherent-optimistic,1.0
+2607.14024,v1,4,False,4,coherent-optimistic,0.3410743752836627
+2607.14024,v2,1,False,4,coherent-optimistic,0.3410743752836627
+2607.14024,v2,2,False,4,coherent-optimistic,0.3410743752836627
+2607.14024,v2,3,False,4,coherent-optimistic,0.0
+2607.14024,v2,4,False,4,coherent-optimistic,0.52027166848049
+2607.14024,v3,1,False,4,coherent-optimistic,0.8208027068031727
+2607.14024,v3,2,False,4,coherent-optimistic,1.0
+2607.14024,v3,3,False,4,coherent-optimistic,0.8208027068031727
+2607.14024,v3,4,False,4,coherent-optimistic,0.0
+2607.14375,v0,0,True,4,coherent-optimistic,0.17919729319682734
+2607.14375,v1,1,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v1,2,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v1,3,False,4,coherent-optimistic,0.6589256247163374
+2607.14375,v1,4,False,4,coherent-optimistic,0.0
+2607.14375,v2,1,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v2,2,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v2,3,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v2,4,False,4,coherent-optimistic,0.47972833151951005
+2607.14375,v3,1,False,4,coherent-optimistic,0.0
+2607.14375,v3,2,False,4,coherent-optimistic,0.0
+2607.14375,v3,3,False,4,coherent-optimistic,0.17919729319682734
+2607.14375,v3,4,False,4,coherent-optimistic,0.0
+2607.13475,v0,0,True,4,mamdani,1.0
+2607.13475,v1,1,False,4,mamdani,0.0
+2607.13475,v1,2,False,4,mamdani,1.0
+2607.13475,v1,3,False,4,mamdani,1.0
+2607.13475,v1,4,False,4,mamdani,0.45438567094267934
+2607.13475,v2,1,False,4,mamdani,0.3516645281901148
+2607.13475,v2,2,False,4,mamdani,1.0
+2607.13475,v2,3,False,4,mamdani,0.8060501991327942
+2607.13475,v2,4,False,4,mamdani,0.45438567094267934
+2607.13475,v3,1,False,4,mamdani,0.8060501991327942
+2607.13475,v3,2,False,4,mamdani,1.0
+2607.13475,v3,3,False,4,mamdani,1.0
+2607.13475,v3,4,False,4,mamdani,1.0
+2607.14024,v0,0,True,4,mamdani,1.0
+2607.14024,v1,1,False,4,mamdani,0.8060501991327942
+2607.14024,v1,2,False,4,mamdani,0.8060501991327942
+2607.14024,v1,3,False,4,mamdani,1.0
+2607.14024,v1,4,False,4,mamdani,0.3516645281901148
+2607.14024,v2,1,False,4,mamdani,0.3516645281901148
+2607.14024,v2,2,False,4,mamdani,0.3516645281901148
+2607.14024,v2,3,False,4,mamdani,0.0
+2607.14024,v2,4,False,4,mamdani,0.5456143290573207
+2607.14024,v3,1,False,4,mamdani,0.8060501991327942
+2607.14024,v3,2,False,4,mamdani,1.0
+2607.14024,v3,3,False,4,mamdani,0.8060501991327942
+2607.14024,v3,4,False,4,mamdani,0.0
+2607.14375,v0,0,True,4,mamdani,0.1939498008672059
+2607.14375,v1,1,False,4,mamdani,0.45438567094267934
+2607.14375,v1,2,False,4,mamdani,0.45438567094267934
+2607.14375,v1,3,False,4,mamdani,0.6483354718098853
+2607.14375,v1,4,False,4,mamdani,0.0
+2607.14375,v2,1,False,4,mamdani,0.45438567094267934
+2607.14375,v2,2,False,4,mamdani,0.45438567094267934
+2607.14375,v2,3,False,4,mamdani,0.45438567094267934
+2607.14375,v2,4,False,4,mamdani,0.45438567094267934
+2607.14375,v3,1,False,4,mamdani,0.0
+2607.14375,v3,2,False,4,mamdani,0.0
+2607.14375,v3,3,False,4,mamdani,0.1939498008672059
+2607.14375,v3,4,False,4,mamdani,0.0
+2607.13475,v0,0,True,4,proportional,1.0000000000000002
+2607.13475,v1,1,False,4,proportional,0.0
+2607.13475,v1,2,False,4,proportional,1.0000000000000002
+2607.13475,v1,3,False,4,proportional,1.0000000000000002
+2607.13475,v1,4,False,4,proportional,0.42218246869409665
+2607.13475,v2,1,False,4,proportional,0.3354203935599285
+2607.13475,v2,2,False,4,proportional,1.0000000000000002
+2607.13475,v2,3,False,4,proportional,0.7576028622540252
+2607.13475,v2,4,False,4,proportional,0.42218246869409665
+2607.13475,v3,1,False,4,proportional,0.7576028622540252
+2607.13475,v3,2,False,4,proportional,1.0000000000000002
+2607.13475,v3,3,False,4,proportional,1.0000000000000002
+2607.13475,v3,4,False,4,proportional,1.0000000000000002
+2607.14024,v0,0,True,4,proportional,1.0000000000000002
+2607.14024,v1,1,False,4,proportional,0.7576028622540252
+2607.14024,v1,2,False,4,proportional,0.7576028622540252
+2607.14024,v1,3,False,4,proportional,1.0000000000000002
+2607.14024,v1,4,False,4,proportional,0.3354203935599285
+2607.14024,v2,1,False,4,proportional,0.3354203935599285
+2607.14024,v2,2,False,4,proportional,0.3354203935599285
+2607.14024,v2,3,False,4,proportional,0.0
+2607.14024,v2,4,False,4,proportional,0.5778175313059035
+2607.14024,v3,1,False,4,proportional,0.7576028622540252
+2607.14024,v3,2,False,4,proportional,1.0000000000000002
+2607.14024,v3,3,False,4,proportional,0.7576028622540252
+2607.14024,v3,4,False,4,proportional,0.0
+2607.14375,v0,0,True,4,proportional,0.242397137745975
+2607.14375,v1,1,False,4,proportional,0.42218246869409665
+2607.14375,v1,2,False,4,proportional,0.42218246869409665
+2607.14375,v1,3,False,4,proportional,0.6645796064400716
+2607.14375,v1,4,False,4,proportional,0.0
+2607.14375,v2,1,False,4,proportional,0.42218246869409665
+2607.14375,v2,2,False,4,proportional,0.42218246869409665
+2607.14375,v2,3,False,4,proportional,0.42218246869409665
+2607.14375,v2,4,False,4,proportional,0.42218246869409665
+2607.14375,v3,1,False,4,proportional,0.0
+2607.14375,v3,2,False,4,proportional,0.0
+2607.14375,v3,3,False,4,proportional,0.242397137745975
+2607.14375,v3,4,False,4,proportional,0.0
+2607.13475,v0,0,True,4,uniform,1.0
+2607.13475,v1,1,False,4,uniform,0.0
+2607.13475,v1,2,False,4,uniform,1.0
+2607.13475,v1,3,False,4,uniform,1.0
+2607.13475,v1,4,False,4,uniform,0.3333333333333333
+2607.13475,v2,1,False,4,uniform,0.3333333333333333
+2607.13475,v2,2,False,4,uniform,1.0
+2607.13475,v2,3,False,4,uniform,0.6666666666666666
+2607.13475,v2,4,False,4,uniform,0.3333333333333333
+2607.13475,v3,1,False,4,uniform,0.6666666666666666
+2607.13475,v3,2,False,4,uniform,1.0
+2607.13475,v3,3,False,4,uniform,1.0
+2607.13475,v3,4,False,4,uniform,1.0
+2607.14024,v0,0,True,4,uniform,1.0
+2607.14024,v1,1,False,4,uniform,0.6666666666666666
+2607.14024,v1,2,False,4,uniform,0.6666666666666666
+2607.14024,v1,3,False,4,uniform,1.0
+2607.14024,v1,4,False,4,uniform,0.3333333333333333
+2607.14024,v2,1,False,4,uniform,0.3333333333333333
+2607.14024,v2,2,False,4,uniform,0.3333333333333333
+2607.14024,v2,3,False,4,uniform,0.0
+2607.14024,v2,4,False,4,uniform,0.6666666666666666
+2607.14024,v3,1,False,4,uniform,0.6666666666666666
+2607.14024,v3,2,False,4,uniform,1.0
+2607.14024,v3,3,False,4,uniform,0.6666666666666666
+2607.14024,v3,4,False,4,uniform,0.0
+2607.14375,v0,0,True,4,uniform,0.3333333333333333
+2607.14375,v1,1,False,4,uniform,0.3333333333333333
+2607.14375,v1,2,False,4,uniform,0.3333333333333333
+2607.14375,v1,3,False,4,uniform,0.6666666666666666
+2607.14375,v1,4,False,4,uniform,0.0
+2607.14375,v2,1,False,4,uniform,0.3333333333333333
+2607.14375,v2,2,False,4,uniform,0.3333333333333333
+2607.14375,v2,3,False,4,uniform,0.3333333333333333
+2607.14375,v2,4,False,4,uniform,0.3333333333333333
+2607.14375,v3,1,False,4,uniform,0.0
+2607.14375,v3,2,False,4,uniform,0.0
+2607.14375,v3,3,False,4,uniform,0.3333333333333333
+2607.14375,v3,4,False,4,uniform,0.0
+2607.13475,v0,0,True,4,best single,1.0
+2607.13475,v1,1,False,4,best single,0.0
+2607.13475,v1,2,False,4,best single,1.0
+2607.13475,v1,3,False,4,best single,1.0
+2607.13475,v1,4,False,4,best single,1.0
+2607.13475,v2,1,False,4,best single,0.0
+2607.13475,v2,2,False,4,best single,1.0
+2607.13475,v2,3,False,4,best single,1.0
+2607.13475,v2,4,False,4,best single,1.0
+2607.13475,v3,1,False,4,best single,1.0
+2607.13475,v3,2,False,4,best single,1.0
+2607.13475,v3,3,False,4,best single,1.0
+2607.13475,v3,4,False,4,best single,1.0
+2607.14024,v0,0,True,4,best single,1.0
+2607.14024,v1,1,False,4,best single,1.0
+2607.14024,v1,2,False,4,best single,1.0
+2607.14024,v1,3,False,4,best single,1.0
+2607.14024,v1,4,False,4,best single,0.0
+2607.14024,v2,1,False,4,best single,0.0
+2607.14024,v2,2,False,4,best single,0.0
+2607.14024,v2,3,False,4,best single,0.0
+2607.14024,v2,4,False,4,best single,0.0
+2607.14024,v3,1,False,4,best single,1.0
+2607.14024,v3,2,False,4,best single,1.0
+2607.14024,v3,3,False,4,best single,1.0
+2607.14024,v3,4,False,4,best single,0.0
+2607.14375,v0,0,True,4,best single,0.0
+2607.14375,v1,1,False,4,best single,1.0
+2607.14375,v1,2,False,4,best single,1.0
+2607.14375,v1,3,False,4,best single,1.0
+2607.14375,v1,4,False,4,best single,0.0
+2607.14375,v2,1,False,4,best single,1.0
+2607.14375,v2,2,False,4,best single,1.0
+2607.14375,v2,3,False,4,best single,1.0
+2607.14375,v2,4,False,4,best single,1.0
+2607.14375,v3,1,False,4,best single,0.0
+2607.14375,v3,2,False,4,best single,0.0
+2607.14375,v3,3,False,4,best single,0.0
+2607.14375,v3,4,False,4,best single,0.0
+2607.13475,v0,0,True,4,only mistral-large-4:cloud,1.0
+2607.13475,v1,1,False,4,only mistral-large-4:cloud,0.0
+2607.13475,v1,2,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v1,3,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v1,4,False,4,only mistral-large-4:cloud,0.0
+2607.13475,v2,1,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v2,2,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v2,3,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v2,4,False,4,only mistral-large-4:cloud,0.0
+2607.13475,v3,1,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v3,2,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v3,3,False,4,only mistral-large-4:cloud,1.0
+2607.13475,v3,4,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v0,0,True,4,only mistral-large-4:cloud,1.0
+2607.14024,v1,1,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v1,2,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v1,3,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v1,4,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v2,1,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v2,2,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v2,3,False,4,only mistral-large-4:cloud,0.0
+2607.14024,v2,4,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v3,1,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v3,2,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v3,3,False,4,only mistral-large-4:cloud,1.0
+2607.14024,v3,4,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v0,0,True,4,only mistral-large-4:cloud,0.0
+2607.14375,v1,1,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v1,2,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v1,3,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v1,4,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v2,1,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v2,2,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v2,3,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v2,4,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v3,1,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v3,2,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v3,3,False,4,only mistral-large-4:cloud,0.0
+2607.14375,v3,4,False,4,only mistral-large-4:cloud,0.0
+2607.13475,v0,0,True,4,only gemma4:cloud,1.0
+2607.13475,v1,1,False,4,only gemma4:cloud,0.0
+2607.13475,v1,2,False,4,only gemma4:cloud,1.0
+2607.13475,v1,3,False,4,only gemma4:cloud,1.0
+2607.13475,v1,4,False,4,only gemma4:cloud,0.0
+2607.13475,v2,1,False,4,only gemma4:cloud,0.0
+2607.13475,v2,2,False,4,only gemma4:cloud,1.0
+2607.13475,v2,3,False,4,only gemma4:cloud,0.0
+2607.13475,v2,4,False,4,only gemma4:cloud,0.0
+2607.13475,v3,1,False,4,only gemma4:cloud,0.0
+2607.13475,v3,2,False,4,only gemma4:cloud,1.0
+2607.13475,v3,3,False,4,only gemma4:cloud,1.0
+2607.13475,v3,4,False,4,only gemma4:cloud,1.0
+2607.14024,v0,0,True,4,only gemma4:cloud,1.0
+2607.14024,v1,1,False,4,only gemma4:cloud,0.0
+2607.14024,v1,2,False,4,only gemma4:cloud,0.0
+2607.14024,v1,3,False,4,only gemma4:cloud,1.0
+2607.14024,v1,4,False,4,only gemma4:cloud,0.0
+2607.14024,v2,1,False,4,only gemma4:cloud,0.0
+2607.14024,v2,2,False,4,only gemma4:cloud,0.0
+2607.14024,v2,3,False,4,only gemma4:cloud,0.0
+2607.14024,v2,4,False,4,only gemma4:cloud,1.0
+2607.14024,v3,1,False,4,only gemma4:cloud,0.0
+2607.14024,v3,2,False,4,only gemma4:cloud,1.0
+2607.14024,v3,3,False,4,only gemma4:cloud,0.0
+2607.14024,v3,4,False,4,only gemma4:cloud,0.0
+2607.14375,v0,0,True,4,only gemma4:cloud,1.0
+2607.14375,v1,1,False,4,only gemma4:cloud,0.0
+2607.14375,v1,2,False,4,only gemma4:cloud,0.0
+2607.14375,v1,3,False,4,only gemma4:cloud,1.0
+2607.14375,v1,4,False,4,only gemma4:cloud,0.0
+2607.14375,v2,1,False,4,only gemma4:cloud,0.0
+2607.14375,v2,2,False,4,only gemma4:cloud,0.0
+2607.14375,v2,3,False,4,only gemma4:cloud,0.0
+2607.14375,v2,4,False,4,only gemma4:cloud,0.0
+2607.14375,v3,1,False,4,only gemma4:cloud,0.0
+2607.14375,v3,2,False,4,only gemma4:cloud,0.0
+2607.14375,v3,3,False,4,only gemma4:cloud,1.0
+2607.14375,v3,4,False,4,only gemma4:cloud,0.0
+2607.13475,v0,0,True,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v1,1,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.13475,v1,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v1,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v1,4,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v2,1,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.13475,v2,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v2,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v2,4,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v3,1,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v3,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v3,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.13475,v3,4,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v0,0,True,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v1,1,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v1,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v1,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v1,4,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14024,v2,1,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14024,v2,2,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14024,v2,3,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14024,v2,4,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14024,v3,1,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v3,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v3,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14024,v3,4,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v0,0,True,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v1,1,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v1,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v1,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v1,4,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v2,1,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v2,2,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v2,3,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v2,4,False,4,only kimi-k3.1-pro:cloud,1.0
+2607.14375,v3,1,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v3,2,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v3,3,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.14375,v3,4,False,4,only kimi-k3.1-pro:cloud,0.0
+2607.13475,v0,0,True,4,naive Bayes,0.2553951436155865
+2607.13475,v1,1,False,4,naive Bayes,0.8828416583103811
+2607.13475,v1,2,False,4,naive Bayes,0.2553951436155865
+2607.13475,v1,3,False,4,naive Bayes,0.2553951436155865
+2607.13475,v1,4,False,4,naive Bayes,0.86314211947401
+2607.13475,v2,1,False,4,naive Bayes,0.713153755782132
+2607.13475,v2,2,False,4,naive Bayes,0.2553951436155865
+2607.13475,v2,3,False,4,naive Bayes,0.6754122984246634
+2607.13475,v2,4,False,4,naive Bayes,0.86314211947401
+2607.13475,v3,1,False,4,naive Bayes,0.6754122984246634
+2607.13475,v3,2,False,4,naive Bayes,0.2553951436155865
+2607.13475,v3,3,False,4,naive Bayes,0.2553951436155865
+2607.13475,v3,4,False,4,naive Bayes,0.2553951436155865
+2607.14024,v0,0,True,4,naive Bayes,0.2553951436155865
+2607.14024,v1,1,False,4,naive Bayes,0.6754122984246634
+2607.14024,v1,2,False,4,naive Bayes,0.6754122984246634
+2607.14024,v1,3,False,4,naive Bayes,0.2553951436155865
+2607.14024,v1,4,False,4,naive Bayes,0.713153755782132
+2607.14024,v2,1,False,4,naive Bayes,0.713153755782132
+2607.14024,v2,2,False,4,naive Bayes,0.713153755782132
+2607.14024,v2,3,False,4,naive Bayes,0.8828416583103811
+2607.14024,v2,4,False,4,naive Bayes,0.2906851874629679
+2607.14024,v3,1,False,4,naive Bayes,0.6754122984246634
+2607.14024,v3,2,False,4,naive Bayes,0.2553951436155865
+2607.14024,v3,3,False,4,naive Bayes,0.6754122984246634
+2607.14024,v3,4,False,4,naive Bayes,0.8828416583103811
+2607.14375,v0,0,True,4,naive Bayes,0.5539912172211484
+2607.14375,v1,1,False,4,naive Bayes,0.86314211947401
+2607.14375,v1,2,False,4,naive Bayes,0.86314211947401
+2607.14375,v1,3,False,4,naive Bayes,0.5097055392109329
+2607.14375,v1,4,False,4,naive Bayes,0.8828416583103811
+2607.14375,v2,1,False,4,naive Bayes,0.86314211947401
+2607.14375,v2,2,False,4,naive Bayes,0.86314211947401
+2607.14375,v2,3,False,4,naive Bayes,0.86314211947401
+2607.14375,v2,4,False,4,naive Bayes,0.86314211947401
+2607.14375,v3,1,False,4,naive Bayes,0.8828416583103811
+2607.14375,v3,2,False,4,naive Bayes,0.8828416583103811
+2607.14375,v3,3,False,4,naive Bayes,0.5539912172211484
+2607.14375,v3,4,False,4,naive Bayes,0.8828416583103811
+2607.13475,v0,0,True,4,constant 1/2,0.5
+2607.13475,v1,1,False,4,constant 1/2,0.5
+2607.13475,v1,2,False,4,constant 1/2,0.5
+2607.13475,v1,3,False,4,constant 1/2,0.5
+2607.13475,v1,4,False,4,constant 1/2,0.5
+2607.13475,v2,1,False,4,constant 1/2,0.5
+2607.13475,v2,2,False,4,constant 1/2,0.5
+2607.13475,v2,3,False,4,constant 1/2,0.5
+2607.13475,v2,4,False,4,constant 1/2,0.5
+2607.13475,v3,1,False,4,constant 1/2,0.5
+2607.13475,v3,2,False,4,constant 1/2,0.5
+2607.13475,v3,3,False,4,constant 1/2,0.5
+2607.13475,v3,4,False,4,constant 1/2,0.5
+2607.14024,v0,0,True,4,constant 1/2,0.5
+2607.14024,v1,1,False,4,constant 1/2,0.5
+2607.14024,v1,2,False,4,constant 1/2,0.5
+2607.14024,v1,3,False,4,constant 1/2,0.5
+2607.14024,v1,4,False,4,constant 1/2,0.5
+2607.14024,v2,1,False,4,constant 1/2,0.5
+2607.14024,v2,2,False,4,constant 1/2,0.5
+2607.14024,v2,3,False,4,constant 1/2,0.5
+2607.14024,v2,4,False,4,constant 1/2,0.5
+2607.14024,v3,1,False,4,constant 1/2,0.5
+2607.14024,v3,2,False,4,constant 1/2,0.5
+2607.14024,v3,3,False,4,constant 1/2,0.5
+2607.14024,v3,4,False,4,constant 1/2,0.5
+2607.14375,v0,0,True,4,constant 1/2,0.5
+2607.14375,v1,1,False,4,constant 1/2,0.5
+2607.14375,v1,2,False,4,constant 1/2,0.5
+2607.14375,v1,3,False,4,constant 1/2,0.5
+2607.14375,v1,4,False,4,constant 1/2,0.5
+2607.14375,v2,1,False,4,constant 1/2,0.5
+2607.14375,v2,2,False,4,constant 1/2,0.5
+2607.14375,v2,3,False,4,constant 1/2,0.5
+2607.14375,v2,4,False,4,constant 1/2,0.5
+2607.14375,v3,1,False,4,constant 1/2,0.5
+2607.14375,v3,2,False,4,constant 1/2,0.5
+2607.14375,v3,3,False,4,constant 1/2,0.5
+2607.14375,v3,4,False,4,constant 1/2,0.5

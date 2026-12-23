@@ -1,0 +1,722 @@
+[
+ {
+  "quarter": "2023Q3",
+  "arxiv_id": "2309.03409",
+  "options": [
+   "Chengrun Yang",
+   "Ziyu Guo",
+   "Yutao Sun",
+   "Yassir Fathullah"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Large Language Models as Optimizers\", first posted on arXiv (cs.LG) on 2023-09-07?"
+ },
+ {
+  "quarter": "2023Q3",
+  "arxiv_id": "2309.01029",
+  "options": [
+   "Ziyu Guo",
+   "Haiyan Zhao",
+   "Ning Miao",
+   "Liangming Pan"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"Explainability for Large Language Models: A Survey\", first posted on arXiv (cs.LG) on 2023-09-02?"
+ },
+ {
+  "quarter": "2023Q3",
+  "arxiv_id": "2307.08621",
+  "options": [
+   "Hadas Kotek",
+   "Liangming Pan",
+   "Yutao Sun",
+   "Kaiqiang Wang"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Retentive Network: A Successor to Transformer for Large Language Models\", first posted on arXiv (cs.LG) on 2023-07-17?"
+ },
+ {
+  "quarter": "2023Q3",
+  "arxiv_id": "2309.02427",
+  "options": [
+   "Zijun Cheng",
+   "Liangming Pan",
+   "Hadas Kotek",
+   "Theodore R. Sumers"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Cognitive Architectures for Language Agents\", first posted on arXiv (cs.LG) on 2023-09-05?"
+ },
+ {
+  "quarter": "2023Q3",
+  "arxiv_id": "2308.08998",
+  "options": [
+   "Caglar Gulcehre",
+   "Theodore R. Sumers",
+   "Rui Jiao",
+   "Ning Miao"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Reinforced Self-Training (ReST) for Language Modeling\", first posted on arXiv (cs.LG) on 2023-08-17?"
+ },
+ {
+  "quarter": "2023Q4",
+  "arxiv_id": "2311.07911",
+  "options": [
+   "Jeffrey Zhou",
+   "Wei Liu",
+   "Felix A. Wichmann",
+   "Zeyi Sun"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Instruction-Following Evaluation for Large Language Models\", first posted on arXiv (cs.LG) on 2023-11-14?"
+ },
+ {
+  "quarter": "2023Q4",
+  "arxiv_id": "2310.11513",
+  "options": [
+   "Jeffrey Zhou",
+   "Nicklas Hansen",
+   "Felix A. Wichmann",
+   "Dhruba Ghosh"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment\", first posted on arXiv (cs.LG) on 2023-10-17?"
+ },
+ {
+  "quarter": "2023Q4",
+  "arxiv_id": "2310.16828",
+  "options": [
+   "Nicklas Hansen",
+   "Shelly Sheynin",
+   "Zeyi Sun",
+   "Jeffrey Zhou"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"TD-MPC2: Scalable, Robust World Models for Continuous Control\", first posted on arXiv (cs.LG) on 2023-10-25?"
+ },
+ {
+  "quarter": "2023Q4",
+  "arxiv_id": "2310.17596",
+  "options": [
+   "Wei Liu",
+   "Xiao Wang",
+   "Ajay Mandlekar",
+   "Nicklas Hansen"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"MimicGen: A Data Generation System for Scalable Robot Learning using Human Demonstrations\", first posted on arXiv (cs.LG) on 2023-10-26?"
+ },
+ {
+  "quarter": "2023Q4",
+  "arxiv_id": "2310.16620",
+  "options": [
+   "Akshay Goel",
+   "Nicklas Hansen",
+   "Wei Fang",
+   "Shelly Sheynin"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"SpikingJelly: An open-source machine learning infrastructure platform for spike-based intelligence\", first posted on arXiv (cs.LG) on 2023-10-25?"
+ },
+ {
+  "quarter": "2024Q1",
+  "arxiv_id": "2401.14196",
+  "options": [
+   "Cai Xu",
+   "Daya Guo",
+   "Ziheng Jiang",
+   "Harald Steck"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence\", first posted on arXiv (cs.LG) on 2024-01-25?"
+ },
+ {
+  "quarter": "2024Q1",
+  "arxiv_id": "2401.12168",
+  "options": [
+   "Da-Wei Zhou",
+   "Cai Xu",
+   "Harald Steck",
+   "Boyuan Chen"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities\", first posted on arXiv (cs.LG) on 2024-01-22?"
+ },
+ {
+  "quarter": "2024Q1",
+  "arxiv_id": "2402.17177",
+  "options": [
+   "Harald Steck",
+   "Shanchuan Lin",
+   "Yixin Liu",
+   "Ziniu Hu"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Sora: A Review on Background, Technology, Limitations, and Opportunities of Large Vision Models\", first posted on arXiv (cs.LG) on 2024-02-27?"
+ },
+ {
+  "quarter": "2024Q1",
+  "arxiv_id": "2402.03302",
+  "options": [
+   "Boyuan Chen",
+   "Runjin Chen",
+   "Zhengyang Tang",
+   "Jiarun Liu"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Swin-UMamba: Mamba-based UNet with ImageNet-based pretraining\", first posted on arXiv (cs.LG) on 2024-02-05?"
+ },
+ {
+  "quarter": "2024Q1",
+  "arxiv_id": "2402.15627",
+  "options": [
+   "Ziheng Jiang",
+   "Qitian Jason Hu",
+   "Boyuan Chen",
+   "Yixin Liu"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"MegaScale: Scaling Large Language Model Training to More Than 10,000 GPUs\", first posted on arXiv (cs.LG) on 2024-02-23?"
+ },
+ {
+  "quarter": "2024Q2",
+  "arxiv_id": "2405.15793",
+  "options": [
+   "John Yang",
+   "Xuan Zhang",
+   "Zhilin Wang",
+   "Mert Yuksekgonul"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\", first posted on arXiv (cs.LG) on 2024-05-06?"
+ },
+ {
+  "quarter": "2024Q2",
+  "arxiv_id": "2404.06395",
+  "options": [
+   "Akide Liu",
+   "Lu Han",
+   "Pranab Sahoo",
+   "Shengding Hu"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies\", first posted on arXiv (cs.LG) on 2024-04-09?"
+ },
+ {
+  "quarter": "2024Q2",
+  "arxiv_id": "2404.13208",
+  "options": [
+   "Juri Opitz",
+   "Mert Yuksekgonul",
+   "Eric Wallace",
+   "Akide Liu"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions\", first posted on arXiv (cs.LG) on 2024-04-19?"
+ },
+ {
+  "quarter": "2024Q2",
+  "arxiv_id": "2406.16858",
+  "options": [
+   "Yuhui Li",
+   "Zhilin Wang",
+   "Lu Han",
+   "Sandeep Singh Sengar"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees\", first posted on arXiv (cs.LG) on 2024-06-24?"
+ },
+ {
+  "quarter": "2024Q2",
+  "arxiv_id": "2405.11029",
+  "options": [
+   "Haizhou Shi",
+   "Yuhui Li",
+   "Sandeep Singh Sengar",
+   "Shengding Hu"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Generative Artificial Intelligence: A Systematic Review and Applications\", first posted on arXiv (cs.LG) on 2024-05-17?"
+ },
+ {
+  "quarter": "2024Q3",
+  "arxiv_id": "2409.04109",
+  "options": [
+   "George Tsoukalas",
+   "Yuren Mao",
+   "Tom Lieberum",
+   "Chenglei Si"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers\", first posted on arXiv (cs.LG) on 2024-09-06?"
+ },
+ {
+  "quarter": "2024Q3",
+  "arxiv_id": "2408.05147",
+  "options": [
+   "Tian Ye",
+   "George Tsoukalas",
+   "Sayash Kapoor",
+   "Tom Lieberum"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2\", first posted on arXiv (cs.LG) on 2024-08-09?"
+ },
+ {
+  "quarter": "2024Q3",
+  "arxiv_id": "2407.01502",
+  "options": [
+   "George Tsoukalas",
+   "Yuren Mao",
+   "Wenjun Gu",
+   "Sayash Kapoor"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"AI Agents That Matter\", first posted on arXiv (cs.LG) on 2024-07-01?"
+ },
+ {
+  "quarter": "2024Q3",
+  "arxiv_id": "2407.04295",
+  "options": [
+   "Sharath Turuvekere Sreenivas",
+   "George Tsoukalas",
+   "Sibo Yi",
+   "Bandhav Veluri"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Jailbreak Attacks and Defenses Against Large Language Models: A Survey\", first posted on arXiv (cs.LG) on 2024-07-05?"
+ },
+ {
+  "quarter": "2024Q3",
+  "arxiv_id": "2407.11214",
+  "options": [
+   "Sayash Kapoor",
+   "Lars Ankile",
+   "George Tsoukalas",
+   "Tian Ye"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"PutnamBench: Evaluating Neural Theorem-Provers on the Putnam Mathematical Competition\", first posted on arXiv (cs.LG) on 2024-07-15?"
+ },
+ {
+  "quarter": "2024Q4",
+  "arxiv_id": "2412.05496",
+  "options": [
+   "Daniel Morales-Brotons",
+   "Chandan K Reddy",
+   "Qiyang Sun",
+   "Juechu Dong"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Flex Attention: A Programming Model for Generating Optimized Attention Kernels\", first posted on arXiv (cs.LG) on 2024-12-07?"
+ },
+ {
+  "quarter": "2024Q4",
+  "arxiv_id": "2412.11664",
+  "options": [
+   "Yecheng Jason Ma",
+   "Yu Kang",
+   "Nishat Raihan",
+   "Minghao Shao"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"C3oT: Generating Shorter Chain-of-Thought without Compromising Effectiveness\", first posted on arXiv (cs.LG) on 2024-12-16?"
+ },
+ {
+  "quarter": "2024Q4",
+  "arxiv_id": "2411.18704",
+  "options": [
+   "Daniel Morales-Brotons",
+   "Yu Kang",
+   "Xu Liu",
+   "Yecheng Jason Ma"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Exponential Moving Average of Weights in Deep Learning: Dynamics and Benefits\", first posted on arXiv (cs.LG) on 2024-11-27?"
+ },
+ {
+  "quarter": "2024Q4",
+  "arxiv_id": "2412.12101",
+  "options": [
+   "Xu Liu",
+   "Qiyang Sun",
+   "Christopher Agia",
+   "Elana Simon"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"InterPLM: Discovering Interpretable Features in Protein Language Models via Sparse Autoencoders\", first posted on arXiv (cs.LG) on 2024-11-13?"
+ },
+ {
+  "quarter": "2024Q4",
+  "arxiv_id": "2410.04640",
+  "options": [
+   "Christopher Agia",
+   "Zhendong Wang",
+   "Han Shen",
+   "Chandan K Reddy"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress\", first posted on arXiv (cs.LG) on 2024-10-06?"
+ },
+ {
+  "quarter": "2025Q1",
+  "arxiv_id": "2502.09992",
+  "options": [
+   "Ryan Jacobs",
+   "Shen Nie",
+   "Iat Hang Fong",
+   "Jingcheng Hu"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"Large Language Diffusion Models\", first posted on arXiv (cs.LG) on 2025-02-14?"
+ },
+ {
+  "quarter": "2025Q1",
+  "arxiv_id": "2503.24290",
+  "options": [
+   "Ganqu Cui",
+   "Minjun Zhu",
+   "Jingcheng Hu",
+   "Audrey Huang"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Open-Reasoner-Zero: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model\", first posted on arXiv (cs.LG) on 2025-03-31?"
+ },
+ {
+  "quarter": "2025Q1",
+  "arxiv_id": "2502.01456",
+  "options": [
+   "Ganqu Cui",
+   "Dan Zhang",
+   "Ailin Deng",
+   "Yuri Chervonyi"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Process Reinforcement through Implicit Rewards\", first posted on arXiv (cs.LG) on 2025-02-03?"
+ },
+ {
+  "quarter": "2025Q1",
+  "arxiv_id": "2503.04697",
+  "options": [
+   "Xing Hu",
+   "Ganqu Cui",
+   "Alon Albalak",
+   "Pranjal Aggarwal"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning\", first posted on arXiv (cs.LG) on 2025-03-06?"
+ },
+ {
+  "quarter": "2025Q1",
+  "arxiv_id": "2503.02175",
+  "options": [
+   "Saeed Ranjbar Alvar",
+   "Dawei Li",
+   "Mrinank Sharma",
+   "Audrey Huang"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models\", first posted on arXiv (cs.LG) on 2025-03-04?"
+ },
+ {
+  "quarter": "2025Q2",
+  "arxiv_id": "2505.06111",
+  "options": [
+   "Qingwen Bu",
+   "Mingyuan Wu",
+   "Shanchuan Lin",
+   "Kevin Black"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"UniVLA: Learning to Act Anywhere with Task-centric Latent Actions\", first posted on arXiv (cs.LG) on 2025-05-09?"
+ },
+ {
+  "quarter": "2025Q2",
+  "arxiv_id": "2505.05410",
+  "options": [
+   "Zhiyuan Liu",
+   "Yixuan Even Xu",
+   "Kevin Black",
+   "Yanda Chen"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Reasoning Models Don't Always Say What They Think\", first posted on arXiv (cs.LG) on 2025-05-08?"
+ },
+ {
+  "quarter": "2025Q2",
+  "arxiv_id": "2506.07339",
+  "options": [
+   "Jo\u00e3o Manoel Herrera Pinheiro",
+   "Yixuan Even Xu",
+   "Xingyang Li",
+   "Kevin Black"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Real-Time Execution of Action Chunking Flow Policies\", first posted on arXiv (cs.LG) on 2025-06-09?"
+ },
+ {
+  "quarter": "2025Q2",
+  "arxiv_id": "2506.04178",
+  "options": [
+   "Thomas Kuntz",
+   "Yixuan Even Xu",
+   "Yuqi Li",
+   "Etash Guha"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"OpenThoughts: Data Recipes for Reasoning Models\", first posted on arXiv (cs.LG) on 2025-06-04?"
+ },
+ {
+  "quarter": "2025Q2",
+  "arxiv_id": "2506.13585",
+  "options": [
+   "Wei Cao",
+   "Kevin Black",
+   "Rulin Shao",
+   " MiniMax"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention\", first posted on arXiv (cs.LG) on 2025-06-16?"
+ },
+ {
+  "quarter": "2025Q3",
+  "arxiv_id": "2507.10524",
+  "options": [
+   " Meituan LongCat Team",
+   "Shuai Shao",
+   "Yihong Dong",
+   "Sangmin Bae"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation\", first posted on arXiv (cs.LG) on 2025-07-14?"
+ },
+ {
+  "quarter": "2025Q3",
+  "arxiv_id": "2508.00083",
+  "options": [
+   "Wei Gao",
+   "Shuai Shao",
+   "Xingxuan Zhang",
+   "Yihong Dong"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"A Survey on Code Generation with LLM-based Agents\", first posted on arXiv (cs.LG) on 2025-07-31?"
+ },
+ {
+  "quarter": "2025Q3",
+  "arxiv_id": "2508.14444",
+  "options": [
+   "Yandan Yang",
+   "Zeyu Huang",
+   "Gayal Kuruppu",
+   " NVIDIA"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"NVIDIA Nemotron Nano 2: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model\", first posted on arXiv (cs.LG) on 2025-08-20?"
+ },
+ {
+  "quarter": "2025Q3",
+  "arxiv_id": "2509.06888",
+  "options": [
+   "Sangmin Bae",
+   " NVIDIA",
+   "Marc Marone",
+   "Zeyu Huang"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"mmBERT: A Modern Multilingual Encoder with Annealed Language Learning\", first posted on arXiv (cs.LG) on 2025-09-08?"
+ },
+ {
+  "quarter": "2025Q3",
+  "arxiv_id": "2509.03505",
+  "options": [
+   "Wei Gao",
+   "Yuxiang Ji",
+   "Shuche Wang",
+   "Xingxuan Zhang"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"LimiX: Unleashing Structured-Data Modeling Capability for Generalist Intelligence\", first posted on arXiv (cs.LG) on 2025-09-03?"
+ },
+ {
+  "quarter": "2025Q4",
+  "arxiv_id": "2512.13030",
+  "options": [
+   "Hongzhe Bi",
+   "Metod Jazbec",
+   "Rulin Shao",
+   " NVIDIA"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Motus: A Unified Latent Action World Model\", first posted on arXiv (cs.LG) on 2025-12-15?"
+ },
+ {
+  "quarter": "2025Q4",
+  "arxiv_id": "2511.00088",
+  "options": [
+   "Kaifeng Zhang",
+   "Metod Jazbec",
+   "Melissa Z. Pan",
+   " NVIDIA"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail\", first posted on arXiv (cs.LG) on 2025-10-30?"
+ },
+ {
+  "quarter": "2025Q4",
+  "arxiv_id": "2511.19399",
+  "options": [
+   "Sitan Chen",
+   "Kaifeng Zhang",
+   "Rulin Shao",
+   "David Schmotz"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research\", first posted on arXiv (cs.LG) on 2025-11-24?"
+ },
+ {
+  "quarter": "2025Q4",
+  "arxiv_id": "2510.13786",
+  "options": [
+   "Wenxun Wang",
+   "Hongzhe Bi",
+   "Devvrit Khatri",
+   "Yue Huang"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"The Art of Scaling Reinforcement Learning Compute for LLMs\", first posted on arXiv (cs.LG) on 2025-10-15?"
+ },
+ {
+  "quarter": "2025Q4",
+  "arxiv_id": "2510.21204",
+  "options": [
+   "Yue Huang",
+   "Kaifeng Zhang",
+   "Melissa Z. Pan",
+   "Xiyuan Zhang"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Mitra: Mixed Synthetic Priors for Enhancing Tabular Foundation Models\", first posted on arXiv (cs.LG) on 2025-10-24?"
+ },
+ {
+  "quarter": "2026Q1",
+  "arxiv_id": "2601.05808",
+  "options": [
+   "Xiaoshuai Song",
+   "Junkang Liu",
+   "Yaniv Leviathan",
+   "Qiyang Li"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis\", first posted on arXiv (cs.LG) on 2026-01-09?"
+ },
+ {
+  "quarter": "2026Q1",
+  "arxiv_id": "2601.18491",
+  "options": [
+   "Peter Potaptchik",
+   "Zihan Su",
+   "Dongrui Liu",
+   "Shobhita Sundaram"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security\", first posted on arXiv (cs.LG) on 2026-01-26?"
+ },
+ {
+  "quarter": "2026Q1",
+  "arxiv_id": "2601.14234",
+  "options": [
+   " MiroMind Team",
+   "Qiyang Li",
+   "Dongrui Liu",
+   "Haocheng Xi"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"Q-learning with Adjoint Matching\", first posted on arXiv (cs.LG) on 2026-01-20?"
+ },
+ {
+  "quarter": "2026Q1",
+  "arxiv_id": "2603.04385",
+  "options": [
+   "Camile Lendering",
+   "Haian Jin",
+   " MiroMind Team",
+   "Shobhita Sundaram"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training\", first posted on arXiv (cs.LG) on 2026-03-04?"
+ },
+ {
+  "quarter": "2026Q1",
+  "arxiv_id": "2603.05488",
+  "options": [
+   "Wilkie Delgado-Font",
+   "Siddharth Boppana",
+   "Haian Jin",
+   "Xin Chen"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"Reasoning Theater: Disentangling Model Beliefs from Chain-of-Thought\", first posted on arXiv (cs.LG) on 2026-03-05?"
+ },
+ {
+  "quarter": "2026Q2",
+  "arxiv_id": "2605.20552",
+  "options": [
+   "Sizhe Lester Li",
+   "Martin Marek",
+   "Tom\u00e1\u0161 Koc\u00e1k",
+   "Jinhe Bi"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Spectral bandits for smooth graph functions with applications in recommender systems\", first posted on arXiv (cs.LG) on 2026-05-19?"
+ },
+ {
+  "quarter": "2026Q2",
+  "arxiv_id": "2605.26733",
+  "options": [
+   "Taida Li",
+   "Xiao-Wen Yang",
+   "MohammadHossein Rezaei",
+   "Tianyu Liu"
+  ],
+  "answer_index": 1,
+  "question": "Who is the first author of the paper \"Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models\", first posted on arXiv (cs.LG) on 2026-05-26?"
+ },
+ {
+  "quarter": "2026Q2",
+  "arxiv_id": "2604.09784",
+  "options": [
+   "Jinhe Bi",
+   "Ziqian Zhong",
+   "Peter Potaptchik",
+   "Xixiang He"
+  ],
+  "answer_index": 2,
+  "question": "Who is the first author of the paper \"Discrete Flow Maps\", first posted on arXiv (cs.LG) on 2026-04-10?"
+ },
+ {
+  "quarter": "2026Q2",
+  "arxiv_id": "2605.21125",
+  "options": [
+   "Xixiang He",
+   "Changhao Li",
+   "Tom\u00e1\u0161 Koc\u00e1k",
+   "Sizhe Lester Li"
+  ],
+  "answer_index": 0,
+  "question": "Who is the first author of the paper \"Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation\", first posted on arXiv (cs.LG) on 2026-05-20?"
+ },
+ {
+  "quarter": "2026Q2",
+  "arxiv_id": "2605.27817",
+  "options": [
+   "Ziqian Zhong",
+   "Yu Fu",
+   "Jinhe Bi",
+   "Sizhe Lester Li"
+  ],
+  "answer_index": 3,
+  "question": "Who is the first author of the paper \"Turning Video Models into Generalist Robot Policies\", first posted on arXiv (cs.LG) on 2026-05-27?"
+ }
+]

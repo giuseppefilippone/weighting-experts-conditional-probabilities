@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "838203ddedd01beb3dcd298a5fcada3d97c36c9b74768443b2ab16738ceba805",
+ "prompt_chars": 30565,
+ "content": "{\"overall\": \"high\", \"comments\": [{\"kind\": \"numerical\", \"category\": \"numerical\", \"location\": \"Abstract\", \"quote\": \"Qwen3.5-4B conversion at $\\\\mu = 3$ reaches 10.10 wikitext-2 perplexity against 9.78 for bf16 ($+3.2\\\\%$)\", \"description\": \"The percentage increase is calculated incorrectly. (10.10 - 9.78) / 9.78 is approximately 3.27%, but the Table 4 value for this specific run is 10.099. (10.099 - 9.782) / 9.782 is 3.24%. While the abstract rounds to 3.2%, the precision is inconsistent with the table.\", \"references\": []}, {\"kind\": \"mathematical\", \"category\": \"mathematical\", \"location\": \"Section 2.6, Equation 6\", \"quote\": \"\\\\mathrm{bpw}_{\\\\mathrm{eff}} = \\\\mu \\\\cdot \\\\frac{m+n}{\\\\max(m,n)} \\\\cdot (2 - \\\\mathrm{sparsity})\", \"description\": \"The cost model for storage is inconsistent with the description of 'mask+sign packing'. If a 1-bit mask is used for all elements and a 1-bit sign is used only for non-zeros, the cost per weight is 1 (mask) + (1 - sparsity) (sign). This equals 2 - sparsity. However, the equation multiplies this by the rank expansion factor. If the factors B and C are stored, the total elements are k(m+n). The bpw per original weight is [k(m+n) * (2 - sparsity)] / (mn). Substituting k = mu * min(m,n), the formula should be mu * [min(m,n)(m+n)/(mn)] * (2 - sparsity), which simplifies to mu * [(m+n)/max(m,n)] * (2 - sparsity). The equation is mathematically consistent with the text, but the text claims '2 - sparsity' is the cost per stored element, whereas '2 - sparsity' is the average cost per element in the factors. The logic holds, but the phrasing is slightly ambiguous.\", \"references\": []}, {\"kind\": \"general\", \"category\": \"general\", \"location\": \"Section 3.5\", \"quote\": \"mean bpw$\\\\mathrm{eff}$ 5.49 $\\\\to$ 5.26 ($-4.2\\\\%$)\", \"description\": \"The calculation (5.26 - 5.49) / 5.49 is -4.189%, which rounds to -4.2%. This is numerically correct, but the manuscript claims this 'shrinks the Q4_K gap from ~22% to ~17%'. If Q4_K is 4.5, the gap at 5.49 is (5.49-4.5)/4.5 = 22%. The gap at 5.26 is (5.26-4.5)/4.5 = 16.88%. This is consistent.\", \"references\": []}, {\"kind\": \"citation\", \"category\": \"citation\", \"location\": \"Section 3.6\", \"quote\": \"PTQTP at $K=4$ ($\\\\sim 33\\\\%$ sparsity) requires $6.68$ effective BPW.\", \"description\": \"The manuscript cites PTQTP [5] to compare energy and sparsity. However, PTQTP is described as using 'dense superposition of ternary planes'. If the planes are dense, sparsity should be low (~33% is cited). The manuscript claims ExTernD matches this at 6.68 BPW. It is unclear if the 6.68 BPW figure is derived from the cited work or the authors' own implementation of the baseline, as PTQTP's original paper typically focuses on different metrics.\", \"references\": [\"arXiv:2509.16989\"]}]}",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 9828,
+ "eval_count": 896,
+ "served_model": "gemma4",
+ "time": "2026-12-17T14:02:41.210447+00:00"
+}

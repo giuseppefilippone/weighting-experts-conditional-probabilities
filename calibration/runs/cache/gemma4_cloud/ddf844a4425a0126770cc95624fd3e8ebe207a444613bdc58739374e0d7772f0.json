@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 1,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "b3e8c8eb1b7a2acef533f6b832db08e1b6010c17f33b5ac4c14b8ce0a11a3330",
+ "prompt_chars": 30697,
+ "content": "{\"overall\": \"medium\", \"comments\": [{\"kind\": \"error\", \"category\": \"mathematical\", \"location\": \"Equation 5\", \"quote\": \"\\\\big[(U^\\\\top U)\\\\odot(V^\\\\top V)\\\\big]\\\\, d = \\\\diag(U^\\\\top R V)\", \"description\": \"The equation for the joint scale solve is mathematically inconsistent. The left-hand side is a matrix-vector product resulting in a vector, but the right-hand side is a diagonal matrix. It should likely be a vector of the diagonal elements of $U^T R V$.\", \"references\": []}, {\"kind\": \"error\", \"category\": \"numerical\", \"location\": \"Table 4\", \"quote\": \"ternary decomposition, $\\\\mu{=}3$ & $\\\\sim$5.7 eff. & \\\\textbf{10.099} & $\\\\mathbf{+3.2\\\\%}$\", \"description\": \"The perplexity increase is calculated as (10.099 - 9.782) / 9.782, which is approximately 3.23%. However, the table compares it to bf16 (9.782). The delta for Q4_K pure + imatrix is listed as +2.4% (10.015 vs 9.782), which is correct. The values are internally consistent, but the author claims it 'trails pure Q5_K by ~1.5 points of relative PPL'. 10.099 vs 9.882 is a 2.17% difference, not 1.5 points.\", \"references\": []}, {\"kind\": \"weakness\", \"category\": \"general\", \"location\": \"Section 4.3\", \"quote\": \"Q4_K achieves a strikingly uniform 99.4--99.5% energy on every matrix of both models.\", \"description\": \"The manuscript claims Q4_K is a 'faithful torch port' of llama.cpp, but Q4_K is a block-wise quantization scheme with scales and offsets. Comparing the energy of a block-quantized matrix to a rank-decomposed matrix is valid, but the claim of 'strikingly uniform' energy across all matrices (MLPs and Attention) is unusual for PTQ and should be supported by a table of values rather than a summary sentence.\", \"references\": []}, {\"kind\": \"suggestion\", \"category\": \"citation\", \"location\": \"Introduction\", \"quote\": \"BitNet \\\\cite{bitnet,bitnet158} shows that 1-bit and 1.58-bit LLMs can be \\\\emph{trained from scratch}\", \"description\": \"The manuscript cites BitNet and BitNet 1.58b for training from scratch, but the core claim of the paper is about Post-Training Quantization (PTQ). The author should more explicitly contrast why PTQ for ternary is harder than training from scratch to justify the necessity of the expanded rank.\", \"references\": []}]}",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 9864,
+ "eval_count": 656,
+ "served_model": "gemma4",
+ "time": "2026-12-17T15:37:45.259129+00:00"
+}

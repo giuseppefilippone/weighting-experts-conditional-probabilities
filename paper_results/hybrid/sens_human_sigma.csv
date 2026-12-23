@@ -1,0 +1,7 @@
+sigma,robust_pairs,admissible_rankings,possible_first,ranking,max_abs_change
+0.05,20/21,2/5040,B2,B2 > B1 > B3 > kimi-k3.1-pro > mistral-large-4 > gemma4 > B4,0.019055154787954942
+0.075,17/21,12/5040,B2,B2 > kimi-k3.1-pro > B1 > B3 > mistral-large-4 > gemma4 > B4,0.010170009718240669
+0.1,16/21,16/5040,"B1, B2, kimi-k3.1-pro",B2 > kimi-k3.1-pro > B1 > B3 > mistral-large-4 > gemma4 > B4,0.0
+0.125,16/21,16/5040,"B2, kimi-k3.1-pro",B2 > kimi-k3.1-pro > B1 > B3 > mistral-large-4 > gemma4 > B4,0.00865086919381497
+0.15,14/21,36/5040,"B2, kimi-k3.1-pro",B2 > kimi-k3.1-pro > B1 > mistral-large-4 > B3 > gemma4 > B4,0.015790272293609853
+0.2,13/21,60/5040,"B2, kimi-k3.1-pro",kimi-k3.1-pro > B2 > mistral-large-4 > B1 > B3 > gemma4 > B4,0.02681895818104893

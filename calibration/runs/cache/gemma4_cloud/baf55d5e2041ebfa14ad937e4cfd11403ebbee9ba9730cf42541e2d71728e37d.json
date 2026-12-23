@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 2,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "a6b2f2af2be0fbaf072157f601e6bcccff782240d7f31b07a7adf4b9438f0717",
+ "prompt_chars": 59617,
+ "content": "{\"overall\": \"medium\", \"comments\": [{\"kind\": \"error\", \"category\": \"numerical\", \"location\": \"Table 1\", \"quote\": \"TRELLIS\\textsuperscript & 0.0038 & 81.29 & \\textbf{0.8603} & 6.3s \\\\\\\\ Ours\\textsuperscript & \\textbf{0.0035} & \\textbf{84.34} & 0.7449 & 36.5s\", \"description\": \"The manuscript claims 'Ours' demonstrates consistently strong performance across all metrics in Section 5.2, but Table 1 shows that TRELLIS outperforms 'Ours' significantly in IoU (0.8603 vs 0.7449). This contradicts the text and the 'best' bolding logic usually applied to the highest IoU.\", \"references\": []}, {\"kind\": \"error\", \"category\": \"mathematical\", \"location\": \"Equation 2\", \"quote\": \"\\\\mathcal{L}_{CFM}(\\\\theta)=\\\\mathbb{E}_{t,\\\\boldsymbol{x}_0,\\\\boldsymbol{\\\\epsilon}}\\\\|\\\\boldsymbol{v}_\\\\theta(\\\\boldsymbol{x},t)-(\\\\boldsymbol{\\\\epsilon}-\\\\boldsymbol{x}_0)\\\\|_2^2\", \"description\": \"The loss function for Conditional Flow Matching (CFM) is typically defined as the difference between the predicted vector field and the target vector field. The target vector field for the optimal transport path is $(\\boldsymbol{x}_1 - \\boldsymbol{x}_0)$, not $(\\boldsymbol{\\\\epsilon} - \\boldsymbol{x}_0)$. While $\\boldsymbol{\\\\epsilon}$ is often used for noise in diffusion, CFM specifically targets the flow between two distributions. The notation is inconsistent with standard CFM literature.\", \"references\": []}, {\"kind\": \"weakness\", \"category\": \"general\", \"location\": \"Section 5.2\", \"quote\": \"The detailed results are provided in Appendix\\\\refTab{tab:reconstruction}.\", \"description\": \"The text refers to Appendix Table 5 (tab:reconstruction) for complementary evaluations (SSIM, PSNR, LPIPS, CLIP), but the values in Table 5 are very similar to those in Table 3 (Ablation study on the voxel SR model) and Table 4 (Ablation study on scale/registration), creating confusion as to which table represents the main comparative results versus ablation results.\", \"references\": []}, {\"kind\": \"error\", \"category\": \"general\", \"location\": \"Section 5.3\", \"quote\": \"Figure~\\\\ref{fig:ablation_3} visually demonstrates the scale artifacts, while Table~\\\\ref{tab:ablation_s_R} quantitatively reports the severe drop in registration performance.\", \"description\": \"The manuscript refers to Figure 6 (fig:ablation_3) for scale artifacts and Table 6 (tab:ablation_s_R) for registration performance. However, the quantitative results in Table 6 show that 'w/o scale factor estimation' has a PSNR of 16.17, which is actually higher than ICP (16.08), contradicting the claim of a 'severe drop' compared to the registration baseline.\", \"references\": []}]}",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 14094,
+ "eval_count": 707,
+ "served_model": "gemma4",
+ "time": "2026-12-17T13:44:08.461137+00:00"
+}

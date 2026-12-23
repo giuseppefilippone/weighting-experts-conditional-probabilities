@@ -1,0 +1,5 @@
+{question}
+
+{options}
+
+Answer with the letter of the correct option. If you are not sure, choose the most likely one. Return only a JSON object: {"answer": "<letter>"}

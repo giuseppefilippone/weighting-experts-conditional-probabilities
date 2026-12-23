@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 3,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "9a42dd8a8761dfbb5ff861a9b6d9ac0951a1350141043bc6ad92d4b72cadea91",
+ "prompt_chars": 29966,
+ "content": "```json\n{\n \"overall\": \"low\",\n \"comments\": [\n  {\n   \"kind\": \"error\",\n   \"category\": \"citation\",\n   \"location\": \"Introduction\",\n   \"quote\": \"PTQTP \\cite{ptqtp} takes the important step of using \\emph{two} trit-planes\",\n   \"description\": \"The citation [5] (arXiv:2509.16989) is dated September 2025, and the manuscript itself is dated July 2026. However, the cited paper does not exist in the current public record (as of 2024), and the date suggests a hallucinated or future-dated reference.\",\n   \"references\": []\n  },\n  {\n   \"kind\": \"error\",\n   \"category\": \"citation\",\n   \"location\": \"Introduction\",\n   \"quote\": \"PT2-LLM \\cite{pt2llm}\",\n   \"description\": \"The citation [6] (arXiv:2510.03267) is dated October 2025. This reference is hallucinated or refers to a non-existent future paper.\",\n   \"references\": []\n  },\n  {\n   \"kind\": \"error\",\n   \"category\": \"numerical\",\n   \"location\": \"Section 2.6, Equation 6\",\n   \"quote\": \"\\\\mathrm{bpw}_{\\\\mathrm{eff}} = \\\\mu \\\\cdot \\\\frac{m+n}{\\\\max(m,n)} \\\\cdot (2 - \\\\mathrm{sparsity})\",\n   \"description\": \"The formula for effective bpw is inconsistent with the claims in Section 3.2. If sparsity is 57% (0.57), the term (2 - 0.57) equals 1.43. For a square matrix (m=n) and mu=3, bpw_eff = 3 * 2 * 1.43 = 8.58. However, Table 4 claims mu=3 results in ~5.7 eff. bpw. The formula overcounts the cost of the mask or the multiplier.\",\n   \"references\": []\n  },\n  {\n   \"kind\": \"error\",\n   \"category\": \"mathematical\",\n   \"location\": \"Section 2.4, Equation 4\",\n   \"quote\": \"\\\\big[(U^\\\\top U)\\\\odot(V^\\\\top V)\\\\big]\\, d = \\\\diag(U^\\\\top R V)\",\n   \"description\": \"The equation for solving scales d is mathematically incorrect. The left side is a matrix-vector product where the matrix is the Hadamard product of two Gram matrices. The right side is a diagonal matrix. A matrix-vector product cannot equal a diagonal matrix unless the result is a vector; the 'diag' operator is used inconsistently here.\",\n   \"references\": []\n  },\n  {\n   \"kind\": \"weakness\",\n   \"category\": \"general\",\n   \"location\": \"Section 3.5, Table 4\",\n   \"quote\": \"ternary decomposition, $\\\\mu{=}3$ ... 10.099\",\n   \"description\": \"The author claims this result places the model near the Q4_K/Q5_K accuracy band, but the PPL is 10.099, which is significantly worse than the cited Q4_K_M (9.930) and Q5_K_M (9.882). The conclusion that it is 'near' is an overstatement given the relative PPL increase of 3.2% vs 1.0-1.5%.\",\n   \"references\": []\n  },\n  {\n   \"kind\": \"error\",\n   \"category\": \"numerical\",\n   \"location\": \"Section 3.6, Table 7\",\n   \"quote\": \"PTQTP $K=4$ (6.68 bpw)\",\n   \"description\": \"The BPW calculation for PTQTP is inconsistent. If it uses 4 ternary planes (each ~1.58 bits), the total is ~6.32 bits. The paper claims 6.68 bpw without explaining the overhead, and then uses this to justify the inner-rank mu of ExTernD in Table 7.\",\n   \"references\": []\n  }\n ]\n}\n```",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 9630,
+ "eval_count": 972,
+ "served_model": "gemma4",
+ "time": "2026-12-16T17:08:58.685847+00:00"
+}

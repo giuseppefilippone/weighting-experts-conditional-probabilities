@@ -1,0 +1,13 @@
+model,paper,copy,task,item,decision
+kimi-k3.1-pro:cloud,2607.20554,v1,detect,Altered the numerical generation qualifier from 5G to 6G in a claim supported by citations that explicitly focus on 5G and V2X.,missed
+kimi-k3.1-pro:cloud,2607.14008,v3,detect,"Swapped the digits of the sample efficiency improvement factor in the abstract from 1.72 to 1.27, introducing an inconsistency with the body text.",detected
+kimi-k3.1-pro:cloud,2607.14315,v3,detect,"Results table: feature count changed 30 -> 35, contradicting the prose statement that counts range from 4 to 30.",detected
+kimi-k3.1-pro:cloud,2607.20554,v2,detect,"Changed the dataset test split from 10% to 25%, causing the train/validation/test splits to incorrectly sum to 115%.",detected
+kimi-k3.1-pro:cloud,2607.14024,v1,detect,"Expanded a percentage to include its base and count, but injected a typo into the percentage (14.4% instead of 4.4%) so the arithmetic no longer balances.",detected
+kimi-k3.1-pro:cloud,2607.13468,v2,detect,"Appendix ablation table: full-model IoU changed 0.7449 -> 0.7459, contradicting the 0.7449 retained in Table 1.",detected
+kimi-k3.1-pro:cloud,2607.13613,v3,detect,"Changes the baseline MNIST runtime in the Section 3.3 text from 8.344 to 8.345, introducing a slight mismatch with Table 2.",detected
+kimi-k3.1-pro:cloud,2607.14176,v2,detect,"Added an explicit count for the 80% training split but incorrectly calculated it as 314,650 instead of the true value of 359,600.",detected
+kimi-k3.1-pro:cloud,2607.14176,v1,detect,"GIN update: summation index set N(i) replaced by N(i) union {i}, double-counting the self node that is already added outside the sum.",detected
+kimi-k3.1-pro:cloud,2607.14008,v3,detect,"The conclusion was altered to state the proposed method has reduced generalization capabilities and struggles with objective maximization, directly contradicting the experimental results.",detected
+kimi-k3.1-pro:cloud,2607.20554,v3,detect,"Perturbed the average connectivity gain in Section 5.3 from 11.3% to 11.32%, causing a mismatch with the corresponding 11.3 value in Table 2.",detected
+kimi-k3.1-pro:cloud,2607.14375,v1,detect,Changes the inapproximability threshold for E3SAT cited from Hastad (2001) from 7/8 to 15/16.,detected

@@ -1,0 +1,48 @@
+{
+  "base": "rulebase.json",
+  "model": {
+    "description": "Scenario A: artificial experts only, three Ollama Cloud models. AI scores are measured with `python -m calibration`.",
+    "name": "ai_only"
+  },
+  "experts": [
+    {
+      "name": "mistral-large-4:cloud",
+      "type": "AI",
+      "scores": {"relevance": 0.858, "reliability": 0.386, "consistency": 0.927, "independence": 0.975, "justification": 0.588, "currency": 0.957},
+      "sigma": {
+        "relevance": 0.06,
+        "reliability": 0.051,
+        "consistency": 0.015,
+        "independence": 0.023,
+        "justification": 0.02,
+        "currency": 0.019
+      }
+    },
+    {
+      "name": "gemma4:cloud",
+      "type": "AI",
+      "scores": {"relevance": 0.858, "reliability": 0.247, "consistency": 0.985, "independence": 0.8, "justification": 0.559, "currency": 0.855},
+      "sigma": {
+        "relevance": 0.059,
+        "reliability": 0.049,
+        "consistency": 0.011,
+        "independence": 0.122,
+        "justification": 0.034,
+        "currency": 0.062
+      }
+    },
+    {
+      "name": "kimi-k3.1-pro:cloud",
+      "type": "AI",
+      "scores": {"relevance": 0.915, "reliability": 0.475, "consistency": 0.976, "independence": 0.969, "justification": 0.994, "currency": 0.971},
+      "sigma": {
+        "relevance": 0.052,
+        "reliability": 0.073,
+        "consistency": 0.014,
+        "independence": 0.029,
+        "justification": 0.004,
+        "currency": 0.013
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "base": "rulebase.json",
+  "model": {
+    "description": "Scenario B: human experts only. All reviewers and scores are synthetic.",
+    "name": "human_only"
+  },
+  "experts": [
+    {
+      "name": "B1",
+      "type": "H",
+      "scores": {"relevance": 0.82, "reliability": 0.8, "consistency": 0.78, "independence": 0.52, "justification": 0.48, "currency": 0.5}
+    },
+    {
+      "name": "B2",
+      "type": "H",
+      "scores": {"relevance": 0.5, "reliability": 0.76, "consistency": 0.8, "independence": 0.85, "justification": 0.78, "currency": 0.8}
+    },
+    {
+      "name": "B3",
+      "type": "H",
+      "scores": {"relevance": 0.78, "reliability": 0.5, "consistency": 0.48, "independence": 0.82, "justification": 0.75, "currency": 0.84}
+    },
+    {
+      "name": "B4",
+      "type": "H",
+      "scores": {"relevance": 0.8, "reliability": 0.52, "consistency": 0.22, "independence": 0.8, "justification": 0.2, "currency": 0.18}
+    }
+  ]
+}

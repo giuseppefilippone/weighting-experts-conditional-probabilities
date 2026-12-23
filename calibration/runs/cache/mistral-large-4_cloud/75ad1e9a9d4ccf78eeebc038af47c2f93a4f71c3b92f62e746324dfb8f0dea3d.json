@@ -1,0 +1,17 @@
+{
+ "model": "mistral-large-4:cloud",
+ "options": {
+  "temperature": 0.0,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "52da308f1185152f520f83ec59b335607f762f45c3642b7d8fe4a51941232eb8",
+ "prompt_chars": 381,
+ "content": "{\"answer\": \"C\"}",
+ "thinking_chars": 12120,
+ "done_reason": "stop",
+ "prompt_eval_count": 122,
+ "eval_count": 3316,
+ "served_model": "mistral-large-4",
+ "time": "2026-12-15T13:21:04.988997+00:00"
+}

@@ -1,0 +1,17 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "options": {
+  "temperature": 0.0,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "b97029c231b63f89132ed83ec4fb0a81616963f878db8ba560b633cea7a236fe",
+ "prompt_chars": 515,
+ "content": "{\"answer\": \"C\"}",
+ "thinking_chars": 307,
+ "done_reason": "stop",
+ "prompt_eval_count": 388,
+ "eval_count": 169,
+ "served_model": "kimi-k3.1-pro",
+ "time": "2026-12-16T14:04:50.332327+00:00"
+}

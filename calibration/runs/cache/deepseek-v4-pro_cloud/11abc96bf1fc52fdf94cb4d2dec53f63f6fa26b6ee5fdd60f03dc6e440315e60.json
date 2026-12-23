@@ -1,0 +1,17 @@
+{
+ "model": "deepseek-v4-pro:cloud",
+ "options": {
+  "temperature": 0.0,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "5422104c893568f69738052c4b230c92b9248c3ab70a86f2d6a7d15c0540e065",
+ "prompt_chars": 10016,
+ "content": "{\"matches\":[{\"error\":1,\"comment\":null},{\"error\":2,\"comment\":7},{\"error\":3,\"comment\":1},{\"error\":4,\"comment\":11}]}",
+ "thinking_chars": 4624,
+ "done_reason": "stop",
+ "prompt_eval_count": 2069,
+ "eval_count": 990,
+ "served_model": "deepseek-v4-pro",
+ "time": "2026-12-16T14:44:09.992511+00:00"
+}

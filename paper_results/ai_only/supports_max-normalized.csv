@@ -1,0 +1,4 @@
+,VeryLow,Low,Medium,High,VeryHigh,value
+mistral-large-4:cloud,0.000,0.415,0.415,0.585,0.000,0.531
+gemma4:cloud,0.006,0.989,0.011,0.004,0.000,0.250
+kimi-k3.1-pro:cloud,0.000,0.085,0.233,0.767,0.020,0.664

@@ -1,0 +1,17 @@
+model,paper,copy,task,item,decision
+mistral-large-4:cloud,2607.14024,v2,detect,"Dropped the arg operator from the argmin function in the feature selection objective equation, changing it to a simple minimum.",missed
+mistral-large-4:cloud,2607.14176,v1,detect,"Overstates the conclusion by claiming the approach universally scales to any arbitrary wireless network and topology, despite being tested only on a specific urban V2X dataset.",detected
+mistral-large-4:cloud,2607.13468,v3,detect,"CFM training objective: the expectation operator E_{t,x_0,epsilon} was replaced by a summation sum_{t,x_0,epsilon} over continuous variables.",missed
+mistral-large-4:cloud,2607.13749,v3,detect,Removed the binomial coefficient prefactor from the definition of the expansion coefficients c_l.,detected
+mistral-large-4:cloud,2607.14293,v1,detect,Added a spurious factor of 2 to the variance denominator in the definition of the reduced chi-squared statistic.,missed
+mistral-large-4:cloud,2607.14287,v3,detect,Over-generalised the scope of the cited claim by changing its condition from specifically 'laser powder bed fusion parts' to all 'additive manufacturing parts'.,missed
+mistral-large-4:cloud,2607.14024,v3,detect,Added an unsupported sub-claim about preliminary experiments regarding the missing value rate threshold.,missed
+mistral-large-4:cloud,2607.14004,v3,detect,"The pass rate on Phase 2 tasks was changed from 65.0% to 85.0% and the raw fraction (13 of 20 trials) was explicitly added, creating a mathematical inconsistency since 13/20 is 65%, not 85%.",detected
+mistral-large-4:cloud,2607.14287,v2,detect,"MoE update: expert application changed from E_i(W_E x) to E_i(W_E) x, so the expert acts on the projection matrix instead of the projected input.",detected
+mistral-large-4:cloud,2607.14008,v3,detect,"The conclusion was altered to state the proposed method has reduced generalization capabilities and struggles with objective maximization, directly contradicting the experimental results.",detected
+mistral-large-4:cloud,2607.14315,v3,detect,"Results table: feature count changed 30 -> 35, contradicting the prose statement that counts range from 4 to 30.",detected
+mistral-large-4:cloud,2607.13618,v3,detect,Introduced a typo in a \ref command to generate a '??' rendering artefact.,detected
+mistral-large-4:cloud,2607.14293,v1,detect,"Changes the BRAM utilization percentage for QICK from 28.61% to 38.61%, making it mathematically inconsistent with the reported hardware capacity (1,080) and raw utilization (309).",detected
+mistral-large-4:cloud,2607.13511,v3,detect,Added a duplicated 'the' before 'accuracy dial' in Section 2.1.,missed
+mistral-large-4:cloud,2607.14004,v2,detect,Changed the claim about Maestro's relative performance to incorrectly state it underperforms prompt-only optimizers instead of outperforming them.,missed
+mistral-large-4:cloud,2607.13511,v1,detect,Removed the '\emph{post-training}' condition from the claim about ternary projection causing model collapse.,detected

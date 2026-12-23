@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.0,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "be50ef396a3845ad49345d0f9eeb5d01aeb1ae30bfeea1c5c43482158a3b78bc",
+ "prompt_chars": 374,
+ "content": "```json\n{\"answer\": \"B\"}\n```",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 120,
+ "eval_count": 12,
+ "served_model": "gemma4",
+ "time": "2026-12-16T14:37:30.332298+00:00"
+}

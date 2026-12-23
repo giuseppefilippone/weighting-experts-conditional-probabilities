@@ -1,0 +1,17 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 1,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "b3e8c8eb1b7a2acef533f6b832db08e1b6010c17f33b5ac4c14b8ce0a11a3330",
+ "prompt_chars": 30697,
+ "content": "{\"overall\":\"low\",\"comments\":[{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Appendix A, convergence proposition; Sections 2.3\u20132.5\",\"quote\":\"Augment each step to take whichever of (a) the ALS solution and (b) the best single-entry pair\",\"description\":\"The arbitrary-accuracy result is proved only for this augmented, safeguarded sequential algorithm. Ordinary ALS is guaranteed only not to increase the residual: if $u^\\\\top Rv=0$, its optimal scale is zero and a deterministic implementation can stall indefinitely. The batched and importance-weighted variants are also outside the proposition. The statement that the safeguard never activates in practice does not prove convergence for the unaugmented algorithm or for other matrices. Restrict the theoretical claims to the safeguarded method and clarify whether it is implemented, or prove corresponding results for the algorithms actually evaluated.\" ,\"references\":[]},{\"kind\":\"error\",\"category\":\"general\",\"location\":\"Abstract; Appendix A, corollary\",\"quote\":\"ExTernD approaches bf16 accuracy arbitrarily closely\",\"description\":\"The appendix establishes arbitrarily small per-matrix Frobenius reconstruction error using exact real scales and unbounded $k$. It does not establish convergence of model accuracy or perplexity, nor does it bound the rank, storage, or compute required to reach a specified end-to-end accuracy. The single fixed-$\\\\mu$ conversion cannot supply that missing result. Replace \u201caccuracy\u201d with \u201cweight-reconstruction error\u201d in the theoretical claim and present end-to-end accuracy separately as an empirical question.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Appendix A, corollary; Introduction contributions\",\"quote\":\"No fixed number of ternary planes has this property; the expansion is what removes the information bottleneck.\",\"description\":\"A convergence proof for ExTernD is not an impossibility proof for other representations. This comparative assertion depends on unspecified restrictions such as plane count, scale granularity, and scale precision; sufficiently capacious fixed-plane constructions with fine-grained real scales are not ruled out by anything proved here. Consequently, the related claims to be the \u201conly\u201d such ternary quantization and necessarily to beat every fixed-plane method should be removed or supported by a precise, format-specific theorem and a fuller literature comparison.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Introduction\",\"quote\":\"Because $k$ is a real-valued rank rather than a bit-width\",\"description\":\"The inner dimension $k$ is",
+ "thinking_chars": 120424,
+ "done_reason": "length",
+ "prompt_eval_count": 9660,
+ "eval_count": 32768,
+ "served_model": "kimi-k3.1-pro",
+ "time": "2026-12-17T07:30:30.836542+00:00"
+}

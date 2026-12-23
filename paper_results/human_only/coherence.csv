@@ -1,0 +1,7 @@
+,outside,outside weights,experts,contradicted,robust pairs
+max-normalized,2.0,2,4,0,4
+noisy-OR,0.0,0,4,0,4
+product,0.0,0,4,0,4
+coherent-pessimistic,0.0,0,4,0,4
+coherent-optimistic,0.0,0,4,0,4
+mamdani,,3,4,0,4

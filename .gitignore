@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.impeccable/
+.DS_Store
+# LaTeX sources of the arXiv papers: downloaded, not redistributed
+calibration/data/arxiv/
+# Output folder of the LaTeX tables and figures
+work/
+# Lock files of the datasets library, their names contain local paths
+*.lock

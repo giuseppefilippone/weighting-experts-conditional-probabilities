@@ -1,0 +1,10 @@
+Please write a referee report on the following paper (LaTeX source).
+
+Check four things carefully: (a) whether each citation really supports its claim; (b) whether the numbers are correct and consistent, recomputing them where possible; (c) whether the mathematics is correct; (d) whether the paper is internally consistent and its conclusions follow from its results.
+
+Comment only on what is in the paper; never invent material. Say when you could not verify a suspected problem.
+
+{format}
+
+MANUSCRIPT:
+{paper}

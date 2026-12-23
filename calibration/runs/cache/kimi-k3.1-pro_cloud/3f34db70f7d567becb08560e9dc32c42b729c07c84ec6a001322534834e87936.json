@@ -1,0 +1,17 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 3,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "f5c721022eb0badd3e8fdc2d1fa214b204c50c9a3fcbaa667f8d84f83535c92b",
+ "prompt_chars": 30528,
+ "content": "{\"overall\":\"low\",\"comments\":[{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Sections 2.1 and 2.3; Appendix A\",\"quote\":\"more components monotonically means less error, all the way to exact recovery.\",\"description\":\"The optimal scale proves only that a step cannot increase the residual; an unaugmented ALS step can leave it unchanged, so strict improvement and convergence do not follow. The arbitrary-accuracy proposition explicitly adds a largest-residual-entry fallback that is absent from the stated sequential algorithm and is not formulated for the batched or weighted variants used in the experiments. The geometric bound also establishes asymptotic, not generally finite, exact recovery. Either include the safeguard in the precise algorithm whose convergence is claimed, or restrict the theorem and temper the main-text claims.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Introduction and Section 2.5\",\"quote\":\"Because $k$ is a real-valued rank rather than a bit-width, ExTernD's accuracy/cost trade-off is instead continuous\",\"description\":\"An inner matrix dimension k must be a positive integer; allowing a real multiplier mu does not make the rank real-valued. Storage and compute therefore change in discrete steps after k is rounded, and reconstruction energy need not vary continuously. End-to-end perplexity or task accuracy is not shown to be monotone in k at all. Describe the trade-off as fine-grained rather than continuous, specify integer rounding, and remove the assertion that an arbitrary accuracy target can be hit exactly without a search and tolerance.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"general\",\"location\":\"Abstract and Appendix A, corollary\",\"quote\":\"ExTernD approaches bf16 accuracy arbitrarily closely, which no ternary scheme with a fixed plane count can do.\",\"description\":\"The appendix proves a per-matrix Frobenius approximation result for an augmented algorithm. It contains no theorem about end-to-end perplexity or downstream accuracy and no formal comparative theorem about every fixed-plane representation. The only full-model measurement still has a 3.2% perplexity gap. State the asymptotic result as weight-reconstruction convergence, and separately prove or remove the model-accuracy and universal superiority claims. The practical rank or bit budget needed for a target error also needs discussion.\",\"references\":[]},{\"kind\":\"weakness\",\"category\":\"numerical\",\"location\":\"Section 2.5, equation labeled eq:bpw\",\"quote\":\"storage per \\\\emph{original} weight is\",\"description\":\"The following bpw formula counts only mask and sign bits for B and C. It omits the k real scales in D, as well as any alignment or metadata",
+ "thinking_chars": 119796,
+ "done_reason": "length",
+ "prompt_eval_count": 9629,
+ "eval_count": 32768,
+ "served_model": "kimi-k3.1-pro",
+ "time": "2026-12-16T17:41:01.924678+00:00"
+}

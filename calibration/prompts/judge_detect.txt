@@ -1,0 +1,11 @@
+Errors were deliberately injected into a scientific manuscript. Below are the injected errors and the numbered comments of a reviewer of the modified manuscript.
+
+For each injected error, give the number of the reviewer comment that identifies it: the comment must point to the same place and the same problem, even if worded differently. Use null when no comment identifies it. A comment may identify at most one error.
+
+Return only a JSON object: {"matches": [{"error": 1, "comment": <number or null>}, ...]} with one entry per injected error.
+
+INJECTED ERRORS:
+{errors}
+
+REVIEWER COMMENTS:
+{comments}

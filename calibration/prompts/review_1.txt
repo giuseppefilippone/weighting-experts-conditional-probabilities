@@ -1,0 +1,14 @@
+You are reviewing the scientific manuscript below (LaTeX source) as a journal referee.
+
+As well as your usual referee judgement, check the manuscript explicitly for each of these four kinds of error. Give each one a deliberate pass, rather than noting it only if it happens to catch your eye.
+1. Citation errors: claims that the cited works do not support, results attributed to the wrong work, claims stated more strongly than the cited work warrants.
+2. Numerical errors: numbers that are wrong or inconsistent with other numbers in the manuscript. Redo the arithmetic wherever the manuscript prints enough to check it.
+3. Mathematical errors: incorrect equations, derivations or definitions, symbols used inconsistently, units that do not balance.
+4. General consistency errors: places where the manuscript contradicts itself or claims more than its evidence shows.
+
+Report only what the manuscript supports; do not invent content, references, equations or numbers. If you suspect a problem but cannot confirm it, say so in the description.
+
+{format}
+
+MANUSCRIPT:
+{paper}

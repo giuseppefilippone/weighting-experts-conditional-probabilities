@@ -1,0 +1,7 @@
+method,kendall_tau,top_unchanged_pct,mean_abs_change
+max-normalized,1.0,100.0,0.01349810622602382
+noisy-OR,1.0,100.0,0.017245899463925636
+product,1.0,100.0,0.013674950747637903
+coherent-pessimistic,1.0,100.0,0.012823749352334752
+coherent-optimistic,1.0,100.0,0.00860669369414801
+mamdani,1.0,100.0,0.01018585379702478

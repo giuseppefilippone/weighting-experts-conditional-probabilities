@@ -1,0 +1,146 @@
+[
+  {
+    "file": "membership_functions",
+    "name": "memberships",
+    "spec": "lccccc",
+    "header": "Variable & VeryLow & Low & Medium & High & VeryHigh \\\\"
+  },
+  {
+    "file": "output_labels",
+    "name": "labels",
+    "spec": "lcc",
+    "header": "Term & $[y^{-}_\\lambda,y^{+}_\\lambda)$ & Centroid $g_\\lambda$ \\\\"
+  },
+  {
+    "file": "rule_base",
+    "name": "rules",
+    "spec": "lp{13cm}",
+    "header": "Rule & Statement \\\\",
+    "wide": true
+  },
+  {
+    "file": "scores",
+    "name": "scores",
+    "spec": "llcccccc",
+    "header": "Expert & Type & Relevance & Reliability & Consistency & Independence & Justification & Currency \\\\",
+    "wide": true
+  },
+  {
+    "file": "expected_outputs",
+    "name": "supports",
+    "spec": "lcccc",
+    "header": "Expert & Max norm. & Noisy-OR & Product & Coherent $[\\ell_i,u_i]$ \\\\"
+  },
+  {
+    "file": "weights",
+    "name": "weights",
+    "spec": "lcccccccc",
+    "header": "Expert & Max norm. & Noisy-OR & Product & Pessim. & Optim. & Coherent bounds & Mamdani $y^{M}_i$ & Mamdani $\\pi^{M}_i$ \\\\",
+    "wide": true,
+    "size": "\\footnotesize"
+  },
+  {
+    "file": "ranks",
+    "name": "ranks",
+    "spec": "lcccccc",
+    "header": "Expert & Max norm. & Noisy-OR & Product & Pessim. & Optim. & Mamdani \\\\",
+    "wide": true
+  },
+  {
+    "file": "proposed",
+    "name": "proposed",
+    "spec": "lccccl",
+    "header": "Expert & $\\pi_i$ & $G_i$ & $[\\ell_i,u_i]$ & $u_i-\\ell_i$ & $O_i$ \\\\",
+    "wide": true
+  },
+  {
+    "file": "coherence",
+    "name": "coherence",
+    "spec": "lccccccccc",
+    "header": " & \\multicolumn{3}{c}{Scenario A} & \\multicolumn{3}{c}{Scenario B} & \\multicolumn{3}{c}{Scenario C} \\\\\n\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-10}\nMethod & $N^{\\mathrm{out}}$ & $N^{\\mathrm{out}}_{\\pi}$ & $N^{\\mathrm{rev}}$ & $N^{\\mathrm{out}}$ & $N^{\\mathrm{out}}_{\\pi}$ & $N^{\\mathrm{rev}}$ & $N^{\\mathrm{out}}$ & $N^{\\mathrm{out}}_{\\pi}$ & $N^{\\mathrm{rev}}$ \\\\",
+    "wide": true
+  },
+  {
+    "file": "threshold_sum",
+    "name": "threshold_sum",
+    "spec": "lccccc",
+    "header": " & & \\multicolumn{2}{c}{Max normalized, $G_i$} & \\multicolumn{2}{c}{Mamdani, $y^{M}_i$} \\\\\n\\cmidrule(lr){3-4}\\cmidrule(lr){5-6}\nExpert & $[\\ell_i,u_i]$ & Maximum & Sum & Maximum & Sum \\\\"
+  },
+  {
+    "file": "agreement",
+    "name": "agreement",
+    "spec": "lcccccc",
+    "header": "Method & Max norm. & Noisy-OR & Product & Pessim. & Optim. & Mamdani \\\\",
+    "wide": true
+  },
+  {
+    "file": "robustness",
+    "name": "robustness",
+    "spec": "lccccc",
+    "header": "Scenario & Robust pairs & Admissible rankings & Min $\\tau$ proposed & Min $\\tau$ pessimistic & Min $\\tau$ optimistic \\\\",
+    "wide": true
+  },
+  {
+    "file": "sens_priors",
+    "name": "priors",
+    "spec": "lcccc",
+    "header": "Method & Mean $\\tau$ & Same first (\\%) & Mean $|\\Delta\\pi_i|$ & Robust pairs \\\\"
+  },
+  {
+    "file": "sens_prior_ranges",
+    "name": "prior_ranges",
+    "spec": "lccccc",
+    "header": "Expert & Max norm. & Noisy-OR & Product & Pessim. & Optim. \\\\",
+    "wide": true,
+    "size": "\\footnotesize\\setlength{\\tabcolsep}{3pt}"
+  },
+  {
+    "file": "sens_memberships",
+    "name": "noise",
+    "spec": "lccc",
+    "header": "Method & Mean $\\tau$ & Same first (\\%) & Mean $|\\Delta\\pi_i|$ \\\\"
+  },
+  {
+    "file": "sens_human_sigma",
+    "name": "human_sigma",
+    "spec": "lcccllc",
+    "header": "$\\sigma_{iv}$ & $n_{\\mathrm{it}}$ & Robust pairs & Admissible rankings & Possible first & First & Max $|\\Delta\\pi_i|$ \\\\",
+    "wide": true
+  },
+  {
+    "file": "sens_output_sigma",
+    "name": "output_sigma",
+    "spec": "lccccl",
+    "header": "$\\sigma$ & $g_{\\mathrm{VeryLow}}$ & $g_{\\mathrm{VeryHigh}}$ & Robust pairs & Ranking & Max $|\\Delta\\pi_i|$ \\\\",
+    "wide": true,
+    "size": "\\footnotesize"
+  },
+  {
+    "file": "simulation",
+    "name": "simulation",
+    "spec": "cccccccc",
+    "header": "$\\varrho$ & Mean $|G^{\\perp}_i-G_i|$ & Max $|G^{\\perp}_i-G_i|$ & Mean $u_i-\\ell_i$ & Inside & Robust & Robust agree & Other reversed \\\\",
+    "wide": true,
+    "size": "\\footnotesize"
+  },
+  {
+    "file": "calibration_blocks",
+    "name": "calibration_blocks",
+    "spec": "llll",
+    "header": "Block & Variable & Items & Calls \\\\"
+  },
+  {
+    "file": "calibration_scores",
+    "name": "calibration_scores",
+    "spec": "lccc",
+    "header": "Variable & mistral-large-4:cloud & gemma4:cloud & kimi-k3.1-pro:cloud \\\\"
+  },
+  {
+    "file": "crossval_ai",
+    "name": "crossval",
+    "spec": "lccccccc",
+    "header": "Weighting & BBS & 95\\% & $\\Delta$BBS & 95\\% & $\\mathrm{BER}_d$ & $\\Delta\\mathrm{BER}_d$ & 95\\% \\\\",
+    "wide": true,
+    "size": "\\footnotesize"
+  }
+]

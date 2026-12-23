@@ -1,0 +1,9 @@
+Return only a JSON object, with no text before or after it, in this form:
+{"overall": "<one of: very low, low, medium, high, very high>",
+ "comments": [{"kind": "<error | weakness | suggestion>",
+               "category": "<citation | numerical | mathematical | general | other>",
+               "location": "<section, equation, table or figure>",
+               "quote": "<passage copied verbatim from the manuscript>",
+               "description": "<what is wrong, why it matters, and a fix>",
+               "references": ["<DOI or arXiv identifier of every work you cite, or none>"]}]}
+"overall" is your overall judgement of the quality of the manuscript.

@@ -1,0 +1,17 @@
+{
+ "model": "gemma4:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 0,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "4f55b957c9619656c95e431d82080bf78eb66c9945008b0af7be4d25417cb7cc",
+ "prompt_chars": 30592,
+ "content": "{\"overall\": \"high\", \"comments\": [{\"kind\": \"error\", \"category\": \"numerical\", \"location\": \"Abstract\", \"quote\": \"a full Qwen3.5-4B conversion at $\\\\mu = 3$ reaches 10.10 wikitext-2 perplexity against 9.78 for bf16 ($+3.2\\\\%$) \", \"description\": \"The percentage increase is calculated incorrectly. (10.10 - 9.78) / 9.78 is approximately 3.27%, but the value in Table 4 for the same comparison is 10.099 vs 9.782, which is +3.21%. While close, the abstract rounds to 3.2% while the table provides more precision. More importantly, the abstract quote says '10.10' but the table says '10.099'.\", \"references\": []}, {\"kind\": \"error\", \"category\": \"numerical\", \"location\": \"Section 2.6\", \"quote\": \"$\\\\mathrm{bpw}_{\\\\mathrm{eff}} = \\\\mu \\\\cdot \\\\frac{m+n}{\\\\max(m,n)} \\\\cdot (2 - \\\\mathrm{sparsity})$\", \"description\": \"The formula for effective bpw is inconsistent with the claim that storage is '2 - sparsity'. If the factors B and C are stored, the total elements are k(m+n). The original matrix has mn elements. The ratio is k(m+n)/mn. Substituting k = mu * min(m,n), the ratio is mu * min(m,n)(m+n)/mn. The formula in Eq 6 uses max(m,n) in the denominator, which is only correct if min(m,n)/mn = 1/max(m,n), which is true. However, the term (2 - sparsity) assumes 2 bits per element. The text says '1-bit zero/nonzero mask... plus one sign bit per nonzero'. This means zeros cost 1 bit and non-zeros cost 2 bits. The cost per element is 1*sparsity + 2*(1-sparsity) = 2 - sparsity. The arithmetic is correct, but the formula is missing the division by the original matrix size mn in its derivation logic, though the result is normalized per weight.\", \"references\": []}, {\"kind\": \"weakness\", \"category\": \"general\", \"location\": \"Section 2.4\", \"quote\": \"Block width must respect $b \\\\lesssim \\\\min(m,n)/8$ or the ternary Gram matrices become ill-conditioned.\", \"description\": \"The constant '8' is provided as a heuristic without theoretical justification or empirical ablation in the text. It is unclear why this specific ratio prevents ill-conditioning of the Gram matrices.\", \"references\": []}, {\"kind\": \"suggestion\", \"category\": \"mathematical\", \"location\": \"Appendix A\", \"quote\": \"$\\\\|R_{k}\\\\|_F^2 \\\\le (1 - \\\\frac{1}{mn})^{k}\\\\|A\\\\|_F^2$\", \"description\": \"The proof for Proposition 2 relies on a 'safeguard' (Option b) that the authors admit is never used in practice. The main algorithm (Greedy ALS) is not proven to converge at this geometric rate; the proof only applies to the augmented version of the algorithm.\", \"references\": []}]}",
+ "thinking_chars": 0,
+ "done_reason": "stop",
+ "prompt_eval_count": 9834,
+ "eval_count": 740,
+ "served_model": "gemma4",
+ "time": "2026-12-17T13:57:05.671961+00:00"
+}

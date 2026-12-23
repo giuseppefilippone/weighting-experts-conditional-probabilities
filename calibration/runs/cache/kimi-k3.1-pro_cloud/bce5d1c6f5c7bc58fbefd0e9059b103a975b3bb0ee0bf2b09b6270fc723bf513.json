@@ -1,0 +1,17 @@
+{
+ "model": "kimi-k3.1-pro:cloud",
+ "options": {
+  "temperature": 0.7,
+  "seed": 3,
+  "num_predict": 32768
+ },
+ "prompt_sha256": "96e5f6a5bdaacbfbf3eba974f135214a91cf6b49b6f041ce662537a161b64724",
+ "prompt_chars": 66919,
+ "content": "{\"overall\":\"low\",\"comments\":[{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Setup, following Equation (eq:loss)\",\"quote\":\"The network's output and the target both lie on the unit circle in $\\\\mathbb{C}$, so the loss measures the squared chord distance between them.\",\"description\":\"Only the target is guaranteed to have unit modulus. Equation (eq:arch) produces an arbitrary complex linear combination of characters, so its output need not lie on the unit circle and the loss is not generally a chord distance between two unit-circle points. Remove this assertion. The protocol must also define how the complex scalar output is decoded into one of the 97 classes, including treatment of zero and ties; otherwise training/test accuracy and the claimed $1/97$ chance level are not defined.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"mathematical\",\"location\":\"Theorem thm:lowerbound and its proof\",\"quote\":\"a uniform bound over $g \\\\in \\\\mathcal{F}_k$ costs only a dimension-dependent constant.\",\"description\":\"The proof does not establish the uniform bound. Concentration for each fixed $g$ does not automatically give concentration uniformly over an infinite subspace with unbounded coefficients: the loss summands have no $g$-independent bound, and injectivity of the restriction map does not control the empirical Gram matrix or the minimum empirical projection residual. The appendix said to contain details is not present in the supplied manuscript. Explicit hypotheses relating $N$, $k$, and $p$, probability constants, and a sufficiently large $N$ threshold are also missing, so a strictly positive bound at the experimental sample size does not follow. Moreover, the surrounding categorical claim that full-domain non-representability prevents fitting any training set is false without the random-set qualification. A rigorous uniform projection/concentration argument is needed, or the claims should be restricted to the population loss.\",\"references\":[]},{\"kind\":\"error\",\"category\":\"general\",\"location\":\"Section 'Why non-representability blocks memorisation'\",\"quote\":\"The training loss is therefore bounded away from zero by a margin indistinguishable from the maximum loss of an untrained network. This is what the experiments observe: for every non-representable task, training accuracy stays at chance level throughout and the loss curves are flat.\",\"description\":\"The squared loss has no maximum because network outputs are unbounded. The zero-output population loss is one, but that is a baseline, not a maximum. In addition, Theorem thm:lowerbound gives $\\\\delta^2-O(N^{-1/2})$ with unspecified constants, not an exact numerical floor at $\\\\delta^2$, and a regression-loss lower bound does not by itself imply chance classification accuracy. Chance accuracy and flat curves may be reported as experimental observations, but they are not consequences of the stated theorem without a decoding-specific argument.\",\"references\":",
+ "thinking_chars": 135203,
+ "done_reason": "length",
+ "prompt_eval_count": 17721,
+ "eval_count": 32768,
+ "served_model": "kimi-k3.1-pro",
+ "time": "2026-12-17T12:00:08.087959+00:00"
+}

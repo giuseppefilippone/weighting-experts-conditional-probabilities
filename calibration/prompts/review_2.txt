@@ -1,0 +1,10 @@
+Act as an expert peer reviewer for a machine-learning venue. Read the manuscript below, given as LaTeX source, and assess it.
+
+Look in particular for: references that do not support the claims attached to them; numbers that are wrong or disagree with each other (recompute what you can); wrong equations, derivations, definitions or notation; and statements that contradict the rest of the manuscript or go beyond the evidence.
+
+Base every comment on the manuscript itself and do not make up content or references. Flag uncertain problems as uncertain.
+
+{format}
+
+MANUSCRIPT:
+{paper}
